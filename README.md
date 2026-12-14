@@ -15,15 +15,15 @@ This repository holds the requirements for a living HTML edition. The guiding pr
 
 ## Prompt for the next Sites session
 
-> Use Sites to build a working preview of the HTML edition of *Using AI Well* from https://github.com/nuvear/Book_Using_AI_Well. Read all five specifications in README.md first. Use the original Word manuscript for content and the PDF for visual comparison. Locate both by the exact filenames in the Migration inventory among my available files. If inaccessible, request the missing originals and continue independent work. Implement the launch requirements across the entire book, including navigation, search, resources, central platform facts and revision history. Use the existing artwork and complete text. Verify the migration against the inventory and run the acceptance tests. Return the preview, coverage report, test results, remaining editorial decisions and update instructions. Keep the work in preview until I approve publication. Leave roadmap features for later unless I request them.
+> Use Sites to build a working preview of the HTML edition of *Using AI Well* from https://github.com/nuvear/Book_Using_AI_Well. Read all five specifications in README.md first. Use the original Word manuscript for content and the PDF for visual comparison. Read both from the originals/ directory in this repository and verify their checksums against the Migration inventory. If inaccessible, request the missing originals and continue independent work. Implement the launch requirements across the entire book, including navigation, search, resources, central platform facts and revision history. Use the existing artwork and complete text. Verify the migration against the inventory and run the acceptance tests. Return the preview, coverage report, test results, remaining editorial decisions and update instructions. Keep the work in preview until I approve publication. Leave roadmap features for later unless I request them.
 
 ## Scope and decisions
 
-- This is a specification handoff. The original DOCX and PDF are separate inputs. Do not assume GitHub contains the manuscript.
+- This is a specification handoff. The original [Word manuscript](originals/Using_AI_Well_First_Edition_1.docx) and [PDF proof](originals/Using_AI_Well_First_Edition_1.pdf) are preserved in this repository.
 - The public reading experience should work without sign-in or a PDF download. A separate downloadable edition is optional.
 - Target address proposed by the author’s project discussion: https://www.rajagobalan.com/using-ai-well/ . Confirm hosting and path before connecting a domain.
 - Requirements marked **Launch** define the proposed first public release. **Later** items are separately testable enhancements. **Editorial decisions** require the author’s judgement and can be deferred by preserving the original text.
-- Keep raw manuscripts, private correspondence, credentials and reader data out of this public repository. Confirm the content publishing arrangement before committing full book text or assets here.
+- Keep the approved originals unchanged. Keep private correspondence, credentials and reader data out of this public repository.
 
 © 2026 Rajkumar Rajagobalan. All rights reserved. Retain individual third-party notices with their assets.
 
