@@ -42,11 +42,11 @@ function choose(x,scroll=false){
  if(!x){$('#detail').innerHTML='<p>No proposals match these filters.</p>';return}
  history.replaceState(null,'','#'+x.id)
  const d=current(),platform=x.kind==='Platform',i=rows.indexOf(x)
- const refs=Object.entries(x.links).map(([k,u])=>'<a href="'+text(u)+'" target="_blank" rel="noopener">'+text(k)+'</a>').join('')
+ const refs=(x.id==='preface'?'<button id="followUp">Review Appendix G</button>':'')+Object.entries(x.links).map(([k,u])=>'<a href="'+text(u)+'" target="_blank" rel="noopener">'+text(k)+'</a>').join('')
  $('#detail').innerHTML=`
  <div class="line"><span class="eyebrow">${x.kind} · ${text(x.group)}</span><div class="paging"><button id="prev" ${i<=0?'disabled':''}>Previous</button><span>${i+1} / ${rows.length}</span><button id="next" ${i+1>=rows.length?'disabled':''}>Next</button></div></div>
  <h2>${text(x.title)}</h2><div id="decision">${badge(d.status)}</div><div class="links">${refs}</div>
- <h3>${platform?'First-edition claim':x.id==='drce'||['preface','credits','bio','disclosure'].includes(x.id)?'Placement':'Current passage or treatment'}</h3><div class="context">${text(x.before)}</div>
+ <h3>${x.revised?'Previous draft':platform?'First-edition claim':x.id==='drce'||['preface','credits','bio','disclosure'].includes(x.id)?'Placement':'Current passage or treatment'}</h3>${x.revised?'<details><summary>Compare with the earlier wording</summary><div class="context">'+text(x.before)+'</div></details>':'<div class="context">'+text(x.before)+'</div>'}
  ${platform?`<h3>Source and scope</h3><div class="source">${text(x.source.locator)}<small>Edition check · ${text(x.record.checked)} &nbsp; Link check · ${text(x.source.linkChecked)}<br>Revision ${x.record.revision} · Review due ${text(x.record.reviewDue)} · Chapters ${text(x.record.chapters)}</small>${x.source.url?'<a href="'+text(x.source.url)+'" target="_blank" rel="noopener noreferrer">Open provider page</a>':''}</div><p class="hint">Check every part of the claim. A working link alone does not verify it. Edit the text or confirm it unchanged.</p>`:''}
  <div class="line"><h3><label for="draft">Proposed wording</label></h3><button id="original">Restore wording</button></div>
  <textarea class="draft" id="draft" rows="${Math.max(5,Math.min(19,Math.ceil(d.draft.length/73)+d.draft.split('\n').length))}"></textarea>
@@ -68,6 +68,7 @@ function choose(x,scroll=false){
    d.modified=stamp();save();updateStatus(reopened?'Wording or evidence changed. Review again.':stored?'Saved in this browser.':'In memory only.')
   }
  }
+ if($('#followUp'))$('#followUp').onclick=()=>{$('#clear').click();choose(items.find(y=>y.id==='drce'),true)}
  $('#original').onclick=()=>{if(d.draft!==x.proposal&&confirm('Restore the original proposal and discard wording edits?')){$('#draft').value=x.proposal;$('#draft').oninput()}}
  $('#prev').onclick=()=>choose(rows[i-1],true)
  $('#next').onclick=()=>choose(rows[i+1],true)

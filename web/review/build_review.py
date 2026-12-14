@@ -11,7 +11,15 @@ def generate(dest):
     edition=read('release')['revision']
     urls=read('urls')
     queue=[]
+    comparison_file=root/'comparisons.json'
+    comparisons=json.loads(comparison_file.read_text()) if comparison_file.exists() else {}
     def add(item):
+        if item['id'] in comparisons:
+            old=comparisons[item['id']]
+            item['note']=(item['before']+' '+item['note']).strip()
+            item['before']=old['before']
+            item['links']=old['links']
+            item['revised']=True
         item['version']=hashlib.sha256(json.dumps(item,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
         queue.append(item)
     def ref(k,a=''):

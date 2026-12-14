@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 
 review/proposals.md
+review/comparisons.json
 dist/review/
