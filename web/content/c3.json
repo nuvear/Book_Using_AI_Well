@@ -1,0 +1,416 @@
+[
+ {
+  "id": "w219",
+  "s": "Heading 1",
+  "t": "Chapter 3 · How a model is made, and what it knows"
+ },
+ {
+  "id": "w220",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w221",
+  "s": "Compact",
+  "t": "Describe the two stages that make an assistant: pre-training, which gives it knowledge, and post-training, which gives it its manner."
+ },
+ {
+  "id": "w222",
+  "s": "Compact",
+  "t": "Explain the knowledge cutoff, and why every model is somewhat out of date."
+ },
+ {
+  "id": "w223",
+  "s": "Compact",
+  "t": "Predict where a model’s recall will be reliable and where it will be vague, and say what a model can and cannot do with no tools attached."
+ },
+ {
+  "id": "w224",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w225",
+  "s": "Panel Idea",
+  "t": "An assistant’s model is made in two stages. Pre-training feeds it an enormous amount of text and has it predict the next token, over and over, until its parameters hold a compressed, blurred version of what it read. The result knows a lot but behaves like a document generator: it continues text rather than answering you. Post-training then teaches it to act as an assistant, using example conversations, human preferences and tasks whose answers can be checked automatically. Pre-training is so expensive that it happens rarely, so the model’s knowledge stops at a cutoff date. And because the compression is lossy, the model remembers what it saw often far better than what it saw rarely. Out of the box, it is a self-contained file: no calculator, no web, no access to your documents, unless the app adds them.",
+  "html": "An assistant’s model is made in two stages. <strong>Pre-training</strong> feeds it an enormous amount of text and has it predict the next token, over and over, until its parameters hold a compressed, blurred version of what it read. The result knows a lot but behaves like a document generator: it continues text rather than answering you. <strong>Post-training</strong> then teaches it to act as an assistant, using example conversations, human preferences and tasks whose answers can be checked automatically. Pre-training is so expensive that it happens rarely, so the model’s knowledge stops at a <strong>cutoff</strong> date. And because the compression is lossy, the model remembers what it saw often far better than what it saw rarely. Out of the box, it is a self-contained file: no calculator, no web, no access to your documents, unless the app adds them."
+ },
+ {
+  "id": "w226",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w227",
+  "s": "Heading 3",
+  "t": "Stage one: pre-training gives it knowledge"
+ },
+ {
+  "id": "w228",
+  "s": "First Paragraph",
+  "t": "Take a very large collection of text (web pages, books, articles, code, and increasingly images and transcripts), cut it into tokens, and train the network to predict each next token. Every wrong prediction nudges the parameters slightly. Repeat across the whole collection."
+ },
+ {
+  "id": "w229",
+  "s": "Body Text",
+  "t": "The scale is hard to picture. Moonshot AI’s Kimi K2, one of the few large models whose makers published the details, was pre-trained on about 15.5 trillion tokens, on the order of ten trillion words. Compare that with the model’s roughly one trillion parameters and you can see why the model cannot store what it read word for word. It keeps the gist: which words go together, how arguments are built, what is usually true about Paris or photosynthesis. Andrej Karpathy describes the result as a lossy, probabilistic zip file of the internet, which is a useful picture as long as you remember the word lossy.",
+  "html": "The scale is hard to picture. Moonshot AI’s Kimi K2, one of the few large models whose makers published the details, was pre-trained on about 15.5 trillion tokens, on the order of ten trillion words. Compare that with the model’s roughly one trillion parameters and you can see why the model cannot store what it read word for word. It keeps the gist: which words go together, how arguments are built, what is usually true about Paris or photosynthesis. Andrej Karpathy describes the result as a lossy, probabilistic zip file of the internet, which is a useful picture as long as you remember the word <em>lossy</em>."
+ },
+ {
+  "id": "w230",
+  "s": "Body Text",
+  "t": "Pre-training is also very expensive. In early 2025 Karpathy put a typical run at tens of millions of dollars and about three months. Epoch AI, which tracks these costs, estimates that the cost of the largest training runs has grown about 2.4 times a year since 2016, puts one 2025 frontier model’s training at around US$490 million, and projects that the largest runs will pass a billion dollars by 2027. Treat every figure as a sense of scale: the exact amounts are estimates, and providers rarely publish them."
+ },
+ {
+  "id": "w231",
+  "s": "Body Text",
+  "t": "What pre-training gives you is a base model. Ask a base model “What’s the capital of France?” and it may reply with three more quiz questions, because on the internet a question is often followed by more questions. It knows the answer, but it isn’t yet trying to help you.",
+  "html": "What pre-training gives you is a <strong>base model</strong>. Ask a base model “What’s the capital of France?” and it may reply with three more quiz questions, because on the internet a question is often followed by more questions. It knows the answer, but it isn’t yet trying to help you."
+ },
+ {
+  "id": "w232",
+  "s": "Heading 3",
+  "t": "Stage two: post-training gives it its manner"
+ },
+ {
+  "id": "w233",
+  "s": "First Paragraph",
+  "t": "Post-training turns the document generator into an assistant. It is much cheaper than pre-training and is done in several steps, which providers combine in different ways:",
+  "html": "<strong>Post-training</strong> turns the document generator into an assistant. It is much cheaper than pre-training and is done in several steps, which providers combine in different ways:"
+ },
+ {
+  "id": "w234",
+  "s": "Compact",
+  "t": "Supervised fine-tuning. The model is trained on many example conversations, written or reviewed by people, showing how a helpful assistant answers. It takes on that persona: it answers questions, follows instructions, declines some requests.",
+  "html": "<strong>Supervised fine-tuning.</strong> The model is trained on many example conversations, written or reviewed by people, showing how a helpful assistant answers. It takes on that persona: it answers questions, follows instructions, declines some requests."
+ },
+ {
+  "id": "w235",
+  "s": "Compact",
+  "t": "Learning from human preferences. People compare pairs of answers and say which is better; the model is trained to prefer the kind of answer people prefer. This is often called reinforcement learning from human feedback (RLHF).",
+  "html": "<strong>Learning from human preferences.</strong> People compare pairs of answers and say which is better; the model is trained to prefer the kind of answer people prefer. This is often called reinforcement learning from human feedback (RLHF)."
+ },
+ {
+  "id": "w236",
+  "s": "Compact",
+  "t": "Learning from checkable results. For maths, code and some other tasks, an answer can be checked automatically: the sum is right or wrong, the code passes its tests or doesn’t. The model is rewarded for reaching correct results, which trains it to work through problems step by step. This is a large part of how the “thinking” models in Chapter 7 are made.",
+  "html": "<strong>Learning from checkable results.</strong> For maths, code and some other tasks, an answer can be checked automatically: the sum is right or wrong, the code passes its tests or doesn’t. The model is rewarded for reaching correct results, which trains it to work through problems step by step. This is a large part of how the “thinking” models in Chapter 7 are made."
+ },
+ {
+  "id": "w237",
+  "s": "First Paragraph",
+  "t": "Kimi K2 shows the two stages side by side: Moonshot released both the base model and the post-trained assistant version, built from the same pre-training run. The knowledge is the same; the behaviour is not."
+ },
+ {
+  "id": "w238",
+  "s": "Body Text",
+  "t": "The resulting assistant combines the two: the knowledge from pre-training, and the manner, style and habits from post-training (Figure 3.1). That combination explains a lot. The confident, helpful tone comes from post-training. The facts, and the gaps in them, come from pre-training."
+ },
+ {
+  "id": "w239",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-3-1",
+  "w": 1300,
+  "h": 650,
+  "cap": "Figure 3.1 · Two stages make an assistant: pre-training gives it knowledge; post-training gives it its manner."
+ },
+ {
+  "id": "w240",
+  "s": "Image Caption",
+  "t": "Figure 3.1 · Two stages make an assistant: pre-training gives it knowledge; post-training gives it its manner."
+ },
+ {
+  "id": "w241",
+  "s": "Heading 3",
+  "t": "The knowledge cutoff"
+ },
+ {
+  "id": "w242",
+  "s": "First Paragraph",
+  "t": "Because pre-training is so costly, it isn’t repeated every week. The text a model learned from was collected up to some date, its knowledge cutoff, and after that come months of training, testing and release before you ever use it. By the time you are chatting with it, the gap between the cutoff and today is often many months and can be more than a year.",
+  "html": "Because pre-training is so costly, it isn’t repeated every week. The text a model learned from was collected up to some date, its <strong>knowledge cutoff</strong>, and after that come months of training, testing and release before you ever use it. By the time you are chatting with it, the gap between the cutoff and today is often many months and can be more than a year."
+ },
+ {
+  "id": "w243",
+  "s": "Body Text",
+  "t": "So a model, on its own, cannot know what happened last week, what a supplier’s price is now, or that your company changed its leave policy in October (Figure 3.2). It may say so. It may also guess, in the same confident tone it uses for things it does know."
+ },
+ {
+  "id": "w244",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-3-2",
+  "w": 1300,
+  "h": 550,
+  "cap": "Figure 3.2 · The knowledge cutoff. Everything after it is missing from the model unless you paste it in or the app searches for it."
+ },
+ {
+  "id": "w245",
+  "s": "Image Caption",
+  "t": "Figure 3.2 · The knowledge cutoff. Everything after it is missing from the model unless you paste it in or the app searches for it."
+ },
+ {
+  "id": "w246",
+  "s": "Body Text",
+  "t": "Recent information has to come in another way: you paste it in (Chapter 4), or the app uses a tool such as web search (Chapter 8). A little recent knowledge can come in through post-training, but not enough to rely on."
+ },
+ {
+  "id": "w247",
+  "s": "Body Text",
+  "t": "Providers usually publish each model’s cutoff. Asking the model is unreliable, because it may not know its own cutoff accurately. Appendix A lists the cutoffs of the main models as of mid-December 2026."
+ },
+ {
+  "id": "w248",
+  "s": "Heading 3",
+  "t": "It remembers the common and blurs the rare"
+ },
+ {
+  "id": "w249",
+  "s": "First Paragraph",
+  "t": "Much like a person, a model recalls what it met many times far better than what it met once. How often a topic appears in the training text roughly predicts how reliable the recall will be (Figure 3.3). Topics in between, such as a mid-sized company’s history or last year’s features of a popular product, are usually broadly right with details mixed up or out of date."
+ },
+ {
+  "id": "w250",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-3-3",
+  "w": 1300,
+  "h": 570,
+  "cap": "Figure 3.3 · The more often a topic appears in the training text, the better the model recalls it. Rare topics are where invention is most likely."
+ },
+ {
+  "id": "w251",
+  "s": "Image Caption",
+  "t": "Figure 3.3 · The more often a topic appears in the training text, the better the model recalls it. Rare topics are where invention is most likely."
+ },
+ {
+  "id": "w252",
+  "s": "Body Text",
+  "t": "A useful test: would I expect to find many web pages about this? Local, recent, niche, personal and organisation-specific topics are usually rare. For those, give the model the source rather than relying on its memory.",
+  "html": "A useful test: <em>would I expect to find many web pages about this?</em> Local, recent, niche, personal and organisation-specific topics are usually rare. For those, give the model the source rather than relying on its memory."
+ },
+ {
+  "id": "w253",
+  "s": "Heading 3",
+  "t": "A self-contained file, by default"
+ },
+ {
+  "id": "w254",
+  "s": "First Paragraph",
+  "t": "Everything so far describes the model itself. On its own it has no calculator, no way to run code, no web browser, and no access to your files or accounts. Tokens go in; tokens come out, generated from what it learned.",
+  "html": "Everything so far describes the model itself. On its own it has <strong>no calculator, no way to run code, no web browser, and no access to your files or accounts</strong>. Tokens go in; tokens come out, generated from what it learned."
+ },
+ {
+  "id": "w255",
+  "s": "Body Text",
+  "t": "Most chat apps now add tools on top: web search, a code runner, file reading, image generation, memory. When a tool is used, its results are placed into the conversation for the model to read, and the model then writes its answer from them (Figure 3.4)."
+ },
+ {
+  "id": "w256",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-3-4",
+  "w": 1300,
+  "h": 600,
+  "cap": "Figure 3.4 · On its own, the model only turns tokens into tokens. In an app, tools fetch, calculate or read, and their results go into the chat."
+ },
+ {
+  "id": "w257",
+  "s": "Image Caption",
+  "t": "Figure 3.4 · On its own, the model only turns tokens into tokens. In an app, tools fetch, calculate or read, and their results go into the chat."
+ },
+ {
+  "id": "w258",
+  "s": "Body Text",
+  "t": "That makes a big difference to reliability, and later chapters show how to tell when a tool was really used. But the model underneath is still the file described here, and when no tool runs, you get its recollection."
+ },
+ {
+  "id": "w259",
+  "s": "Heading 3",
+  "t": "If the model introduced itself honestly"
+ },
+ {
+  "id": "w260",
+  "s": "First Paragraph",
+  "t": "Put the chapter together and an assistant might describe itself like this:"
+ },
+ {
+  "id": "w261",
+  "s": "Block Text",
+  "t": "I’m a large file of numbers, made by training on a vast amount of text up to a certain date. I remember what I read often quite well, and what I read rarely only vaguely, and I can’t tell you which is which from the inside. My helpful manner was taught to me afterwards, with example conversations and people’s ratings. On my own I can’t look anything up, run a calculation or see your files. If something matters, show it to me."
+ },
+ {
+  "id": "w262",
+  "s": "First Paragraph",
+  "t": "(The idea of the honest self-introduction is Karpathy’s; this version is ours.)"
+ },
+ {
+  "id": "w263",
+  "s": "Heading 2",
+  "t": "Worked example: three questions about the Batam trip"
+ },
+ {
+  "id": "w264",
+  "s": "Panel Example",
+  "t": "Three colleagues are planning a short trip from Singapore to Batam. They ask an assistant, with no tools switched on:"
+ },
+ {
+  "id": "w265",
+  "s": "Compact",
+  "t": "“What is Batam known for?” Batam is widely written about; the answer (proximity to Singapore, resorts, golf, seafood, factories in industrial parks) is likely to be broadly right. A good starting point.",
+  "html": "<em>“</em><em>What is Batam known for?</em><em>”</em> Batam is widely written about; the answer (proximity to Singapore, resorts, golf, seafood, factories in industrial parks) is likely to be broadly right. A good starting point."
+ },
+ {
+  "id": "w266",
+  "s": "Compact",
+  "t": "“Which ferry operators run from HarbourFront to Batam Centre?” This is moderately common, but it changes. The answer may name the right operators, or ones that have since changed routes. It needs checking against current sources.",
+  "html": "<em>“</em><em>Which ferry operators run from HarbourFront to Batam Centre?</em><em>”</em> This is moderately common, but it changes. The answer may name the right operators, or ones that have since changed routes. It needs checking against current sources."
+ },
+ {
+  "id": "w267",
+  "s": "Compact",
+  "t": "“What time is the last ferry back from Batam Centre on a Sunday?” This is rare, specific and time-sensitive. A recalled answer could be months out of date or simply invented, and it would be written just as confidently as the first. This one must come from the operator’s current timetable (Chapters 8 and 17 follow it up).",
+  "html": "<em>“</em><em>What time is the last ferry back from Batam Centre on a Sunday?</em><em>”</em> This is rare, specific and time-sensitive. A recalled answer could be months out of date or simply invented, and it would be written just as confidently as the first. This one must come from the operator’s current timetable (Chapters 8 and 17 follow it up)."
+ },
+ {
+  "id": "w268",
+  "s": "Panel Example",
+  "t": "Same assistant, same tone, three very different levels of reliability. The difference lies in the question, not the answer."
+ },
+ {
+  "id": "w269",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w270",
+  "s": "Compact",
+  "t": "Find the published knowledge cutoff of the model you use (Appendix A, or the provider’s documentation). Then ask the model what its cutoff is. Do they agree?"
+ },
+ {
+  "id": "w271",
+  "s": "Compact",
+  "t": "Ask an assistant, with web search switched off, about something that happened in the last month. Does it say it can’t know, or does it answer anyway?"
+ },
+ {
+  "id": "w272",
+  "s": "Compact",
+  "t": "Pick a topic you know well but that is rarely written about: your own organisation, your neighbourhood, a niche technical standard. Ask three questions and grade each answer: right, partly right, or wrong. How did the confidence of the answers compare with their accuracy?"
+ },
+ {
+  "id": "w273",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w274",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w275",
+  "s": "Compact",
+  "t": "Assuming the model is current. Without a search tool, everything it says reflects the world as of its cutoff, at best.",
+  "html": "<strong>Assuming the model is current.</strong> Without a search tool, everything it says reflects the world as of its cutoff, at best."
+ },
+ {
+  "id": "w276",
+  "s": "Compact",
+  "t": "Asking the model about itself. Its statements about its own cutoff, size or training are not reliable; the provider’s documentation is.",
+  "html": "<strong>Asking the model about itself.</strong> Its statements about its own cutoff, size or training are not reliable; the provider’s documentation is."
+ },
+ {
+  "id": "w277",
+  "s": "Compact",
+  "t": "Reading politeness as reliability. The friendly, confident manner was trained in separately from the knowledge. They don’t move together.",
+  "html": "<strong>Reading politeness as reliability.</strong> The friendly, confident manner was trained in separately from the knowledge. They don’t move together."
+ },
+ {
+  "id": "w278",
+  "s": "Compact",
+  "t": "Using recall for rare facts. Names, dates, figures and policies about small or local subjects are where invention is most likely.",
+  "html": "<strong>Using recall for rare facts.</strong> Names, dates, figures and policies about small or local subjects are where invention is most likely."
+ },
+ {
+  "id": "w280",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w281",
+  "s": "Panel Check",
+  "t": "Before you rely on what a model remembers, ask two questions: could this have changed since the cutoff? and would I find many web pages about it? If the first answer is yes, or the second is no, get the fact from a current source.",
+  "html": "Before you rely on what a model <em>remembers</em>, ask two questions: <strong>could this have changed since the cutoff?</strong> and <strong>would I find many web pages about it?</strong> If the first answer is yes, or the second is no, get the fact from a current source."
+ },
+ {
+  "id": "w282",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w283",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w284",
+  "s": "Panel Reflection",
+  "t": "1. List three questions you have asked AI whose answers could have changed since the model’s cutoff.",
+  "html": "<strong>1.</strong><strong> </strong><strong>List three questions you have asked AI whose answers could have changed since the model’s cutoff.</strong>"
+ },
+ {
+  "id": "w289",
+  "s": "Panel Reflection",
+  "t": "2. Which topics in your work are rare on the internet? Where would you get the source instead of relying on recall?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Which topics in your work are rare on the internet? Where would you get the source instead of relying on recall?</strong>"
+ },
+ {
+  "id": "w294",
+  "s": "Panel Reflection",
+  "t": "3. Explain pre-training and post-training to a colleague in two sentences of your own.",
+  "html": "<strong>3.</strong><strong> </strong><strong>Explain pre-training and post-training to a colleague in two sentences of your own.</strong>"
+ },
+ {
+  "id": "w299",
+  "s": "Panel Reflection",
+  "t": "4. Recall a time an assistant sounded sure and was wrong. Was the topic common or rare?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Recall a time an assistant sounded sure and was wrong. Was the topic common or rare?</strong>"
+ },
+ {
+  "id": "w304",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w305",
+  "s": "Panel Change",
+  "t": "Cutoff dates, training costs and the post-training methods described here change with every model generation; Appendix A has the cutoffs as of mid-December 2026. The two-stage recipe itself, and the lossy nature of what a model remembers, have held since the first chat assistants."
+ },
+ {
+  "id": "w306",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w307",
+  "s": "Compact",
+  "t": "Kimi Team, “Kimi K2: Open Agentic Intelligence”, technical report (arXiv 2507.20534, July 2025): https://arxiv.org/abs/2507.20534. Parameter count, pre-training tokens, base and instruct releases, post-training methods."
+ },
+ {
+  "id": "w308",
+  "s": "Compact",
+  "t": "B. Cottier, R. Rahman, L. Fattorini, N. Maslej and D. Owen, “The rising costs of training frontier AI models” (Epoch AI, 2024; arXiv 2405.21015): https://arxiv.org/abs/2405.21015. Growth rate of about 2.4 times a year; projection beyond US$1 billion by 2027."
+ },
+ {
+  "id": "w309",
+  "s": "Compact",
+  "t": "Epoch AI, data insight on the resources used to train Grok 4: https://epoch.ai/data-insights/grok-4-training-resources. Estimated cost of about US$490 million."
+ },
+ {
+  "id": "w310",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), as a reference for the zip-file picture, his early-2025 cost figures, and the idea of the honest self-introduction."
+ }
+]

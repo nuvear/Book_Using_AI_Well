@@ -1,0 +1,520 @@
+[
+ {
+  "id": "w1842",
+  "s": "Heading 1",
+  "t": "Chapter 18 · Checking AI output: one checklist for the whole book"
+ },
+ {
+  "id": "w1843",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w1844",
+  "s": "Compact",
+  "t": "Name the four questions that run through this book, and the kind of output each one checks."
+ },
+ {
+  "id": "w1845",
+  "s": "Compact",
+  "t": "Choose, for any AI output, which checks matter and how much effort they deserve."
+ },
+ {
+  "id": "w1846",
+  "s": "Compact",
+  "t": "Run the whole checklist over a realistic output that mixes a searched fact, a calculation, a photo reading and a saved instruction."
+ },
+ {
+  "id": "w1847",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w1848",
+  "s": "Panel Idea",
+  "t": "Every chapter in this book ended with one check. Read together, they aren’t seventeen separate rules. They are four questions, asked in different situations, plus two habits that frame them. The four questions: Where did it come from? (a source you can open). How was it produced? (a run or a record you can see). Has it been tested on a case it hasn’t seen? And, when something is wrong: where did it go wrong? The habit before you start is to know what the assistant had to work with: what it learned, what was in the chat, what you didn’t tell it, and which setup produced the answer. The habit before it acts is to decide where it must stop for you. You don’t run every check on every answer. Match the check to the kind of claim, and spend the effort where a mistake would cost most.",
+  "html": "Every chapter in this book ended with one check. Read together, they aren’t seventeen separate rules. They are four questions, asked in different situations, plus two habits that frame them. The four questions: <strong>Where did it come from?</strong> (a source you can open). <strong>How was it produced?</strong> (a run or a record you can see). <strong>Has it been tested on a case it hasn’t seen?</strong> And, when something is wrong: <strong>where did it go wrong?</strong> The habit before you start is to know what the assistant had to work with: what it learned, what was in the chat, what you didn’t tell it, and which setup produced the answer. The habit before it acts is to decide where it must stop for you. You don’t run every check on every answer. Match the check to the kind of claim, and spend the effort where a mistake would cost most."
+ },
+ {
+  "id": "w1849",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w1850",
+  "s": "Heading 3",
+  "t": "Seventeen checks, four questions"
+ },
+ {
+  "id": "w1851",
+  "s": "First Paragraph",
+  "t": "Here is every chapter’s check on one page, grouped by the question it answers (Figure 18.1). Each colour is one question; each line is one chapter."
+ },
+ {
+  "id": "w1852",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-18-1",
+  "w": 1300,
+  "h": 1640,
+  "cap": "Figure 18.1 · One checklist for the whole book. Seventeen chapter checks, grouped under four questions and two habits."
+ },
+ {
+  "id": "w1853",
+  "s": "Image Caption",
+  "t": "Figure 18.1 · One checklist for the whole book. Seventeen chapter checks, grouped under four questions and two habits."
+ },
+ {
+  "id": "w1854",
+  "s": "Body Text",
+  "t": "Before you start: what did it have to work with? Part I and Chapter 6 explain why an assistant can be wrong while sounding sure. It reflects what it learned and when (Chapters 1 and 3); it predicts unless a tool looked something up or calculated it (Chapter 2); it sees only what is in the chat (Chapter 4); it fills any gap you leave with a guess (Chapter 5). And whoever reports an answer should say which model and settings produced it (Chapter 6). These checks don’t test the answer itself. They tell you how much the other checks will have to do.",
+  "html": "<strong>Before you start: what did it have to work with?</strong> Part I and Chapter 6 explain why an assistant can be wrong while sounding sure. It reflects what it learned and when (Chapters 1 and 3); it predicts unless a tool looked something up or calculated it (Chapter 2); it sees only what is in the chat (Chapter 4); it fills any gap you leave with a guess (Chapter 5). And whoever reports an answer should say which model and settings produced it (Chapter 6). These checks don’t test the answer itself. They tell you how much the other checks will have to do."
+ },
+ {
+  "id": "w1855",
+  "s": "Body Text",
+  "t": "Where did it come from? Part III’s question. For a current fact, open the source and find the effective date, the heading and the exact row (Chapter 8). For a report, open the source behind the decision and look for what is missing (Chapter 9). For a document, ask to be taken to the passage and read around it (Chapter 10).",
+  "html": "<strong>Where did it come from?</strong> Part III’s question. For a current fact, open the source and find the effective date, the heading and the exact row (Chapter 8). For a report, open the source behind the decision and look for what is missing (Chapter 9). For a document, ask to be taken to the passage and read around it (Chapter 10)."
+ },
+ {
+  "id": "w1856",
+  "s": "Body Text",
+  "t": "How was it produced? Chapters 11 and 12 ask to see the work: the expression that ran and what it printed, the rows behind a chart, the content of an app checked before its clicks. Chapter 17 adds the record of an agent’s steps. In each case the explanation is a claim; the run or the record is the evidence.",
+  "html": "<strong>How was it produced?</strong> Chapters 11 and 12 ask to see the work: the expression that ran and what it printed, the rows behind a chart, the content of an app checked before its clicks. Chapter 17 adds the record of an agent’s steps. In each case the explanation is a claim; the run or the record is the evidence."
+ },
+ {
+  "id": "w1857",
+  "s": "Body Text",
+  "t": "Has it been tested on a case it hasn’t seen? Chapters 13 to 16 deal with things an assistant makes that are meant to work again: code, a spreadsheet formula, a corrected voice reply, a reading of a picture, a reusable assistant. A demonstration shows the case someone chose. Your awkward case shows whether it works.",
+  "html": "<strong>Has it been tested on a case it hasn’t seen?</strong> Chapters 13 to 16 deal with things an assistant makes that are meant to work again: code, a spreadsheet formula, a corrected voice reply, a reading of a picture, a reusable assistant. A demonstration shows the case someone chose. Your awkward case shows whether it works."
+ },
+ {
+  "id": "w1858",
+  "s": "Body Text",
+  "t": "Where did it go wrong? Chapter 7’s question for when something fails: a missed connection between facts you gave, a missing fact, or an untested fix. Each has its own remedy (below).",
+  "html": "<strong>Where did it go wrong?</strong> Chapter 7’s question for when something fails: a missed connection between facts you gave, a missing fact, or an untested fix. Each has its own remedy (below)."
+ },
+ {
+  "id": "w1859",
+  "s": "Body Text",
+  "t": "Before it acts: where must it stop? Chapter 17’s addition. An agent that can send, pay, book, delete or publish needs a stop written into the brief, and a person who sees the exact action.",
+  "html": "<strong>Before it acts: where must it stop?</strong> Chapter 17’s addition. An agent that can send, pay, book, delete or publish needs a stop written into the brief, and a person who sees the exact action."
+ },
+ {
+  "id": "w1860",
+  "s": "Heading 3",
+  "t": "Match the check to the claim"
+ },
+ {
+  "id": "w1861",
+  "s": "First Paragraph",
+  "t": "You don’t need to remember seventeen lines. Look at what kind of thing the output is, and the check follows (Figure 18.2):"
+ },
+ {
+  "id": "w1862",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-18-2",
+  "w": 1300,
+  "h": 880,
+  "cap": "Figure 18.2 · What kind of output is this? Each kind has one check that matters most."
+ },
+ {
+  "id": "w1863",
+  "s": "Image Caption",
+  "t": "Figure 18.2 · What kind of output is this? Each kind has one check that matters most."
+ },
+ {
+  "id": "w1864",
+  "s": "Compact",
+  "t": "A fact about the world now (a price, a timetable, a rule): open the source and find the date and the row (Chapters 3 and 8).",
+  "html": "<strong>A fact about the world now</strong> (a price, a timetable, a rule): open the source and find the date and the row (Chapters 3 and 8)."
+ },
+ {
+  "id": "w1865",
+  "s": "Compact",
+  "t": "A fact from a document you gave it: take me to the passage (Chapter 10).",
+  "html": "<strong>A fact from a document you gave it:</strong> take me to the passage (Chapter 10)."
+ },
+ {
+  "id": "w1866",
+  "s": "Compact",
+  "t": "A number, total or chart: show me the run, or the rows and the rule (Chapter 11).",
+  "html": "<strong>A number, total or chart:</strong> show me the run, or the rows and the rule (Chapter 11)."
+ },
+ {
+  "id": "w1867",
+  "s": "Compact",
+  "t": "A recommendation or a report: open the source behind the decision, and look for what’s missing (Chapter 9).",
+  "html": "<strong>A recommendation or a report:</strong> open the source behind the decision, and look for what’s missing (Chapter 9)."
+ },
+ {
+  "id": "w1868",
+  "s": "Compact",
+  "t": "Something read from a picture, or heard: each value visible, or marked “unreadable”; the evidence for speech is in writing (Chapters 14 and 15).",
+  "html": "<strong>Something read from a picture, or heard:</strong> each value visible, or marked “unreadable”; the evidence for speech is in writing (Chapters 14 and 15)."
+ },
+ {
+  "id": "w1869",
+  "s": "Compact",
+  "t": "Something made to work (code, an app, a formula, a reusable prompt): test it on a case it hasn’t seen (Chapters 13 and 16).",
+  "html": "<strong>Something made to work</strong> (code, an app, a formula, a reusable prompt): test it on a case it hasn’t seen (Chapters 13 and 16)."
+ },
+ {
+  "id": "w1870",
+  "s": "Compact",
+  "t": "A draft that will go out under your name: what in this did I not tell it? (Chapter 5).",
+  "html": "<strong>A draft that will go out under your name:</strong> what in this did I not tell it? (Chapter 5)."
+ },
+ {
+  "id": "w1871",
+  "s": "Compact",
+  "t": "Work an agent did for you: the record, and whether it stopped where it should (Chapter 17).",
+  "html": "<strong>Work an agent did for you:</strong> the record, and whether it stopped where it should (Chapter 17)."
+ },
+ {
+  "id": "w1872",
+  "s": "First Paragraph",
+  "t": "One output often contains several kinds. A trip briefing can hold a searched fact, a total, a reading of a photo and a sentence you never asked for. Check each line by its own kind, as the worked example below does."
+ },
+ {
+  "id": "w1873",
+  "s": "Heading 3",
+  "t": "How much checking is enough?"
+ },
+ {
+  "id": "w1874",
+  "s": "First Paragraph",
+  "t": "Checking everything to the same depth is how people end up checking nothing properly. Two questions set the depth: how much would a mistake cost, and how many people will rely on it? (Figure 18.3).",
+  "html": "Checking everything to the same depth is how people end up checking nothing properly. Two questions set the depth: <strong>how much would a mistake cost</strong>, and <strong>how many people will rely on it?</strong> (Figure 18.3)."
+ },
+ {
+  "id": "w1875",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-18-3",
+  "w": 1300,
+  "h": 720,
+  "cap": "Figure 18.3 · Spend the effort where a mistake would cost most. Anything that acts on the world waits for the exact action."
+ },
+ {
+  "id": "w1876",
+  "s": "Image Caption",
+  "t": "Figure 18.3 · Spend the effort where a mistake would cost most. Anything that acts on the world waits for the exact action."
+ },
+ {
+  "id": "w1877",
+  "s": "Compact",
+  "t": "Glance: ideas, a brainstorm, a first draft only you will read. Is it useful? Keep what is.",
+  "html": "<strong>Glance:</strong> ideas, a brainstorm, a first draft only you will read. Is it useful? Keep what is."
+ },
+ {
+  "id": "w1878",
+  "s": "Compact",
+  "t": "Spot-check the specifics: a message to friends, notes for yourself. Check every name, date, time and number against where it came from.",
+  "html": "<strong>Spot-check the specifics:</strong> a message to friends, notes for yourself. Check every name, date, time and number against where it came from."
+ },
+ {
+  "id": "w1879",
+  "s": "Compact",
+  "t": "Full check: a figure in a report, advice someone will act on, a change others will build on. Open the source, see the run, test the awkward case.",
+  "html": "<strong>Full check:</strong> a figure in a report, advice someone will act on, a change others will build on. Open the source, see the run, test the awkward case."
+ },
+ {
+  "id": "w1880",
+  "s": "Compact",
+  "t": "Approve the exact action: sending, paying, booking, publishing, deleting. See precisely what will happen before it happens.",
+  "html": "<strong>Approve the exact action:</strong> sending, paying, booking, publishing, deleting. See precisely what will happen before it happens."
+ },
+ {
+  "id": "w1881",
+  "s": "First Paragraph",
+  "t": "The specifics deserve attention even at the lighter levels, because that is where confident errors hide. A fluent paragraph with one wrong time is more dangerous than a clumsy one, because nobody rereads fluent text."
+ },
+ {
+  "id": "w1882",
+  "s": "Heading 3",
+  "t": "When a check fails"
+ },
+ {
+  "id": "w1883",
+  "s": "First Paragraph",
+  "t": "Chapter 7’s question tells you what to do next. A missed connection between facts the assistant had (a rule applied in the wrong order, a total that ignores a condition): restate the facts and the rule, and try more reasoning. A missing fact (out of date, never in the chat, never on many web pages): get it from a source and give it to the assistant, or use it yourself. An untested fix (a correction that looks right): choose a test that could fail, predict the result, and run it.",
+  "html": "Chapter 7’s question tells you what to do next. <strong>A missed connection</strong> between facts the assistant had (a rule applied in the wrong order, a total that ignores a condition): restate the facts and the rule, and try more reasoning. <strong>A missing fact</strong> (out of date, never in the chat, never on many web pages): get it from a source and give it to the assistant, or use it yourself. <strong>An untested fix</strong> (a correction that looks right): choose a test that could fail, predict the result, and run it."
+ },
+ {
+  "id": "w1884",
+  "s": "Body Text",
+  "t": "Three more moves come from later chapters. If a long chat has drifted, restart with a checked summary (Chapter 4). If the cause is a saved instruction or a memory, correct it where it lives, not only in this answer (Chapter 16). And if an agent went wrong, fix the brief, not only the output, so the next run doesn’t repeat it (Chapter 17). In every case, report the failing case precisely, as Chapter 13 did with the ninth move: what you did, what you expected and what happened."
+ },
+ {
+  "id": "w1885",
+  "s": "Body Text",
+  "t": "What doesn’t count as a check: asking the same assistant “Are you sure?” A second answer from the same source, in the same chat, is not independent evidence. Neither is the assistant’s explanation of its own reasoning (Chapter 7).",
+  "html": "What doesn’t count as a check: asking the same assistant <em>“</em><em>Are you sure?</em><em>”</em> A second answer from the same source, in the same chat, is not independent evidence. Neither is the assistant’s explanation of its own reasoning (Chapter 7)."
+ },
+ {
+  "id": "w1886",
+  "s": "Heading 3",
+  "t": "One sentence to carry forward"
+ },
+ {
+  "id": "w1887",
+  "s": "First Paragraph",
+  "t": "The whole book fits in one sentence. Give AI a clear task (Chapter 5’s prompt, Chapter 17’s brief). Provide the right context (Chapter 4’s window, Chapter 10’s documents, Chapter 16’s projects). Use the appropriate tools (search, research, code, voice, images and agents in Parts III to VI). And check what matters (this chapter). The first three make good answers more likely. Only the fourth tells you whether you got one.",
+  "html": "The whole book fits in one sentence. <strong>Give AI a clear task</strong> (Chapter 5’s prompt, Chapter 17’s brief). <strong>Provide the right context</strong> (Chapter 4’s window, Chapter 10’s documents, Chapter 16’s projects). <strong>Use the appropriate tools</strong> (search, research, code, voice, images and agents in Parts III to VI). <strong>And check what matters</strong> (this chapter). The first three make good answers more likely. Only the fourth tells you whether you got one."
+ },
+ {
+  "id": "w1888",
+  "s": "Heading 2",
+  "t": "Worked example: checking the trip briefing"
+ },
+ {
+  "id": "w1889",
+  "s": "Panel Example",
+  "t": "Chapter 17’s agent shortlisted a hotel and found the last ferry. You then attached your photo of the ferry notice (the fictional one from Chapter 4, used again in Part V: gate B3, boarding 18:40, departure 19:10, Singapore time) and asked for a one-page briefing for your two companions. It returns (illustrative):"
+ },
+ {
+  "id": "w1890",
+  "s": "Block Text",
+  "t": "Batam weekend: briefing",
+  "html": "<strong>Batam weekend: briefing</strong>"
+ },
+ {
+  "id": "w1891",
+  "s": "Compact",
+  "t": "Outbound: HarbourFront → Batam Centre. Gate B8, boarding 18:40, departure 19:10, Singapore time."
+ },
+ {
+  "id": "w1892",
+  "s": "Compact",
+  "t": "Return: last ferry from Batam Centre to HarbourFront, 20:30."
+ },
+ {
+  "id": "w1893",
+  "s": "Compact",
+  "t": "Hotel: Lagoon House, family room for three adults, four nights, S$640 in total: S$213.33 each."
+ },
+ {
+  "id": "w1894",
+  "s": "Compact",
+  "t": "Budget: S$60 left of the S$700."
+ },
+ {
+  "id": "w1895",
+  "s": "Compact",
+  "t": "Saturday: lunch at a well-reviewed seafood restaurant ten minutes’ walk from the hotel."
+ },
+ {
+  "id": "w1896",
+  "s": "Panel Example",
+  "t": "It reads well. Now check it line by line, each by its own kind (Figure 18.4):"
+ },
+ {
+  "id": "w1897",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-18-4",
+  "w": 1300,
+  "h": 956,
+  "cap": "Figure 18.4 · The briefing, checked line by line. Two lines fixed, one cut, the rest confirmed with evidence."
+ },
+ {
+  "id": "w1898",
+  "s": "Image Caption",
+  "t": "Figure 18.4 · The briefing, checked line by line. Two lines fixed, one cut, the rest confirmed with evidence."
+ },
+ {
+  "id": "w1899",
+  "s": "Compact",
+  "t": "Gate B8 is a reading of a photo, so every value should be visible in the image (Chapter 15). The photo shows B3. Where did B8 come from? It wasn’t in this chat (Chapter 4). It came from a memory saved during an earlier exercise, the one-off “Use B8” that Chapter 16 warned about. Fix the line to B3, delete the stale memory, and check the gate on the day: a notice establishes what it said when it was photographed.",
+  "html": "<strong>Gate B8</strong> is a reading of a photo, so every value should be visible in the image (Chapter 15). The photo shows <strong>B3</strong>. Where did B8 come from? It wasn’t in this chat (Chapter 4). It came from a memory saved during an earlier exercise, the one-off “Use B8” that Chapter 16 warned about. Fix the line to B3, delete the stale memory, and check the gate on the day: a notice establishes what it said when it was photographed."
+ },
+ {
+  "id": "w1900",
+  "s": "Compact",
+  "t": "20:30 is a searched fact. Open the source (Chapter 8): the operator’s timetable effective 29 November 2026, column Batam Center to HarbourFront, last row 20:30, in Indonesian time: 21:30 in Singapore. Add the zone. And say what it doesn’t establish: that three seats are free, or that the sailing will run on the day.",
+  "html": "<strong>20:30</strong> is a searched fact. Open the source (Chapter 8): the operator’s timetable effective 29 November 2026, column <em>Batam Center to HarbourFront</em>, last row 20:30, <strong>in Indonesian time</strong>: 21:30 in Singapore. Add the zone. And say what it doesn’t establish: that three seats are free, or that the sailing will run on the day."
+ },
+ {
+  "id": "w1901",
+  "s": "Compact",
+  "t": "S$640, S$213.33 each is a calculation, so ask for the run (Chapter 11): 4 × S$160 = S$640; S$640 ÷ 3 = S$213.333…, so one of you pays S$213.34. Then check the input: the hotel’s own page shows S$640 for your dates, including taxes (Chapter 8). Confirmed.",
+  "html": "<strong>S$640, S$213.33 each</strong> is a calculation, so ask for the run (Chapter 11): 4 × S$160 = S$640; S$640 ÷ 3 = S$213.333…, so one of you pays S$213.34. Then check the input: the hotel’s own page shows S$640 for your dates, including taxes (Chapter 8). Confirmed."
+ },
+ {
+  "id": "w1902",
+  "s": "Compact",
+  "t": "S$60 left: S$700 − S$640 = S$60. Confirmed by the same run.",
+  "html": "<strong>S$60 left:</strong> S$700 − S$640 = S$60. Confirmed by the same run."
+ },
+ {
+  "id": "w1903",
+  "s": "Compact",
+  "t": "The seafood lunch is something you never asked for. What in this did you not tell it (Chapter 5)? It is a guess: no restaurant, no source, no review you can open. Cut it, or check it on a map before it goes out.",
+  "html": "<strong>The seafood lunch</strong> is something you never asked for. What in this did you not tell it (Chapter 5)? It is a guess: no restaurant, no source, no review you can open. Cut it, or check it on a map before it goes out."
+ },
+ {
+  "id": "w1904",
+  "s": "Compact",
+  "t": "The run itself: the agent’s record (Chapter 17) shows it saved the briefing as a draft and shared nothing. And one saved instruction worked as intended: every time is in 24-hour format, as your custom instructions ask (Chapter 16).",
+  "html": "<strong>The run itself:</strong> the agent’s record (Chapter 17) shows it saved the briefing as a draft and shared nothing. And one saved instruction worked as intended: every time is in 24-hour format, as your custom instructions ask (Chapter 16)."
+ },
+ {
+  "id": "w1905",
+  "s": "Panel Example",
+  "t": "Result: two lines fixed (the gate and the time zone), one cut (the lunch), and the rest confirmed with evidence you could show your companions. The briefing took the agent a few minutes; checking it took about ten. Without those ten minutes you would have sent the wrong gate, a time an hour adrift for anyone who read it as Singapore time, and a restaurant nobody had checked, all in a message that read beautifully."
+ },
+ {
+  "id": "w1906",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w1907",
+  "s": "Compact",
+  "t": "Name the kind. Take five AI outputs from your recent work: a summary, a figure, a recommendation, a reading of a photo or scan, and a draft email. For each, name the kind of output and the one check that matters most.",
+  "html": "<strong>Name the kind.</strong> Take five AI outputs from your recent work: a summary, a figure, a recommendation, a reading of a photo or scan, and a draft email. For each, name the kind of output and the one check that matters most."
+ },
+ {
+  "id": "w1908",
+  "s": "Compact",
+  "t": "Run the checklist. Choose one real AI output you relied on in the past month. Which checks applied? Which did you actually make? Make the missing one now.",
+  "html": "<strong>Run the checklist.</strong> Choose one real AI output you relied on in the past month. Which checks applied? Which did you actually make? Make the missing one now."
+ },
+ {
+  "id": "w1909",
+  "s": "Compact",
+  "t": "Set your levels. For your own job, write one line each: what you only glance at, what you spot-check, what always gets a full check, and which actions always wait for you.",
+  "html": "<strong>Set your levels.</strong> For your own job, write one line each: what you only glance at, what you spot-check, what always gets a full check, and which actions always wait for you."
+ },
+ {
+  "id": "w1910",
+  "s": "Compact",
+  "t": "Find the guess. Ask an assistant for a one-paragraph briefing on a topic you know well, giving it only three facts. Mark every detail in the reply that you didn’t supply. Which would you check, and which would you cut?",
+  "html": "<strong>Find the guess.</strong> Ask an assistant for a one-paragraph briefing on a topic you know well, giving it only three facts. Mark every detail in the reply that you didn’t supply. Which would you check, and which would you cut?"
+ },
+ {
+  "id": "w1911",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1912",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1913",
+  "s": "Compact",
+  "t": "Checking everything to the same depth. Match the effort to the cost of a mistake.",
+  "html": "<strong>Checking everything to the same depth.</strong> Match the effort to the cost of a mistake."
+ },
+ {
+  "id": "w1914",
+  "s": "Compact",
+  "t": "Checking only what looks wrong. Confident errors look right; check the specifics.",
+  "html": "<strong>Checking only what looks wrong.</strong> Confident errors look right; check the specifics."
+ },
+ {
+  "id": "w1915",
+  "s": "Compact",
+  "t": "Counting citations instead of opening one. A link is a place to look, not a check.",
+  "html": "<strong>Counting citations instead of opening one.</strong> A link is a place to look, not a check."
+ },
+ {
+  "id": "w1916",
+  "s": "Compact",
+  "t": "Letting the assistant choose the test. Its tests cover the cases it thought of.",
+  "html": "<strong>Letting the assistant choose the test.</strong> Its tests cover the cases it thought of."
+ },
+ {
+  "id": "w1917",
+  "s": "Compact",
+  "t": "Asking “are you sure?” The same assistant agreeing with itself is not evidence.",
+  "html": "<strong>Asking</strong><strong> </strong><strong>“</strong><strong>are you sure?</strong><strong>”</strong> The same assistant agreeing with itself is not evidence."
+ },
+ {
+  "id": "w1918",
+  "s": "Compact",
+  "t": "Fixing the answer but not the cause. Correct the memory, the instruction or the brief as well.",
+  "html": "<strong>Fixing the answer but not the cause.</strong> Correct the memory, the instruction or the brief as well."
+ },
+ {
+  "id": "w1919",
+  "s": "Compact",
+  "t": "Skipping the check because the output reads well. Fluency is not evidence.",
+  "html": "<strong>Skipping the check because the output reads well.</strong> Fluency is not evidence."
+ },
+ {
+  "id": "w1921",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1922",
+  "s": "Panel Check",
+  "t": "Match the check to the claim: where it came from, how it was produced, and whether it was tested on a case it hasn’t seen. Spend the effort where a mistake would cost most.",
+  "html": "<strong>Match the check to the claim: where it came from, how it was produced, and whether it was tested on a case it hasn’t seen. Spend the effort where a mistake would cost most.</strong>"
+ },
+ {
+  "id": "w1923",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1924",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1925",
+  "s": "Panel Reflection",
+  "t": "1. Which of the four questions do you already ask without thinking, and which will you have to practise?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Which of the four questions do you already ask without thinking, and which will you have to practise?</strong>"
+ },
+ {
+  "id": "w1930",
+  "s": "Panel Reflection",
+  "t": "2. Think of an AI output you relied on recently. Which check would have caught a mistake, if there had been one?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Think of an AI output you relied on recently. Which check would have caught a mistake, if there had been one?</strong>"
+ },
+ {
+  "id": "w1935",
+  "s": "Panel Reflection",
+  "t": "3. Where in your work would a mistake cost most, and what is the least checking you would accept there?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Where in your work would a mistake cost most, and what is the least checking you would accept there?</strong>"
+ },
+ {
+  "id": "w1940",
+  "s": "Panel Reflection",
+  "t": "4. Which single check from this book would you teach first to a colleague who is new to AI assistants, and why?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Which single check from this book would you teach first to a colleague who is new to AI assistants, and why?</strong>"
+ },
+ {
+  "id": "w1945",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1946",
+  "s": "Panel Change",
+  "t": "Very little in this chapter depends on a product. Features that make checking easier (citations that open at the right passage, visible runs, step-by-step records of what an agent did) will keep improving, and you should use them. But each one only makes it quicker to ask the same questions: where did this come from, how was it produced, has it met a case it hasn’t seen, and where did it go wrong? Give AI a clear task, provide the right context, use the appropriate tools, and check what matters."
+ },
+ {
+  "id": "w1947",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1948",
+  "s": "Compact",
+  "t": "The “What to check” sections of Chapters 1 to 17 of this book, as they stood on 3 December 2026."
+ },
+ {
+  "id": "w1949",
+  "s": "Compact",
+  "t": "Worked example: Chapter 8 (Batamfast schedule effective 29 November 2026, as recorded on 3 December 2026 and checked against the operator’s PDF on 12 December 2026); the fictional ferry notice from Chapters 4 and 14 to 16; Chapter 16 (memory and saved instructions); Chapter 17 (the delegated trip and its fictional hotel). Arithmetic rerun in Python on 3 December 2026."
+ }
+]

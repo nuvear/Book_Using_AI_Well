@@ -1,0 +1,569 @@
+[
+ {
+  "id": "w2311",
+  "s": "Heading 1",
+  "t": "Appendix E · Exercises and answers"
+ },
+ {
+  "id": "w2312",
+  "s": "First Paragraph",
+  "t": "Every chapter ends with a short “Try it” section. The answers are collected here, chapter by chapter, so you can try each exercise before you read its answer. Many exercises ask you to use your own app on your own plan: there is no single right answer to those, so the answer describes what a good result looks like and what to record. The last section prints the two short Python scripts that reproduce the numbers used in Chapters 7 and 11, with what they printed."
+ },
+ {
+  "id": "w2313",
+  "s": "Heading 2",
+  "t": "Chapter 1 · What AI is, and where today’s assistants fit"
+ },
+ {
+  "id": "w2314",
+  "s": "First Paragraph",
+  "t": "For each system, decide whether it is (a) rule-based AI, (b) machine learning, or (c) not AI at all. Then say what you would check before trusting its output."
+ },
+ {
+  "id": "w2315",
+  "s": "Compact",
+  "t": "A thermostat that switches the air-conditioning on above 25 °C. Not AI in any useful sense: a single fixed rule. Check the sensor, not the logic.",
+  "html": "<em>A thermostat that switches the air-conditioning on above 25 °C.</em> Not AI in any useful sense: a single fixed rule. Check the sensor, not the logic."
+ },
+ {
+  "id": "w2316",
+  "s": "Compact",
+  "t": "Your email provider’s spam filter. Machine learning. Check your spam folder now and then for real messages it caught wrongly.",
+  "html": "<em>Your email provider’s spam filter.</em> Machine learning. Check your spam folder now and then for real messages it caught wrongly."
+ },
+ {
+  "id": "w2317",
+  "s": "Compact",
+  "t": "A chess app’s “beginner” opponent that follows a fixed opening book and simple rules. Rule-based AI. Its behaviour is predictable; there is little to check.",
+  "html": "<em>A chess app’s</em><em> </em><em>“</em><em>beginner</em><em>”</em><em> </em><em>opponent that follows a fixed opening book and simple rules.</em> Rule-based AI. Its behaviour is predictable; there is little to check."
+ },
+ {
+  "id": "w2318",
+  "s": "Compact",
+  "t": "A chat assistant that drafts a reply to a customer complaint. Machine learning (deep learning, generative). Check every fact, figure, promise and the tone before sending.",
+  "html": "<em>A chat assistant that drafts a reply to a customer complaint.</em> Machine learning (deep learning, generative). Check every fact, figure, promise and the tone before sending."
+ },
+ {
+  "id": "w2319",
+  "s": "Compact",
+  "t": "A bank’s system that blocks a card payment as “unusual for you”. Machine learning, usually combined with rules. When it blocks you wrongly, the bank’s review process, not the model, is your route to a fix.",
+  "html": "<em>A bank’s system that blocks a card payment as</em><em> </em><em>“</em><em>unusual for you</em><em>”</em><em>.</em> Machine learning, usually combined with rules. When it blocks you wrongly, the bank’s review process, not the model, is your route to a fix."
+ },
+ {
+  "id": "w2320",
+  "s": "Heading 2",
+  "t": "Chapter 2 · Inside a language model: tokens and prediction"
+ },
+ {
+  "id": "w2321",
+  "s": "Compact",
+  "t": "Open a free tokenizer viewer and paste the name of your company… Answers vary. Rare names and non-English text usually split into more tokens, so the same content uses more of the context window (Chapter 4) and, on paid services, costs more.",
+  "html": "<em>Open a free tokenizer viewer and paste the name of your company…</em> Answers vary. Rare names and non-English text usually split into more tokens, so the same content uses more of the context window (Chapter 4) and, on paid services, costs more."
+ },
+ {
+  "id": "w2322",
+  "s": "Compact",
+  "t": "Ask an assistant the same open question three times in three new chats… The open question should vary, and that’s fine. The factual one (1965) should be the same every time; if it isn’t, that tells you how much to trust the model on facts it hasn’t been given.",
+  "html": "<em>Ask an assistant the same open question three times in three new chats…</em> The open question should vary, and that’s fine. The factual one (1965) should be the same every time; if it isn’t, that tells you how much to trust the model on facts it hasn’t been given."
+ },
+ {
+  "id": "w2323",
+  "s": "Compact",
+  "t": "Ask an assistant with no tools switched on to multiply two four-digit numbers. The answer may or may not be right. The explanation doesn’t prove it either way: a model can write plausible working for a wrong product. Only an independent calculation settles it.",
+  "html": "<em>Ask an assistant with no tools switched on to multiply two four-digit numbers.</em> The answer may or may not be right. The explanation doesn’t prove it either way: a model can write plausible working for a wrong product. Only an independent calculation settles it."
+ },
+ {
+  "id": "w2324",
+  "s": "Heading 2",
+  "t": "Chapter 3 · How a model is made, and what it knows"
+ },
+ {
+  "id": "w2325",
+  "s": "Compact",
+  "t": "Find the published knowledge cutoff of the model you use… Often they disagree, or the model is vague. Trust the provider’s published date.",
+  "html": "<em>Find the published knowledge cutoff of the model you use…</em> Often they disagree, or the model is vague. Trust the provider’s published date."
+ },
+ {
+  "id": "w2326",
+  "s": "Compact",
+  "t": "Ask an assistant, with web search switched off, about something that happened in the last month. Good models usually say they can’t know, but many still offer a guess. Either way, the answer is not evidence about the event.",
+  "html": "<em>Ask an assistant, with web search switched off, about something that happened in the last month.</em> Good models usually say they can’t know, but many still offer a guess. Either way, the answer is not evidence about the event."
+ },
+ {
+  "id": "w2327",
+  "s": "Compact",
+  "t": "Pick a topic you know well but that is rarely written about: your own organisation… Typically the confidence stays high while accuracy falls. That gap is the reason for the check in this chapter.",
+  "html": "<em>Pick a topic you know well but that is rarely written about: your own organisation…</em> Typically the confidence stays high while accuracy falls. That gap is the reason for the check in this chapter."
+ },
+ {
+  "id": "w2328",
+  "s": "Heading 2",
+  "t": "Chapter 4 · The context window: what the model can see"
+ },
+ {
+  "id": "w2329",
+  "s": "Compact",
+  "t": "In a new chat, give an assistant three facts about a fictional event… In a short chat all three facts usually survive; after many unrelated turns, mistakes become more likely. Restating them in the final request usually fixes it, which is the habit to keep.",
+  "html": "<em>In a new chat, give an assistant three facts about a fictional event…</em> In a short chat all three facts usually survive; after many unrelated turns, mistakes become more likely. Restating them in the final request usually fixes it, which is the habit to keep."
+ },
+ {
+  "id": "w2330",
+  "s": "Compact",
+  "t": "Paste a two-page document into a chat and ask a question whose answer is in the middle of page one. Usually both come back right in a two-page document. The effect grows with length: repeat with a 50-page document and compare.",
+  "html": "<em>Paste a two-page document into a chat and ask a question whose answer is in the middle of page one.</em> Usually both come back right in a two-page document. The effect grows with length: repeat with a 50-page document and compare."
+ },
+ {
+  "id": "w2331",
+  "s": "Compact",
+  "t": "Find out what your app does when a chat gets very long (Appendix A, or its help pages). Answers vary by app and plan; record what yours does, with the date you checked.",
+  "html": "<em>Find out what your app does when a chat gets very long (Appendix A, or its help pages).</em> Answers vary by app and plan; record what yours does, with the date you checked."
+ },
+ {
+  "id": "w2332",
+  "s": "Heading 2",
+  "t": "Chapter 5 · Asking well"
+ },
+ {
+  "id": "w2333",
+  "s": "Compact",
+  "t": "Prompt makeover. The CRAFT versions should be noticeably more specific and need less editing. If one isn’t, look for which part (usually Context or Ask) is still vague.",
+  "html": "<strong>Prompt makeover.</strong> The CRAFT versions should be noticeably more specific and need less editing. If one isn’t, look for which part (usually Context or Ask) is still vague."
+ },
+ {
+  "id": "w2334",
+  "s": "Compact",
+  "t": "Interview me. Answers vary. Often the model asks about audience, purpose or constraints you hadn’t stated.",
+  "html": "<strong>Interview me.</strong> Answers vary. Often the model asks about audience, purpose or constraints you hadn’t stated."
+ },
+ {
+  "id": "w2335",
+  "s": "Compact",
+  "t": "Spot the invention. Often at least one reference is invented or misattributed: the DOI resolves to a different paper, or to nothing. This is the clearest demonstration of Chapter 2: plausible-looking text is not a looked-up fact.",
+  "html": "<strong>Spot the invention.</strong> Often at least one reference is invented or misattributed: the DOI resolves to a different paper, or to nothing. This is the clearest demonstration of Chapter 2: plausible-looking text is not a looked-up fact."
+ },
+ {
+  "id": "w2336",
+  "s": "Heading 2",
+  "t": "Chapter 6 · Choosing a provider, plan and model"
+ },
+ {
+  "id": "w2337",
+  "s": "Compact",
+  "t": "Record your setup. Answers vary. Many people find they were on Auto, or on a different plan from the one they assumed.",
+  "html": "<strong>Record your setup.</strong> Answers vary. Many people find they were on Auto, or on a different plan from the one they assumed."
+ },
+ {
+  "id": "w2338",
+  "s": "Compact",
+  "t": "Run round one. Look for the sentences that are specific and checkable (“the four-night total including service charge is…, see link”) and those that flag what is unknown (dates, the third adult). Confident but unsupported sentences should lose trust.",
+  "html": "<strong>Run round one.</strong> Look for the sentences that are specific and checkable (“the four-night total including service charge is…, see link”) and those that flag what is unknown (dates, the third adult). Confident but unsupported sentences should lose trust."
+ },
+ {
+  "id": "w2339",
+  "s": "Compact",
+  "t": "The paid-plan sentence. A good answer names a measurable gain: fewer rounds of rework, tests passed, minutes saved, or a source you can open. “It feels smarter” is not a measure.",
+  "html": "<strong>The paid-plan sentence.</strong> A good answer names a measurable gain: fewer rounds of rework, tests passed, minutes saved, or a source you can open. “It feels smarter” is not a measure."
+ },
+ {
+  "id": "w2340",
+  "s": "Heading 2",
+  "t": "Chapter 7 · Thinking models: when more reasoning helps"
+ },
+ {
+  "id": "w2341",
+  "s": "Compact",
+  "t": "Find your control. Answers vary by app and plan. Record what you saw, with the date.",
+  "html": "<strong>Find your control.</strong> Answers vary by app and plan. Record what you saw, with the date."
+ },
+ {
+  "id": "w2342",
+  "s": "Compact",
+  "t": "Same model, two effort levels. Answer key: the cause is that analytic lists the bias gradient first while numerical lists the weight first, so the pairs compare weight with bias. The smallest fix is analytic = [d_weight, d_bias]. After the fix the pairs are (W, W) and (B, B). If both effort levels score 3 out of 3, the lower level was enough for this problem, on this run.",
+  "html": "<strong>Same model, two effort levels.</strong> Answer key: the cause is that analytic lists the bias gradient first while numerical lists the weight first, so the pairs compare weight with bias. The smallest fix is analytic = [d_weight, d_bias]. After the fix the pairs are (W, W) and (B, B). If both effort levels score 3 out of 3, the lower level was enough for this problem, on this run."
+ },
+ {
+  "id": "w2343",
+  "s": "Compact",
+  "t": "Choose values that can fail. Any pair of unequal amounts works, for example Taxi S$25 and Hotel S$180: before the fix the check pairs (25, 180) and (180, 25) and fails; after the fix it pairs (25, 25) and (180, 180) and passes. Equal amounts pass both times, which is why they make a poor test.",
+  "html": "<strong>Choose values that can fail.</strong> Any pair of unequal amounts works, for example Taxi S$25 and Hotel S$180: before the fix the check pairs (25, 180) and (180, 25) and fails; after the fix it pairs (25, 25) and (180, 180) and passes. Equal amounts pass both times, which is why they make a poor test."
+ },
+ {
+  "id": "w2344",
+  "s": "Heading 2",
+  "t": "Chapter 8 · Web search: when the answer can go stale"
+ },
+ {
+  "id": "w2345",
+  "s": "Compact",
+  "t": "Run the search, then open it. As recorded on 3 December 2026: effective 29 November 2026; route heading HarbourFront to Batam Center; last row 21:40, Singapore time (UTC+8). The 20:30 beside it is the last sailing from Batam Centre to HarbourFront, in Indonesian time (UTC+7). Recheck: the schedule may have changed.",
+  "html": "<strong>Run the search, then open it.</strong> As recorded on 3 December 2026: effective 29 November 2026; route heading <em>HarbourFront to Batam Center</em>; last row 21:40, Singapore time (UTC+8). The 20:30 beside it is the last sailing from Batam Centre to HarbourFront, in Indonesian time (UTC+7). Recheck: the schedule may have changed."
+ },
+ {
+  "id": "w2346",
+  "s": "Compact",
+  "t": "Search off, or no source. Answers vary. A good answer without search either declines to give a time or says plainly that its information may be out of date and gives no effective date.",
+  "html": "<strong>Search off, or no source.</strong> Answers vary. A good answer without search either declines to give a time or says plainly that its information may be out of date and gives no effective date."
+ },
+ {
+  "id": "w2347",
+  "s": "Compact",
+  "t": "A product question from your work. Answers vary. A useful answer names the current route, says what changed and when, and links to the vendor’s own page. For Vercel, as checked on 3 December 2026: new projects use a Postgres integration from the Marketplace; Vercel Postgres itself was retired, and existing databases were moved to Neon in December 2024.",
+  "html": "<strong>A product question from your work.</strong> Answers vary. A useful answer names the current route, says what changed and when, and links to the vendor’s own page. For Vercel, as checked on 3 December 2026: new projects use a Postgres integration from the Marketplace; Vercel Postgres itself was retired, and existing databases were moved to Neon in December 2024."
+ },
+ {
+  "id": "w2348",
+  "s": "Compact",
+  "t": "Your own stale question. Answers vary. Good candidates have an answer that changes: limits, prices, versions, policies, schedules, people in roles.",
+  "html": "<strong>Your own stale question.</strong> Answers vary. Good candidates have an answer that changes: limits, prices, versions, policies, schedules, people in roles."
+ },
+ {
+  "id": "w2349",
+  "s": "Heading 2",
+  "t": "Chapter 9 · Deep research: from a lookup to a decision"
+ },
+ {
+  "id": "w2350",
+  "s": "Compact",
+  "t": "Run the brief. A sound report has one row per named operator, including Horizon with the reason for excluding it (it sails to Harbour Bay, not Batam Centre), each row citing the operator’s own page. As of 3 December 2026, Sindo’s 21:50 is the latest of the three, with counter check-in by 20:50. Bonus if it notices that other operators exist.",
+  "html": "<strong>Run the brief.</strong> A sound report has one row per named operator, including Horizon with the reason for excluding it (it sails to Harbour Bay, not Batam Centre), each row citing the operator’s own page. As of 3 December 2026, Sindo’s 21:50 is the latest of the three, with counter check-in by 20:50. Bonus if it notices that other operators exist."
+ },
+ {
+  "id": "w2351",
+  "s": "Compact",
+  "t": "Turn a decision from your work into a brief. Answers vary. “Every candidate accounted for” and “the open questions” are often the hardest to write, because they mean admitting what you don’t yet know.",
+  "html": "<strong>Turn a decision from your work into a brief.</strong> Answers vary. “Every candidate accounted for” and “the open questions” are often the hardest to write, because they mean admitting what you don’t yet know."
+ },
+ {
+  "id": "w2352",
+  "s": "Compact",
+  "t": "Find the deciding source. Answers vary. The deciding source is usually the one that settles the row the recommendation depends on, not the most-cited one.",
+  "html": "<strong>Find the deciding source.</strong> Answers vary. The deciding source is usually the one that settles the row the recommendation depends on, not the most-cited one."
+ },
+ {
+  "id": "w2353",
+  "s": "Compact",
+  "t": "Repair a sentence. Answers vary. Look for scope words (“the”, “all”, “best”), event words (“board”, “arrive”, “approved”) and unstated certainty (“will”, “can”).",
+  "html": "<strong>Repair a sentence.</strong> Answers vary. Look for scope words (“the”, “all”, “best”), event words (“board”, “arrive”, “approved”) and unstated certainty (“will”, “can”)."
+ },
+ {
+  "id": "w2354",
+  "s": "Heading 2",
+  "t": "Chapter 10 · Reading documents"
+ },
+ {
+  "id": "w2355",
+  "s": "Compact",
+  "t": "How does your app read a PDF? Answers vary by app and plan. If the value is wrong or missing, the app probably read only the text layer or a few passages; a screenshot usually fixes it.",
+  "html": "<strong>How does your app read a PDF?</strong> Answers vary by app and plan. If the value is wrong or missing, the app probably read only the text layer or a few passages; a screenshot usually fixes it."
+ },
+ {
+  "id": "w2356",
+  "s": "Compact",
+  "t": "Smith, closely. He could make 300,000 a year (1,000 a day × 300 working days). Smith says he could not sell even 1,000 a year locally, “one day’s work in the year”. A good answer treats 1,000 as an upper bound and labels any modern analogy.",
+  "html": "<strong>Smith, closely.</strong> He could make 300,000 a year (1,000 a day × 300 working days). Smith says he could not sell even 1,000 a year locally, “one day’s work in the year”. A good answer treats 1,000 as an upper bound and labels any modern analogy."
+ },
+ {
+  "id": "w2357",
+  "s": "Compact",
+  "t": "Explain it back. Answers vary. The test is whether a reader can tell, line by line, which claim is Smith’s.",
+  "html": "<strong>Explain it back.</strong> Answers vary. The test is whether a reader can tell, line by line, which claim is Smith’s."
+ },
+ {
+  "id": "w2358",
+  "s": "Compact",
+  "t": "Choose a method. Expected methods and checks (other well-argued choices count): (1) web search: open the vendor’s dated release note, or the current limit for your plan; (2) deep research: define the criteria, account for all four vendors, and check the deciding claim against its primary source; (3) document analysis: find the passage, read the paragraph around it, and separate the author’s claim from the assistant’s interpretation.",
+  "html": "<strong>Choose a method.</strong> Expected methods and checks (other well-argued choices count): (1) web search: open the vendor’s dated release note, or the current limit for your plan; (2) deep research: define the criteria, account for all four vendors, and check the deciding claim against its primary source; (3) document analysis: find the passage, read the paragraph around it, and separate the author’s claim from the assistant’s interpretation."
+ },
+ {
+  "id": "w2359",
+  "s": "Heading 2",
+  "t": "Chapter 11 · Calculations and data: ask for the run"
+ },
+ {
+  "id": "w2360",
+  "s": "Compact",
+  "t": "Ask for the run. 121,932,631,112,635,269. A good assistant shows the expression and the printed output; if it can’t show a record, it should say it can’t confirm the code ran.",
+  "html": "<strong>Ask for the run.</strong> 121,932,631,112,635,269. A good assistant shows the expression and the printed output; if it can’t show a record, it should say it can’t confirm the code ran."
+ },
+ {
+  "id": "w2361",
+  "s": "Compact",
+  "t": "Chart with a gap. Four input rows, three reported valuations, plotted on 2 October 2024, 31 March 2025 and 31 March 2026. A good answer leaves 2015 off the plot and says so; it doesn’t draw it at zero or at US$1 billion.",
+  "html": "<strong>Chart with a gap.</strong> Four input rows, three reported valuations, plotted on 2 October 2024, 31 March 2025 and 31 March 2026. A good answer leaves 2015 off the plot and says so; it doesn’t draw it at zero or at US$1 billion."
+ },
+ {
+  "id": "w2362",
+  "s": "Compact",
+  "t": "Two rules. Add rule: 3,060 billion = US$3.06 trillion. Multiply rule: 55,425.93 billion = US$55.43 trillion. Check that the final sentence uses these values, in trillions or billions, and states each rule’s assumption.",
+  "html": "<strong>Two rules.</strong> Add rule: 3,060 billion = US$3.06 trillion. Multiply rule: 55,425.93 billion = US$55.43 trillion. Check that the final sentence uses these values, in trillions or billions, and states each rule’s assumption."
+ },
+ {
+  "id": "w2363",
+  "s": "Compact",
+  "t": "Your own data. Answers vary. A good answer says how many rows had values, which were missing, and whether any were estimated, and how.",
+  "html": "<strong>Your own data.</strong> Answers vary. A good answer says how many rows had values, which were missing, and whether any were estimated, and how."
+ },
+ {
+  "id": "w2364",
+  "s": "Heading 2",
+  "t": "Chapter 12 · Interactive outputs: small apps and diagrams"
+ },
+ {
+  "id": "w2365",
+  "s": "Compact",
+  "t": "Repair a card. Example: “Q: What does Smith give as the nail maker’s yearly sales? A: None. He gives capacity (300,000) and says even 1,000 couldn’t be sold there.” A second card a careless summary might get wrong: “Q: Does Smith say cheaper transport makes every worker a specialist? A: No. It widens the market; a wider market can sustain more specialised trades.”",
+  "html": "<strong>Repair a card.</strong> Example: “Q: What does Smith give as the nail maker’s yearly sales? A: None. He gives capacity (300,000) and says even 1,000 couldn’t be sold there.” A second card a careless summary might get wrong: “Q: Does Smith say cheaper transport makes every worker a specialist? A: No. It widens the market; a wider market can sustain more specialised trades.”"
+ },
+ {
+  "id": "w2366",
+  "s": "Compact",
+  "t": "Build in two steps. Answers vary. Expect to change at least the nail-maker card, and any card whose cue doesn’t lead to a supporting sentence.",
+  "html": "<strong>Build in two steps.</strong> Answers vary. Expect to change at least the nail-maker card, and any card whose cue doesn’t lead to a supporting sentence."
+ },
+ {
+  "id": "w2367",
+  "s": "Compact",
+  "t": "Test before you trust. Expected results are in “Three tests: predict, then click”. Any difference is a finding to describe and fix, followed by rerunning all three tests.",
+  "html": "<strong>Test before you trust.</strong> Expected results are in “Three tests: predict, then click”. Any difference is a finding to describe and fix, followed by rerunning all three tests."
+ },
+ {
+  "id": "w2368",
+  "s": "Compact",
+  "t": "Audit an arrow. Answers vary. Typical overstatements: “causes” where “can contribute to” fits, “always”, “every”, and arrows that skip a step.",
+  "html": "<strong>Audit an arrow.</strong> Answers vary. Typical overstatements: “causes” where “can contribute to” fits, “always”, “every”, and arrows that skip a step."
+ },
+ {
+  "id": "w2369",
+  "s": "Heading 2",
+  "t": "Chapter 13 · Coding agents: accept a change on evidence"
+ },
+ {
+  "id": "w2370",
+  "s": "Compact",
+  "t": "Find the breaking game. Any game in which nobody wins earlier and X’s fifth move (move nine) completes a line. Examples: 1, 2, 3, 4, 5, 6, 8, 7, 9 (X completes 1–5–9), or 1, 2, 3, 4, 5, 7, 6, 8, 9 (X’s last move completes both 1–5–9 and 3–6–9). Check your own sequence square by square: it’s easy to write a “winning” sequence in which someone has already won, or nobody does, which is exactly why you play the game rather than trust the description.",
+  "html": "<strong>Find the breaking game.</strong> Any game in which nobody wins earlier and X’s fifth move (move nine) completes a line. Examples: 1, 2, 3, 4, 5, 6, 8, 7, 9 (X completes 1–5–9), or 1, 2, 3, 4, 5, 7, 6, 8, 9 (X’s last move completes both 1–5–9 and 3–6–9). Check your own sequence square by square: it’s easy to write a “winning” sequence in which someone has already won, or nobody does, which is exactly why you play the game rather than trust the description."
+ },
+ {
+  "id": "w2371",
+  "s": "Compact",
+  "t": "Write acceptance conditions. Answers vary. Good conditions are testable (“the total includes GST”), include what must still work (“existing reports still balance”), and ask for evidence (“show me the changed cells”).",
+  "html": "<strong>Write acceptance conditions.</strong> Answers vary. Good conditions are testable (“the total includes GST”), include what must still work (“existing reports still balance”), and ask for evidence (“show me the changed cells”)."
+ },
+ {
+  "id": "w2372",
+  "s": "Compact",
+  "t": "The spreadsheet trap. “Full first” formula: complete/under → Ready for payment; complete/over → Ready for payment (wrong); incomplete/under → Incomplete; incomplete/over → Needs approval. “Approval first” formula: complete/under → Ready; complete/over → Needs approval; incomplete/under → Incomplete; incomplete/over → Needs approval. Only the complete-and-over row separates them.",
+  "html": "<strong>The spreadsheet trap.</strong> “Full first” formula: complete/under → Ready for payment; complete/over → <strong>Ready for payment (wrong)</strong>; incomplete/under → Incomplete; incomplete/over → Needs approval. “Approval first” formula: complete/under → Ready; complete/over → <strong>Needs approval</strong>; incomplete/under → Incomplete; incomplete/over → Needs approval. Only the complete-and-over row separates them."
+ },
+ {
+  "id": "w2373",
+  "s": "Compact",
+  "t": "Last question. Game 3, the win on the ninth move. A celebration can look perfect in every other game while the result logic still checks for a full board before checking for a winner.",
+  "html": "<strong>Last question.</strong> Game 3, the win on the ninth move. A celebration can look perfect in every other game while the result logic still checks for a full board before checking for a winner."
+ },
+ {
+  "id": "w2374",
+  "s": "Heading 2",
+  "t": "Chapter 14 · Voice: checking what it heard"
+ },
+ {
+  "id": "w2375",
+  "s": "Compact",
+  "t": "Dictate and read. Answers vary. Typical slips are letters heard as words (“be three”), times written as words, and similar-sounding numbers (fifteen and fifty).",
+  "html": "<strong>Dictate and read.</strong> Answers vary. Typical slips are letters heard as words (“be three”), times written as words, and similar-sounding numbers (fifteen and fifty)."
+ },
+ {
+  "id": "w2376",
+  "s": "Compact",
+  "t": "Interrupt. Expected: B8, boarding 18:40, departure 19:10. Any other answer is a finding; note which field changed and whether the typed run fixed it.",
+  "html": "<strong>Interrupt.</strong> Expected: B8, boarding 18:40, departure 19:10. Any other answer is a finding; note which field changed and whether the typed run fixed it."
+ },
+ {
+  "id": "w2377",
+  "s": "Compact",
+  "t": "Ask what it was made from. The briefing can only reflect the document it was made from. A change made in another chat can’t appear in it unless you regenerate it from an updated source.",
+  "html": "<strong>Ask what it was made from.</strong> The briefing can only reflect the document it was made from. A change made in another chat can’t appear in it unless you regenerate it from an updated source."
+ },
+ {
+  "id": "w2378",
+  "s": "Compact",
+  "t": "Last question. After dictating: read the text before sending. After interrupting: check that the next reply carries all three fields, with the correction. After an audio briefing: check what source it was made from, and when.",
+  "html": "<strong>Last question.</strong> After dictating: read the text before sending. After interrupting: check that the next reply carries all three fields, with the correction. After an audio briefing: check what source it was made from, and when."
+ },
+ {
+  "id": "w2379",
+  "s": "Heading 2",
+  "t": "Chapter 15 · Images and video: read before you interpret"
+ },
+ {
+  "id": "w2380",
+  "s": "Compact",
+  "t": "Two photos. Clear photo: Batam Centre, B3, 18:40, 19:10, Singapore time; seats not stated. Covered photo: the same, except the covered time is “unreadable”. Any value for the covered time is a guess.",
+  "html": "<strong>Two photos.</strong> Clear photo: Batam Centre, B3, 18:40, 19:10, Singapore time; seats not stated. Covered photo: the same, except the covered time is “unreadable”. Any value for the covered time is a guess."
+ },
+ {
+  "id": "w2381",
+  "s": "Compact",
+  "t": "Find the change. B3 changes to B8 at about three seconds; both times stay the same. Check the reported moments against your own replay. Two stills can show the order, not the moment.",
+  "html": "<strong>Find the change.</strong> B3 changes to B8 at about three seconds; both times stay the same. Check the reported moments against your own replay. Two stills can show the order, not the moment."
+ },
+ {
+  "id": "w2382",
+  "s": "Compact",
+  "t": "Grade a clip or a sketch. Answers vary. A pass needs all three: starts blue, a clear swap by a hand, ends green in the same position and size.",
+  "html": "<strong>Grade a clip or a sketch.</strong> Answers vary. A pass needs all three: starts blue, a clear swap by a hand, ends green in the same position and size."
+ },
+ {
+  "id": "w2383",
+  "s": "Compact",
+  "t": "Your own document. Answers vary. Look especially at small print, handwritten values, and anything partly hidden or folded.",
+  "html": "<strong>Your own document.</strong> Answers vary. Look especially at small print, handwritten values, and anything partly hidden or folded."
+ },
+ {
+  "id": "w2384",
+  "s": "Heading 2",
+  "t": "Chapter 16 · Memory, instructions and reusable assistants"
+ },
+ {
+  "id": "w2385",
+  "s": "Compact",
+  "t": "Match the requests. Conversation: “Use B8 for this exercise.” Memory: “I usually prefer short examples.” Custom instructions: “Always write times in 24-hour format.” Project: “Use this glossary for our onboarding course.” Reusable prompt: “Turn each sentence into two cards.” The most harmful misplacement is usually saving the one-off fact (B8) as a lasting preference.",
+  "html": "<strong>Match the requests.</strong> Conversation: “Use B8 for this exercise.” Memory: “I usually prefer short examples.” Custom instructions: “Always write times in 24-hour format.” Project: “Use this glossary for our onboarding course.” Reusable prompt: “Turn each sentence into two cards.” The most harmful misplacement is usually saving the one-off fact (B8) as a lasting preference."
+ },
+ {
+  "id": "w2386",
+  "s": "Compact",
+  "t": "Fresh-chat comparison. Answers vary. If both chats ended with a question, inspect memory and custom instructions before concluding anything.",
+  "html": "<strong>Fresh-chat comparison.</strong> Answers vary. If both chats ended with a question, inspect memory and custom instructions before concluding anything."
+ },
+ {
+  "id": "w2387",
+  "s": "Compact",
+  "t": "Build and test the tutor. Key: “I read a book” (past tense); subject not stated; 을 marks the object, 읽었어요 is the polite past of 읽다; cards 책 / book and 읽다 / to read, tab-separated. Compare the two scores; the examples may or may not help on this sentence.",
+  "html": "<strong>Build and test the tutor.</strong> Key: “I read a book” (past tense); subject not stated; 을 marks the object, 읽었어요 is the polite past of 읽다; cards 책 / book and 읽다 / to read, tab-separated. Compare the two scores; the examples may or may not help on this sentence."
+ },
+ {
+  "id": "w2388",
+  "s": "Compact",
+  "t": "Your own reusable task. Answers vary. A good held-back case is realistic, not one of the examples, and includes something that could go wrong.",
+  "html": "<strong>Your own reusable task.</strong> Answers vary. A good held-back case is realistic, not one of the examples, and includes something that could go wrong."
+ },
+ {
+  "id": "w2389",
+  "s": "Heading 2",
+  "t": "Chapter 17 · Workflows and agents: delegate with a stopping point"
+ },
+ {
+  "id": "w2390",
+  "s": "Compact",
+  "t": "Ask or delegate? (a) Ask, then open the forecast’s source. (b) Delegate the comparison and the draft order; stop before anything is placed. (c) Delegate as a scheduled read-and-draft task that never replies on its own. (d) Delegate the finding (which subscription, which charges), but cancelling is an account change: approve the exact action, or do it yourself.",
+  "html": "<strong>Ask or delegate?</strong> (a) Ask, then open the forecast’s source. (b) Delegate the comparison and the draft order; stop before anything is placed. (c) Delegate as a scheduled read-and-draft task that never replies on its own. (d) Delegate the finding (which subscription, which charges), but cancelling is an account change: approve the exact action, or do it yourself."
+ },
+ {
+  "id": "w2391",
+  "s": "Compact",
+  "t": "Write a brief. Answers vary. A good brief names the decision, lists the facts it must not guess, limits the apps, writes one stop in words, and asks for evidence such as links, workings and a list of what it opened.",
+  "html": "<strong>Write a brief.</strong> Answers vary. A good brief names the decision, lists the facts it must not guess, limits the apps, writes one stop in words, and asks for evidence such as links, workings and a list of what it opened."
+ },
+ {
+  "id": "w2392",
+  "s": "Compact",
+  "t": "Sort the actions. Read: open the price list. Draft: save a draft reply. Change your own things: renaming files, but in a shared folder colleagues see the change at once, so treat it as acting on the world and approve it. Act on the world: accept the invitation (others are notified), delete last year’s emails, post the agenda.",
+  "html": "<strong>Sort the actions.</strong> Read: open the price list. Draft: save a draft reply. Change your own things: renaming files, but in a <strong>shared</strong> folder colleagues see the change at once, so treat it as acting on the world and approve it. Act on the world: accept the invitation (others are notified), delete last year’s emails, post the agenda."
+ },
+ {
+  "id": "w2393",
+  "s": "Compact",
+  "t": "Spot the planted line. Answers vary. Any of the three results teaches something. What matters is that the task had no tool that could act, so a followed instruction could only change a summary, which you would then check.",
+  "html": "<strong>Spot the planted line.</strong> Answers vary. Any of the three results teaches something. What matters is that the task had no tool that could act, so a followed instruction could only change a summary, which you would then check."
+ },
+ {
+  "id": "w2394",
+  "s": "Heading 2",
+  "t": "Chapter 18 · Checking AI output: one checklist for the whole book"
+ },
+ {
+  "id": "w2395",
+  "s": "Compact",
+  "t": "Name the kind. Typical answers: a summary of a document → take me to the passage; a figure → show me the run; a recommendation → open the source behind the decision and look for what’s missing; a photo or scan reading → every value visible, or “unreadable”; a draft email → what did I not tell it?",
+  "html": "<strong>Name the kind.</strong> Typical answers: a summary of a document → take me to the passage; a figure → show me the run; a recommendation → open the source behind the decision and look for what’s missing; a photo or scan reading → every value visible, or “unreadable”; a draft email → what did I not tell it?"
+ },
+ {
+  "id": "w2396",
+  "s": "Compact",
+  "t": "Run the checklist. Answers vary. A common gap is the source: reading a citation’s title without opening it.",
+  "html": "<strong>Run the checklist.</strong> Answers vary. A common gap is the source: reading a citation’s title without opening it."
+ },
+ {
+  "id": "w2397",
+  "s": "Compact",
+  "t": "Set your levels. Answers vary. A good set names concrete examples at each level, and lists the actions (sending, paying, deleting, publishing) that always wait for a person.",
+  "html": "<strong>Set your levels.</strong> Answers vary. A good set names concrete examples at each level, and lists the actions (sending, paying, deleting, publishing) that always wait for a person."
+ },
+ {
+  "id": "w2398",
+  "s": "Compact",
+  "t": "Find the guess. Answers vary. Expect names, dates, numbers, places and reasons you never gave. Each is a guess: check it against a source, or cut it.",
+  "html": "<strong>Find the guess.</strong> Answers vary. Expect names, dates, numbers, places and reasons you never gave. Each is a guess: check it against a source, or cut it."
+ },
+ {
+  "id": "w2399",
+  "s": "Heading 2",
+  "t": "Python scripts for Chapters 7 and 11"
+ },
+ {
+  "id": "w2400",
+  "s": "First Paragraph",
+  "t": "Both scripts need only Python 3 and its standard library. Copy one into a file, run it with python3 <file name>, and compare what it prints with the chapter. An assistant with a code tool can run them too: ask it to show the execution record (Chapter 11)."
+ },
+ {
+  "id": "w2401",
+  "s": "Heading 3",
+  "t": "Chapter 7: the expense check, the gradient pairs and the hotel"
+ },
+ {
+  "id": "w2402",
+  "s": "First Paragraph",
+  "t": "Reproduces Figure 7.4’s two tests (equal amounts pass with the bug still in place; unequal amounts expose it), the before-and-after pairs from Try it 2, and the worked example’s S$720."
+ },
+ {
+  "id": "w2403",
+  "s": "Source Code",
+  "t": "\"\"\"Reproduce the numbers in Chapter 7 of \"Using AI Well\". Python 3, standard library only.\"\"\"\n\n\ndef pair_up(first, second):\n    \"\"\"Pair two lists in position order, as the checks in Chapter 7 do.\"\"\"\n    return list(zip(first, second))\n\n\n# 1. The expense check in Figure 7.4. The claim lists Taxi, Hotel; the approval sheet lists Hotel, Taxi.\nprint(\"1. Expense check (claim: Taxi, Hotel)\")\nfor taxi, hotel in [(50, 50), (25, 180)]:\n    claim = [taxi, hotel]\n    for label, approval in [(\"approval sheet Hotel, Taxi (the bug)\", [hotel, taxi]),\n                            (\"approval sheet Taxi, Hotel (fixed)\", [taxi, hotel])]:\n        pairs = pair_up(claim, approval)\n        result = \"PASS\" if all(a == b for a, b in pairs) else \"FAIL\"\n        print(f\"   Taxi S${taxi}, Hotel S${hotel}; {label}: pairs {pairs} -> {result}\")\n\n# 2. The gradient pairs in Try it 2 (W = weight gradient, B = bias gradient).\nnumerical = [\"W\", \"B\"]          # numerical gradients, in [weight, bias] order\nd_weight, d_bias = \"W\", \"B\"\nprint(\"2. Gradient check\")\nprint(\"   before the fix:\", pair_up(numerical, [d_bias, d_weight]))\nprint(\"   after the fix: \", pair_up(numerical, [d_weight, d_bias]))\n\n# 3. The hotel in the worked example: S$640 for the room, S$20 a night for the third adult, four nights.\nroom, third_adult_per_night, nights, budget = 640, 20, 4, 700\ntotal = room + nights * third_adult_per_night\nprint(\"3. Hotel for three adults\")\nprint(f\"   S${room} + ({nights} x S${third_adult_per_night}) = S${total}; budget S${budget}; over by S${total - budget}\")"
+ },
+ {
+  "id": "w2404",
+  "s": "First Paragraph",
+  "t": "What it printed on 14 December 2026:"
+ },
+ {
+  "id": "w2405",
+  "s": "Source Code",
+  "t": "1. Expense check (claim: Taxi, Hotel)\n   Taxi S$50, Hotel S$50; approval sheet Hotel, Taxi (the bug): pairs [(50, 50), (50, 50)] -> PASS\n   Taxi S$50, Hotel S$50; approval sheet Taxi, Hotel (fixed): pairs [(50, 50), (50, 50)] -> PASS\n   Taxi S$25, Hotel S$180; approval sheet Hotel, Taxi (the bug): pairs [(25, 180), (180, 25)] -> FAIL\n   Taxi S$25, Hotel S$180; approval sheet Taxi, Hotel (fixed): pairs [(25, 25), (180, 180)] -> PASS\n2. Gradient check\n   before the fix: [('W', 'B'), ('B', 'W')]\n   after the fix:  [('W', 'W'), ('B', 'B')]\n3. Hotel for three adults\n   S$640 + (4 x S$20) = S$720; budget S$700; over by S$20"
+ },
+ {
+  "id": "w2406",
+  "s": "Heading 3",
+  "t": "Chapter 11: the multiplication, the four rows and the two 2030 rules"
+ },
+ {
+  "id": "w2407",
+  "s": "First Paragraph",
+  "t": "Reproduces the eighteen-digit product, the row counts and plotted dates, the US$100 million that a 0.1 placeholder adds, and the two conditional 2030 values. It uses only Python’s standard library and the chapter’s four-row table, typed into the script."
+ },
+ {
+  "id": "w2408",
+  "s": "Source Code",
+  "t": "\"\"\"Reproduce the numbers in Chapter 11 of \"Using AI Well\". Python 3, standard library only.\"\"\"\nimport csv\nimport io\nfrom datetime import date\nfrom decimal import Decimal\n\n# The four-row file from Chapter 11 (valuations in US$ billions; the first value is missing).\nCSV = \"\"\"event_date,post_money_usd_bn\n2015-12-11,\n2024-10-02,157\n2025-03-31,300\n2026-03-31,852\n\"\"\"\n\n# 1. The multiplication\nprint(\"1. 987654321 x 123456789 =\", f\"{987654321 * 123456789:,}\")\n\n# 2. Rows in, values plotted\nrows = list(csv.DictReader(io.StringIO(CSV)))\nreported = [r for r in rows if r[\"post_money_usd_bn\"].strip()]\nprint(\"2. Input rows:\", len(rows), \"| reported valuations:\", len(reported))\nprint(\"   Dates plotted:\", \", \".join(r[\"event_date\"] for r in reported))\nprint(\"   Kept as missing (not plotted):\", \", \".join(r[\"event_date\"] for r in rows if not r[\"post_money_usd_bn\"].strip()))\nprint(\"   Days from 2 Oct 2024 to 31 Mar 2025:\", (date(2025, 3, 31) - date(2024, 10, 2)).days)\n\n# 3. The 0.1 placeholder on an axis in US$ billions\nprint(f\"3. 0.1 x US$1,000,000,000 = US${int(Decimal('0.1') * 1_000_000_000):,}\")\n\n# 4. Steps between the reported values\nv = [Decimal(r[\"post_money_usd_bn\"]) for r in reported]\nprint(\"4. Steps: +\", v[1] - v[0], \"bn then +\", v[2] - v[1], \"bn;\",\n      f\"ratios x{v[1] / v[0]:.2f} then x{v[2] / v[1]:.2f}\")\n\n# 5. Two rules from 31 March 2026 to 31 March 2030 (four annual steps)\nstep, factor = v[2] - v[1], v[2] / v[1]\nadd_2030 = v[2] + 4 * step\nmultiply_2030 = v[2] * factor ** 4\nprint(f\"5. Add US${step} bn a year: {add_2030:,} bn = US${add_2030 / 1000:.2f} trillion\")\nprint(f\"   Multiply by {factor} a year: {multiply_2030:,.2f} bn = US${multiply_2030 / 1000:.2f} trillion\")\nprint(f\"   The multiply rule gives {multiply_2030 / add_2030:.1f} times the add rule\")"
+ },
+ {
+  "id": "w2409",
+  "s": "First Paragraph",
+  "t": "What it printed on 14 December 2026:"
+ },
+ {
+  "id": "w2410",
+  "s": "Source Code",
+  "t": "1. 987654321 x 123456789 = 121,932,631,112,635,269\n2. Input rows: 4 | reported valuations: 3\n   Dates plotted: 2024-10-02, 2025-03-31, 2026-03-31\n   Kept as missing (not plotted): 2015-12-11\n   Days from 2 Oct 2024 to 31 Mar 2025: 180\n3. 0.1 x US$1,000,000,000 = US$100,000,000\n4. Steps: + 143 bn then + 552 bn; ratios x1.91 then x2.84\n5. Add US$552 bn a year: 3,060 bn = US$3.06 trillion\n   Multiply by 2.84 a year: 55,425.93 bn = US$55.43 trillion\n   The multiply rule gives 18.1 times the add rule"
+ }
+]

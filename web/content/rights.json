@@ -1,0 +1,73 @@
+[
+ {
+  "id": "w0",
+  "s": "Title",
+  "t": "Using AI Well"
+ },
+ {
+  "id": "w1",
+  "s": "Subtitle",
+  "t": "How AI assistants work, what they can do, and how to check their work"
+ },
+ {
+  "id": "w2",
+  "s": "Author",
+  "t": "Rajkumar Rajagobalan"
+ },
+ {
+  "id": "w3",
+  "s": "Date",
+  "t": "First edition · 15 December 2026"
+ },
+ {
+  "id": "w5",
+  "s": "First Paragraph",
+  "t": "Using AI Well\nHow AI assistants work, what they can do, and how to check their work",
+  "html": "<strong>Using AI Well</strong>\nHow AI assistants work, what they can do, and how to check their work"
+ },
+ {
+  "id": "w6",
+  "s": "Body Text",
+  "t": "Rajkumar Rajagobalan"
+ },
+ {
+  "id": "w7",
+  "s": "Body Text",
+  "t": "First edition · 15 December 2026"
+ },
+ {
+  "id": "w8",
+  "s": "Body Text",
+  "t": "© 2026 Rajkumar Rajagobalan. All rights reserved."
+ },
+ {
+  "id": "w9",
+  "s": "Body Text",
+  "t": "Facts are dated. Model names, plans, features and prices are given as they stood in mid-December 2026, and Appendix A records the page behind each one and the date it was checked. AI products change every few weeks: before you rely on any name, plan, limit or price, open the provider’s own page.",
+  "html": "<strong>Facts are dated.</strong> Model names, plans, features and prices are given as they stood in mid-December 2026, and Appendix A records the page behind each one and the date it was checked. AI products change every few weeks: before you rely on any name, plan, limit or price, open the provider’s own page."
+ },
+ {
+  "id": "w10",
+  "s": "Body Text",
+  "t": "Trademarks. ChatGPT, Claude, Gemini, Grok and the other product and company names in this book are trademarks of their owners. This book is independent: it is not affiliated with, sponsored by or endorsed by any of the companies whose products it describes.",
+  "html": "<strong>Trademarks.</strong> ChatGPT, Claude, Gemini, Grok and the other product and company names in this book are trademarks of their owners. This book is independent: it is not affiliated with, sponsored by or endorsed by any of the companies whose products it describes."
+ },
+ {
+  "id": "w11",
+  "s": "Body Text",
+  "t": "Not professional advice. This book offers general information about using AI assistants. It is not legal, financial, medical or other professional advice. Check anything that matters before you act on it; the chapters show how.",
+  "html": "<strong>Not professional advice.</strong> This book offers general information about using AI assistants. It is not legal, financial, medical or other professional advice. Check anything that matters before you act on it; the chapters show how."
+ },
+ {
+  "id": "w12",
+  "s": "Body Text",
+  "t": "Examples. Notices, hotels, listings, meeting notes and organisations marked fictional were written for this book. Replies marked illustrative were written to show a typical answer, not captured from a live session. Timetables and other real sources are quoted as they stood on the dates given.",
+  "html": "<strong>Examples.</strong> Notices, hotels, listings, meeting notes and organisations marked <em>fictional</em> were written for this book. Replies marked <em>illustrative</em> were written to show a typical answer, not captured from a live session. Timetables and other real sources are quoted as they stood on the dates given."
+ },
+ {
+  "id": "w13",
+  "s": "Body Text",
+  "t": "Figures. The figures were made for this book. Their icons are from Lucide (lucide.dev), © 2026 Lucide Icons and Contributors, used under the ISC licence; some Lucide icons derive from Feather, © 2013–present Cole Bemis, used under the MIT licence. Both licence texts are printed at the end of Appendix F.",
+  "html": "<strong>Figures.</strong> The figures were made for this book. Their icons are from Lucide (lucide.dev), © 2026 Lucide Icons and Contributors, used under the ISC licence; some Lucide icons derive from Feather, © 2013–present Cole Bemis, used under the MIT licence. Both licence texts are printed at the end of Appendix F."
+ }
+]

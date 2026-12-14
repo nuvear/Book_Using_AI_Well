@@ -1,0 +1,561 @@
+[
+ {
+  "id": "w700",
+  "s": "Heading 1",
+  "t": "Chapter 8 · Web search: when the answer can go stale"
+ },
+ {
+  "id": "w701",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w702",
+  "s": "Compact",
+  "t": "Choose between web search, deep research and reading a document by the evidence you will need to show at the end."
+ },
+ {
+  "id": "w703",
+  "s": "Compact",
+  "t": "Recognise a question whose answer can go stale, and ask for a search even when the model sounds sure of itself."
+ },
+ {
+  "id": "w704",
+  "s": "Compact",
+  "t": "Open the cited source, find the exact row or sentence, and say what it establishes and what still needs checking."
+ },
+ {
+  "id": "w705",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w706",
+  "s": "Panel Idea",
+  "t": "A model’s knowledge stops at its training cutoff (Chapter 3). Anything that can change after that date, such as a timetable, a price, a plan limit or a policy, needs a current source. Web search lets the assistant fetch material from the web and put it into the context window (Chapter 4) for this one answer. That solves half the problem. The other half is yours: open the source it cites, find the exact row or sentence, and say precisely what it establishes. A ferry timetable establishes a published schedule. It does not establish that three seats are free on Friday.",
+  "html": "A model’s knowledge stops at its training cutoff (Chapter 3). Anything that can change after that date, such as a timetable, a price, a plan limit or a policy, needs a current source. <strong>Web search</strong> lets the assistant fetch material from the web and put it into the context window (Chapter 4) for this one answer. That solves half the problem. The other half is yours: open the source it cites, find the exact row or sentence, and say precisely what it establishes. A ferry timetable establishes a published schedule. It does not establish that three seats are free on Friday."
+ },
+ {
+  "id": "w707",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w708",
+  "s": "Heading 3",
+  "t": "Three ways to bring in the facts"
+ },
+ {
+  "id": "w709",
+  "s": "First Paragraph",
+  "t": "Chapter 7 ended with three remedies for a disappointing answer: more reasoning for a missed connection, a source for a missing fact, a test for a proposed fix. This Part is about the second. Suppose what’s missing is a ferry timetable: what would another minute of thinking buy you? Nothing. The model needs the timetable. And once you have it, a second question matters just as much: what exactly can we conclude from it?",
+  "html": "Chapter 7 ended with three remedies for a disappointing answer: more reasoning for a missed connection, a source for a missing fact, a test for a proposed fix. This Part is about the second. Suppose what’s missing is a ferry timetable: what would another minute of thinking buy you? Nothing. The model needs the timetable. And once you have it, a second question matters just as much: <strong>what exactly can we conclude from it?</strong>"
+ },
+ {
+  "id": "w710",
+  "s": "Body Text",
+  "t": "There are three ways to bring facts into an answer. Choose by what you need to be able to show at the end (Figure 8.1)."
+ },
+ {
+  "id": "w711",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-8-1",
+  "w": 1300,
+  "h": 630,
+  "cap": "Figure 8.1 · Choose the method by the evidence you will need: one current row, a reasoned comparison, or a passage in a file."
+ },
+ {
+  "id": "w712",
+  "s": "Image Caption",
+  "t": "Figure 8.1 · Choose the method by the evidence you will need: one current row, a reasoned comparison, or a passage in a file."
+ },
+ {
+  "id": "w713",
+  "s": "Body Text",
+  "t": "One trip runs through the whole Part. The three adults from Chapters 6 and 7 now want a late ferry from Singapore to Batam. This chapter finds one departure time; Chapter 9 compares three operators; Chapter 10 reads a dated timetable that everyone can point to."
+ },
+ {
+  "id": "w714",
+  "s": "Heading 3",
+  "t": "A question that goes stale"
+ },
+ {
+  "id": "w715",
+  "s": "First Paragraph",
+  "t": "In his February 2025 video, Andrej Karpathy had just watched the first episode of a new TV season and wanted to know when the next one would air. A model can describe the series from what it learned in training. The air date is a different kind of fact: it depends on today’s date and on where you watch, so it needs a source that is current for you."
+ },
+ {
+  "id": "w716",
+  "s": "Body Text",
+  "t": "Here is the same kind of question, asked from Singapore:"
+ },
+ {
+  "id": "w717",
+  "s": "Block Text",
+  "t": "“What is the last Batamfast ferry listed from HarbourFront to Batam Centre?”",
+  "html": "<em>“</em><em>What is the last Batamfast ferry listed from HarbourFront to Batam Centre?</em><em>”</em>"
+ },
+ {
+  "id": "w718",
+  "s": "First Paragraph",
+  "t": "Before searching, ask: what could produce a convincing wrong answer? There are at least four traps (Figure 8.2).",
+  "html": "Before searching, ask: <strong>what could produce a convincing wrong answer?</strong> There are at least four traps (Figure 8.2)."
+ },
+ {
+  "id": "w719",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-8-2",
+  "w": 1300,
+  "h": 700,
+  "cap": "Figure 8.2 · Four ways to get a confident wrong time. Each one is answered by a heading on the operator’s page."
+ },
+ {
+  "id": "w720",
+  "s": "Image Caption",
+  "t": "Figure 8.2 · Four ways to get a confident wrong time. Each one is answered by a heading on the operator’s page."
+ },
+ {
+  "id": "w721",
+  "s": "Compact",
+  "t": "The return journey. The page also lists sailings from Batam Centre back to HarbourFront.",
+  "html": "<strong>The return journey.</strong> The page also lists sailings from Batam Centre back to HarbourFront."
+ },
+ {
+  "id": "w722",
+  "s": "Compact",
+  "t": "Another terminal. Ferries from HarbourFront also reach other Batam terminals, such as Sekupang and Harbour Bay.",
+  "html": "<strong>Another terminal.</strong> Ferries from HarbourFront also reach other Batam terminals, such as Sekupang and Harbour Bay."
+ },
+ {
+  "id": "w723",
+  "s": "Compact",
+  "t": "An earlier timetable. Ferry schedules change several times a year; an old copy may still be cached or quoted on a travel site.",
+  "html": "<strong>An earlier timetable.</strong> Ferry schedules change several times a year; an old copy may still be cached or quoted on a travel site."
+ },
+ {
+  "id": "w724",
+  "s": "Compact",
+  "t": "The other country’s time. Batam uses Western Indonesian Time (UTC+7), one hour behind Singapore (UTC+8). Each direction is printed in its own local time.",
+  "html": "<strong>The other country’s time.</strong> Batam uses Western Indonesian Time (UTC+7), one hour behind Singapore (UTC+8). Each direction is printed in its own local time."
+ },
+ {
+  "id": "w725",
+  "s": "First Paragraph",
+  "t": "None of these needs cleverness to avoid. Each is settled by reading a heading on the page: the direction, the terminal, the effective date and the time zone."
+ },
+ {
+  "id": "w726",
+  "s": "Heading 3",
+  "t": "What a search tool adds"
+ },
+ {
+  "id": "w727",
+  "s": "First Paragraph",
+  "t": "What the model learned in training and what it can use for this answer are two different things (Figure 8.3). With search switched on, the assistant can ask the app to run a query. Material comes back, the assistant may open a page or search again, and what it found joins the context for this answer. The model itself isn’t retrained; this morning’s timetable can be used without changing anything inside it.",
+  "html": "What the model learned in training and what it can use for <em>this</em> answer are two different things (Figure 8.3). With search switched on, the assistant can ask the app to run a query. Material comes back, the assistant may open a page or search again, and what it found joins the context for this answer. The model itself isn’t retrained; this morning’s timetable can be used without changing anything inside it."
+ },
+ {
+  "id": "w728",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-8-3",
+  "w": 1300,
+  "h": 800,
+  "cap": "Figure 8.3 · Search puts current material into the context for one answer. Watch what came back: a row is useless without its headings."
+ },
+ {
+  "id": "w729",
+  "s": "Image Caption",
+  "t": "Figure 8.3 · Search puts current material into the context for one answer. Watch what came back: a row is useless without its headings."
+ },
+ {
+  "id": "w730",
+  "s": "Body Text",
+  "t": "Apps retrieve different amounts. One may pass the model a short snippet, another a few passages, another the text of a whole page. That matters more than it sounds. A row reading “21:40 | 20:30” means nothing until you know which column is which direction, and in whose time. If the tool captured the row but not its headings, the model has to guess, and it will guess fluently."
+ },
+ {
+  "id": "w731",
+  "s": "Body Text",
+  "t": "Whether search is on varies by app. Some decide for themselves when to search; some have a switch. As of mid-December 2026, ChatGPT can search on every plan, including Free, and Claude can search with citations on every plan; in its new experience there is no switch, and it searches when that helps. Appendix A has the details. Whatever app you use, look for the citations: they tell you whether it searched and what it read."
+ },
+ {
+  "id": "w732",
+  "s": "Heading 3",
+  "t": "Ask for evidence, then open it"
+ },
+ {
+  "id": "w733",
+  "s": "First Paragraph",
+  "t": "Here is a prompt that asks for the things you’ll need to check, and asks separately about the thing the source can’t settle:"
+ },
+ {
+  "id": "w734",
+  "s": "Source Code",
+  "t": "Search the web for Batamfast's current published timetable.\nWhat is its last listed departure from HarbourFront, Singapore,\nto Batam Centre? Give the departure time, local time zone,\ntimetable effective date, and operator link. State separately\nwhat the timetable establishes about three seats being\navailable."
+ },
+ {
+  "id": "w735",
+  "s": "First Paragraph",
+  "t": "When the answer appears, open the citation and point to three things in order:"
+ },
+ {
+  "id": "w736",
+  "s": "Compact",
+  "t": "The effective date. Is this the timetable in force today?",
+  "html": "<strong>The effective date.</strong> Is this the timetable in force today?"
+ },
+ {
+  "id": "w737",
+  "s": "Compact",
+  "t": "The route heading. HarbourFront to Batam Centre, not the reverse, and not another terminal.",
+  "html": "<strong>The route heading.</strong> HarbourFront to Batam Centre, not the reverse, and not another terminal."
+ },
+ {
+  "id": "w738",
+  "s": "Compact",
+  "t": "The last row in that column, and the time zone printed above it.",
+  "html": "<strong>The last row</strong> in that column, and the time zone printed above it."
+ },
+ {
+  "id": "w739",
+  "s": "First Paragraph",
+  "t": "If the assistant gives no link, or links to a travel blog or a booking aggregator, that is itself a finding. Ask again for the operator’s own page."
+ },
+ {
+  "id": "w740",
+  "s": "Heading 3",
+  "t": "What the source establishes, and what it doesn’t"
+ },
+ {
+  "id": "w741",
+  "s": "First Paragraph",
+  "t": "When the source notes for this chapter were recorded on 3 December 2026, Batamfast’s page showed a schedule effective 29 November 2026. Its last listed departure from HarbourFront to Batam Centre (the operators spell it “Batam Center”) was 21:40 Singapore time. The 20:30 printed beside it was the last sailing the other way, Batam Centre to HarbourFront, in Indonesian time (Figure 8.4).",
+  "html": "When the source notes for this chapter were recorded on 3 December 2026, Batamfast’s page showed a schedule <strong>effective 29 November 2026</strong>. Its last listed departure from HarbourFront to Batam Centre (the operators spell it “Batam Center”) was <strong>21:40 Singapore time</strong>. The 20:30 printed beside it was the last sailing the <em>other</em> way, Batam Centre to HarbourFront, in Indonesian time (Figure 8.4)."
+ },
+ {
+  "id": "w742",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-8-4",
+  "w": 1300,
+  "h": 780,
+  "cap": "Figure 8.4 · Excerpt redrawn from the operator’s page. The schedule is established; seats and the day’s service are not."
+ },
+ {
+  "id": "w743",
+  "s": "Image Caption",
+  "t": "Figure 8.4 · Excerpt redrawn from the operator’s page. The schedule is established; seats and the day’s service are not."
+ },
+ {
+  "id": "w744",
+  "s": "Body Text",
+  "t": "So what does the page establish? A published schedule. Two things the three adults care about still need other checks:",
+  "html": "So what does the page establish? A <strong>published schedule</strong>. Two things the three adults care about still need other checks:"
+ },
+ {
+  "id": "w745",
+  "s": "Compact",
+  "t": "Three seats on a particular sailing. That needs a booking or availability check for the date.",
+  "html": "<strong>Three seats on a particular sailing.</strong> That needs a booking or availability check for the date."
+ },
+ {
+  "id": "w746",
+  "s": "Compact",
+  "t": "A disruption on the day. That needs the operator’s service updates closer to the time.",
+  "html": "<strong>A disruption on the day.</strong> That needs the operator’s service updates closer to the time."
+ },
+ {
+  "id": "w747",
+  "s": "First Paragraph",
+  "t": "Saying this out loud is not pedantry. “The last ferry is at 21:40” and “the schedule lists 21:40 as the last departure” lead to different behaviour when the 21:40 is full."
+ },
+ {
+  "id": "w748",
+  "s": "Heading 3",
+  "t": "A one-word answer that has gone out of date"
+ },
+ {
+  "id": "w749",
+  "s": "First Paragraph",
+  "t": "Karpathy’s other example came from software development: “Does Vercel offer PostgreSQL?” If you don’t write code, read it as: does this well-known web-hosting service offer this popular kind of database?",
+  "html": "Karpathy’s other example came from software development: <em>“</em><em>Does Vercel offer PostgreSQL?</em><em>”</em> If you don’t write code, read it as: <em>does this well-known web-hosting service offer this popular kind of database?</em>"
+ },
+ {
+  "id": "w750",
+  "s": "Body Text",
+  "t": "A one-word answer, “Yes”, is true and almost useless. It hides a change. When we checked Vercel’s documentation on 3 December 2026, it said the product once called Vercel Postgres is no longer available: existing Vercel Postgres databases were moved to Neon in December 2024, and new projects connect Postgres through Vercel’s Marketplace, from providers including Neon, Prisma Postgres, Supabase and AWS Aurora Postgres (Figure 8.5)."
+ },
+ {
+  "id": "w751",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-8-5",
+  "w": 1300,
+  "h": 690,
+  "cap": "Figure 8.5 · “Yes” is true but you can’t act on it. A useful answer gives the current route and says what changed."
+ },
+ {
+  "id": "w752",
+  "s": "Image Caption",
+  "t": "Figure 8.5 · “Yes” is true but you can’t act on it. A useful answer gives the current route and says what changed."
+ },
+ {
+  "id": "w753",
+  "s": "Body Text",
+  "t": "A model trained on older pages may describe the retired product confidently. Products are renamed, retired and merged all the time, which is why this is a search question. The same pattern fits any product question at work: “Does our software still support X?” Yes or no is rarely enough. You want the current route, what changed, and the paragraph that supports both.",
+  "html": "A model trained on older pages may describe the retired product confidently. Products are renamed, retired and merged all the time, which is why this is a search question. The same pattern fits any product question at work: <em>“</em><em>Does our software still support X?</em><em>”</em> Yes or no is rarely enough. You want the current route, what changed, and the paragraph that supports both."
+ },
+ {
+  "id": "w754",
+  "s": "Heading 3",
+  "t": "The habit: search when the answer can go stale"
+ },
+ {
+  "id": "w755",
+  "s": "First Paragraph",
+  "t": "Ask for a search whenever the answer could have changed since the model was trained, even when the model sounds confident. Three kinds of question deserve it:",
+  "html": "Ask for a search whenever the answer could have changed since the model was trained, <strong>even when the model sounds confident</strong>. Three kinds of question deserve it:"
+ },
+ {
+  "id": "w756",
+  "s": "Compact",
+  "t": "A current product limit: today’s upload size, or the usage cap on your plan.",
+  "html": "<strong>A current product limit:</strong> today’s upload size, or the usage cap on your plan."
+ },
+ {
+  "id": "w757",
+  "s": "Compact",
+  "t": "A policy that changed recently: a travel rule, an HR policy, a support deadline.",
+  "html": "<strong>A policy that changed recently:</strong> a travel rule, an HR policy, a support deadline."
+ },
+ {
+  "id": "w758",
+  "s": "Compact",
+  "t": "A claim that needs its original source: an unusual figure someone quoted in a meeting.",
+  "html": "<strong>A claim that needs its original source:</strong> an unusual figure someone quoted in a meeting."
+ },
+ {
+  "id": "w759",
+  "s": "First Paragraph",
+  "t": "Then do the second half: open the source and find the exact row or sentence."
+ },
+ {
+  "id": "w760",
+  "s": "Heading 2",
+  "t": "Worked example: 20:30 or 21:40?"
+ },
+ {
+  "id": "w761",
+  "s": "Panel Example",
+  "t": "Suppose you send the question without the careful prompt, and the answer comes back:"
+ },
+ {
+  "id": "w762",
+  "s": "Block Text",
+  "t": "“The last Batamfast ferry from HarbourFront to Batam Centre is at 20:30.” (illustrative)",
+  "html": "<em>“</em><em>The last Batamfast ferry from HarbourFront to Batam Centre is at 20:30.</em><em>”</em> (illustrative)"
+ },
+ {
+  "id": "w763",
+  "s": "Panel Example",
+  "t": "It sounds definite, and 20:30 does appear on the operator’s page. Open the citation and work through the headings:"
+ },
+ {
+  "id": "w764",
+  "s": "Compact",
+  "t": "Effective date: “with effect from 29 November 2026”. This is the current schedule.",
+  "html": "<strong>Effective date:</strong> “with effect from 29 November 2026”. This is the current schedule."
+ },
+ {
+  "id": "w765",
+  "s": "Compact",
+  "t": "Route heading: 20:30 sits in the column headed Batam Center to HarbourFront. Wrong direction: trap 1.",
+  "html": "<strong>Route heading:</strong> 20:30 sits in the column headed <em>Batam Center to HarbourFront</em>. Wrong direction: trap 1."
+ },
+ {
+  "id": "w766",
+  "s": "Compact",
+  "t": "Time zone: that column is in Indonesian time. Wrong clock as well: trap 4.",
+  "html": "<strong>Time zone:</strong> that column is in Indonesian time. Wrong clock as well: trap 4."
+ },
+ {
+  "id": "w767",
+  "s": "Compact",
+  "t": "The right column: HarbourFront to Batam Center, in Singapore time. Its last row is 21:40.",
+  "html": "<strong>The right column:</strong> <em>HarbourFront to Batam Center</em>, in Singapore time. Its last row is <strong>21:40</strong>."
+ },
+ {
+  "id": "w768",
+  "s": "Panel Example",
+  "t": "The assistant didn’t invent the number; it read a real row under the wrong heading, probably because the row reached it without the headings. Now write the sentence you could defend if someone asked where it came from:"
+ },
+ {
+  "id": "w769",
+  "s": "Block Text",
+  "t": "“Batamfast’s timetable effective 29 November 2026 lists 21:40 Singapore time as its last departure from HarbourFront to Batam Centre. It doesn’t tell us whether three seats are free on a given date, or whether that sailing will run on the day.”",
+  "html": "<em>“</em><em>Batamfast’s timetable effective 29 November 2026 lists 21:40 Singapore time as its last departure from HarbourFront to Batam Centre. It doesn’t tell us whether three seats are free on a given date, or whether that sailing will run on the day.</em><em>”</em>"
+ },
+ {
+  "id": "w770",
+  "s": "Panel Example",
+  "t": "Notice what changed. The time is right, the source and its date are named, and the sentence says what is still unknown."
+ },
+ {
+  "id": "w771",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w772",
+  "s": "Compact",
+  "t": "Run the search, then open it. In an assistant with web search, paste the prompt from “Ask for evidence, then open it”. Open the citation. Point to the effective date, the route heading and the last row, and write down the time zone.",
+  "html": "<strong>Run the search, then open it.</strong> In an assistant with web search, paste the prompt from “Ask for evidence, then open it”. Open the citation. Point to the effective date, the route heading and the last row, and write down the time zone."
+ },
+ {
+  "id": "w773",
+  "s": "Compact",
+  "t": "Search off, or no source. Ask the same question while telling the assistant not to search, or in an app without search. Does it give a time anyway? Does it say how current its information is?",
+  "html": "<strong>Search off, or no source.</strong> Ask the same question while telling the assistant not to search, or in an app without search. Does it give a time anyway? Does it say how current its information is?"
+ },
+ {
+  "id": "w774",
+  "s": "Compact",
+  "t": "A product question from your work. Ask “Does [product] still support [feature]?” and then: “What should I use for a new project today, what changed, and which paragraph on the vendor’s own page supports both?”",
+  "html": "<strong>A product question from your work.</strong> Ask <em>“</em><em>Does [product] still support [feature]?</em><em>”</em> and then: <em>“</em><em>What should I use for a new project today, what changed, and which paragraph on the vendor’s own page supports both?</em><em>”</em>"
+ },
+ {
+  "id": "w775",
+  "s": "Compact",
+  "t": "Your own stale question. Name one question from your work that deserves a web search even if the model sounds confident.",
+  "html": "<strong>Your own stale question.</strong> Name one question from your work that deserves a web search even if the model sounds confident."
+ },
+ {
+  "id": "w776",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w777",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w778",
+  "s": "Compact",
+  "t": "Trusting the tone. Confidence is not evidence; a model can describe last year’s timetable fluently.",
+  "html": "<strong>Trusting the tone.</strong> Confidence is not evidence; a model can describe last year’s timetable fluently."
+ },
+ {
+  "id": "w779",
+  "s": "Compact",
+  "t": "Reading a row without its heading. Direction, terminal, units and time zone live in the headings, not the row.",
+  "html": "<strong>Reading a row without its heading.</strong> Direction, terminal, units and time zone live in the headings, not the row."
+ },
+ {
+  "id": "w780",
+  "s": "Compact",
+  "t": "Accepting a second-hand page when the original exists. A travel blog may be out of date; the operator’s or vendor’s own page is the source.",
+  "html": "<strong>Accepting a second-hand page when the original exists.</strong> A travel blog may be out of date; the operator’s or vendor’s own page is the source."
+ },
+ {
+  "id": "w781",
+  "s": "Compact",
+  "t": "Treating a schedule as a booking. A timetable says what is planned, not what is available or what happened.",
+  "html": "<strong>Treating a schedule as a booking.</strong> A timetable says what is planned, not what is available or what happened."
+ },
+ {
+  "id": "w782",
+  "s": "Compact",
+  "t": "Taking “Yes” for an answer to a product question. Ask for the current route and what changed.",
+  "html": "<strong>Taking</strong><strong> </strong><strong>“</strong><strong>Yes</strong><strong>”</strong><strong> </strong><strong>for an answer to a product question.</strong> Ask for the current route and what changed."
+ },
+ {
+  "id": "w783",
+  "s": "Compact",
+  "t": "Not writing down the date you checked. A current fact without a date becomes an old fact without anyone noticing.",
+  "html": "<strong>Not writing down the date you checked.</strong> A current fact without a date becomes an old fact without anyone noticing."
+ },
+ {
+  "id": "w785",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w786",
+  "s": "Panel Check",
+  "t": "Before you use a current fact, open the source and find the effective date, the heading the row sits under, and the exact row. Then say what it doesn’t establish.",
+  "html": "Before you use a current fact, <strong>open the source and find the effective date, the heading the row sits under, and the exact row.</strong> Then say what it doesn’t establish."
+ },
+ {
+  "id": "w787",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w788",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w789",
+  "s": "Panel Reflection",
+  "t": "1. Which questions in your work have answers that go stale, and how quickly?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Which questions in your work have answers that go stale, and how quickly?</strong>"
+ },
+ {
+  "id": "w794",
+  "s": "Panel Reflection",
+  "t": "2. Recall a confident answer, from a person or an AI, that turned out to be out of date. What would have caught it?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Recall a confident answer, from a person or an AI, that turned out to be out of date. What would have caught it?</strong>"
+ },
+ {
+  "id": "w799",
+  "s": "Panel Reflection",
+  "t": "3. On the sources you rely on most, which headings are easiest to miss: dates, units, regions, time zones, versions?",
+  "html": "<strong>3.</strong><strong> </strong><strong>On the sources you rely on most, which headings are easiest to miss: dates, units, regions, time zones, versions?</strong>"
+ },
+ {
+  "id": "w804",
+  "s": "Panel Reflection",
+  "t": "4. Pick one fact you are relying on this week. Write the sentence you could defend, including what it doesn’t establish.",
+  "html": "<strong>4.</strong><strong> </strong><strong>Pick one fact you are relying on this week. Write the sentence you could defend, including what it doesn’t establish.</strong>"
+ },
+ {
+  "id": "w809",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w810",
+  "s": "Panel Change",
+  "t": "Search controls change often: some apps now decide for themselves when to search, and the amount each app retrieves differs and changes without notice. Timetables change too; the Batamfast schedule in this chapter took effect on 29 November 2026 and will be replaced. Vercel’s database offering may change again. Appendix A keeps the platform details current. The habit of opening the source and reading its headings does not change."
+ },
+ {
+  "id": "w811",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w812",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for the TV-episode and Vercel questions."
+ },
+ {
+  "id": "w813",
+  "s": "Compact",
+  "t": "Batamfast, trip schedule (batamfast.com/tripschedule/index.ashx), schedule effective 29 November 2026, as recorded on 3 December 2026."
+ },
+ {
+  "id": "w814",
+  "s": "Compact",
+  "t": "Vercel documentation, “Postgres on Vercel” (vercel.com/docs/postgres), checked 12 December 2026."
+ },
+ {
+  "id": "w815",
+  "s": "Compact",
+  "t": "Claude Help Center, “Enable and use web search”; ChatGPT pricing page (chatgpt.com/pricing) and OpenAI Help Center, “Searching the web with ChatGPT”; all checked 12 December 2026."
+ }
+]

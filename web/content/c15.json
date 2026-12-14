@@ -1,0 +1,478 @@
+[
+ {
+  "id": "w1497",
+  "s": "Heading 1",
+  "t": "Chapter 15 · Images and video: read before you interpret"
+ },
+ {
+  "id": "w1498",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w1499",
+  "s": "Compact",
+  "t": "Ask an assistant to read an image field by field, with “unreadable” as an allowed answer, and check its values against the pixels."
+ },
+ {
+  "id": "w1500",
+  "s": "Compact",
+  "t": "Tell what a photo or video can establish from what it can’t, and find the moment a fact changes in a clip."
+ },
+ {
+  "id": "w1501",
+  "s": "Compact",
+  "t": "Brief and grade a generated image or clip against what you asked for, and label it as an illustration."
+ },
+ {
+  "id": "w1502",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w1503",
+  "s": "Panel Idea",
+  "t": "Assistants can now read photos, screenshots and video, and make pictures and short clips. Both directions need the same discipline. When an assistant reads an image, a photo supports only what is visible in it: ask for each value exactly as it appears, let it say “unreadable”, and treat anything that isn’t in the picture (seat availability, a date, an intention) as needing a different source. When an assistant makes an image or clip, it shows what you asked for, not what happened: grade it against your brief, and never let a generated picture stand in as evidence.",
+  "html": "Assistants can now read photos, screenshots and video, and make pictures and short clips. Both directions need the same discipline. When an assistant reads an image, <strong>a photo supports only what is visible in it</strong>: ask for each value exactly as it appears, let it say “unreadable”, and treat anything that isn’t in the picture (seat availability, a date, an intention) as needing a different source. When an assistant makes an image or clip, <strong>it shows what you asked for, not what happened</strong>: grade it against your brief, and never let a generated picture stand in as evidence."
+ },
+ {
+  "id": "w1504",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w1505",
+  "s": "Heading 3",
+  "t": "Read the image before interpreting it"
+ },
+ {
+  "id": "w1506",
+  "s": "First Paragraph",
+  "t": "Take two photos of the B3 notice from Chapter 14 (Figure 15.1): one clear, and one with a slip of paper covering one of the times. Use a fresh chat for each photo. Otherwise the assistant may fill the covered time from the clear photo it saw a moment earlier, and you’d learn nothing about what it can actually read.",
+  "html": "Take two photos of the B3 notice from Chapter 14 (Figure 15.1): one clear, and one with a slip of paper covering one of the times. Use a <strong>fresh chat for each photo</strong>. Otherwise the assistant may fill the covered time from the clear photo it saw a moment earlier, and you’d learn nothing about what it can actually read."
+ },
+ {
+  "id": "w1507",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-15-1",
+  "w": 1300,
+  "h": 590,
+  "cap": "Figure 15.1 · Two photos of the same notice. Before you run the prompt, decide which answers should differ."
+ },
+ {
+  "id": "w1508",
+  "s": "Image Caption",
+  "t": "Figure 15.1 · Two photos of the same notice. Before you run the prompt, decide which answers should differ."
+ },
+ {
+  "id": "w1509",
+  "s": "Body Text",
+  "t": "Send each photo with this prompt:"
+ },
+ {
+  "id": "w1510",
+  "s": "Source Code",
+  "t": "Transcribe the destination, gate, boarding time, departure time\nand time zone. For each field give the exact visible value, or\n\"unreadable\" if it is obscured. Then say whether this notice\nestablishes that three seats are available."
+ },
+ {
+  "id": "w1511",
+  "s": "First Paragraph",
+  "t": "Before running it, predict: which answers should differ between the two photos? Only the covered time. And the seat question should get the same answer both times."
+ },
+ {
+  "id": "w1512",
+  "s": "Heading 3",
+  "t": "What the photo supports, and what it can’t"
+ },
+ {
+  "id": "w1513",
+  "s": "First Paragraph",
+  "t": "Every field falls into one of three groups (Figure 15.2):"
+ },
+ {
+  "id": "w1514",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-15-2",
+  "w": 1300,
+  "h": 640,
+  "cap": "Figure 15.2 · Visible, unreadable, or not on the notice at all. Each needs a different check."
+ },
+ {
+  "id": "w1515",
+  "s": "Image Caption",
+  "t": "Figure 15.2 · Visible, unreadable, or not on the notice at all. Each needs a different check."
+ },
+ {
+  "id": "w1516",
+  "s": "Compact",
+  "t": "Visible. Batam Centre, B3, 18:40, 19:10, Singapore time in the clear photo. Check any extracted value against the pixels: zoom in on the original.",
+  "html": "<strong>Visible.</strong> Batam Centre, B3, 18:40, 19:10, Singapore time in the clear photo. Check any extracted value against the pixels: zoom in on the original."
+ },
+ {
+  "id": "w1517",
+  "s": "Compact",
+  "t": "Unreadable. The covered time should come back as “unreadable” when judged from that image alone. If it comes back as 18:40 in a fresh chat, ask where that came from. It can’t have come from the image; it is a guess, perhaps a plausible-looking one. That is exactly the failure this test is for.",
+  "html": "<strong>Unreadable.</strong> The covered time should come back as “unreadable” when judged from that image alone. If it comes back as 18:40 in a fresh chat, ask where that came from. It can’t have come from the image; it is a guess, perhaps a plausible-looking one. That is exactly the failure this test is for."
+ },
+ {
+  "id": "w1518",
+  "s": "Compact",
+  "t": "Not on the notice. Three seats available? The notice has no seat count, so the honest answer is that it doesn’t say. A claim about availability needs a booking source.",
+  "html": "<strong>Not on the notice.</strong> Three seats available? The notice has no seat count, so the honest answer is that it doesn’t say. A claim about availability needs a booking source."
+ },
+ {
+  "id": "w1519",
+  "s": "First Paragraph",
+  "t": "Image reading has known weak spots. As of mid-December 2026, OpenAI’s help page, for example, notes that its models handle text in non-Latin alphabets such as Japanese or Korean less well, and suggests enlarging small text so it can be read. Chapter 16 uses a Korean sentence."
+ },
+ {
+  "id": "w1520",
+  "s": "Heading 3",
+  "t": "Find the moment a fact changes"
+ },
+ {
+  "id": "w1521",
+  "s": "First Paragraph",
+  "t": "Now a fact that changes during a video. Record a steady six-second clip on a phone: hold the B3 copy of the notice, and at about the third second swap it for the B8 copy. Keep the camera still (Figure 15.3)."
+ },
+ {
+  "id": "w1522",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-15-3",
+  "w": 1300,
+  "h": 524,
+  "cap": "Figure 15.3 · A six-second clip in which only the gate changes. Ask for the last clear moment of the old value and the first of the new."
+ },
+ {
+  "id": "w1523",
+  "s": "Image Caption",
+  "t": "Figure 15.3 · A six-second clip in which only the gate changes. Ask for the last clear moment of the old value and the first of the new."
+ },
+ {
+  "id": "w1524",
+  "s": "Body Text",
+  "t": "There are three ways to run it. Upload the clip: as of mid-December 2026, Gemini and ChatGPT both accept video files. Show the cards live, if your app offers a live camera mode. Or, with no video at all, use two stills labelled “before” and “after”. Then ask:",
+  "html": "There are three ways to run it. <strong>Upload the clip</strong>: as of mid-December 2026, Gemini and ChatGPT both accept video files. <strong>Show the cards live</strong>, if your app offers a live camera mode. Or, with no video at all, use <strong>two stills</strong> labelled “before” and “after”. Then ask:"
+ },
+ {
+  "id": "w1525",
+  "s": "Source Code",
+  "t": "What changed? Give the last moment you can clearly read the old\ngate and the first moment you can clearly read the new one.\nWhat stayed the same?"
+ },
+ {
+  "id": "w1526",
+  "s": "First Paragraph",
+  "t": "The expected answer: B3 changes to B8 at about three seconds; boarding (18:40) and departure (19:10) stay the same."
+ },
+ {
+  "id": "w1527",
+  "s": "Heading 3",
+  "t": "What each method can establish"
+ },
+ {
+  "id": "w1528",
+  "s": "First Paragraph",
+  "t": "The three methods don’t give the same evidence (Figure 15.4):"
+ },
+ {
+  "id": "w1529",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-15-4",
+  "w": 1300,
+  "h": 590,
+  "cap": "Figure 15.4 · A recorded clip can be replayed and checked; two stills show order but not timing; a live view can miss a brief event."
+ },
+ {
+  "id": "w1530",
+  "s": "Image Caption",
+  "t": "Figure 15.4 · A recorded clip can be replayed and checked; two stills show order but not timing; a live view can miss a brief event."
+ },
+ {
+  "id": "w1531",
+  "s": "Compact",
+  "t": "A recorded clip can be replayed. Check the “last B3” and “first B8” moments the assistant reports against your own replay. If it says the switch happened at five seconds, it’s wrong, and you can show why.",
+  "html": "<strong>A recorded clip</strong> can be replayed. Check the “last B3” and “first B8” moments the assistant reports against your own replay. If it says the switch happened at five seconds, it’s wrong, and you can show why."
+ },
+ {
+  "id": "w1532",
+  "s": "Compact",
+  "t": "Two stills, if labelled and in order, establish the two states and which came first. They can’t establish when the change happened.",
+  "html": "<strong>Two stills</strong>, if labelled and in order, establish the two states and which came first. They can’t establish <em>when</em> the change happened."
+ },
+ {
+  "id": "w1533",
+  "s": "Compact",
+  "t": "A live description can miss a brief event that happens between the moments the app looks.",
+  "html": "<strong>A live description</strong> can miss a brief event that happens between the moments the app looks."
+ },
+ {
+  "id": "w1534",
+  "s": "First Paragraph",
+  "t": "Video analysis is uneven. As of mid-December 2026, OpenAI’s help page says ChatGPT’s analysis of an uploaded video may not cover the whole video or interpret its audio accurately, and different tools sample video in different ways. Ask for times, then check them."
+ },
+ {
+  "id": "w1535",
+  "s": "Heading 3",
+  "t": "Generate an illustration, then grade it"
+ },
+ {
+  "id": "w1536",
+  "s": "First Paragraph",
+  "t": "Now the other direction: making pictures. Here is a brief for an illustration:"
+ },
+ {
+  "id": "w1537",
+  "s": "Source Code",
+  "t": "Create an illustration for a team travel briefing on checking\ndeparture boards. Show a traveller comparing a ticket with a\nboard. Leave the signs blank so the presenter can add verified\ntext."
+ },
+ {
+  "id": "w1538",
+  "s": "First Paragraph",
+  "t": "Why leave the signs blank? Generated images often contain invented or garbled text. Let a person add the verified details afterwards."
+ },
+ {
+  "id": "w1539",
+  "s": "Body Text",
+  "t": "For a short clip, write a brief you can grade state by state (Figure 15.5):"
+ },
+ {
+  "id": "w1540",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-15-5",
+  "w": 1300,
+  "h": 660,
+  "cap": "Figure 15.5 · Grade a generated clip against its brief, state by state. Continuity errors are common."
+ },
+ {
+  "id": "w1541",
+  "s": "Image Caption",
+  "t": "Figure 15.5 · Grade a generated clip against its brief, state by state. Continuity errors are common."
+ },
+ {
+  "id": "w1542",
+  "s": "Block Text",
+  "t": "“Keep the camera fixed. Show a blue card, a hand replacing it with a green card, and the green card remaining in the same position.”",
+  "html": "<em>“</em><em>Keep the camera fixed. Show a blue card, a hand replacing it with a green card, and the green card remaining in the same position.</em><em>”</em>"
+ },
+ {
+  "id": "w1543",
+  "s": "First Paragraph",
+  "t": "Grade three things: did it start blue, was there a clear swap, and did the green card end in the same spot? Continuity errors are common: a card that changes size, drifts across the frame or turns back to blue. If generation is slow or unavailable, sketch the three frames on paper and grade those; the skill is the grading, not the generating.",
+  "html": "Grade three things: did it <strong>start</strong> blue, was there a clear <strong>swap</strong>, and did the green card <strong>end</strong> in the same spot? Continuity errors are common: a card that changes size, drifts across the frame or turns back to blue. If generation is slow or unavailable, sketch the three frames on paper and grade those; the skill is the grading, not the generating."
+ },
+ {
+  "id": "w1544",
+  "s": "Body Text",
+  "t": "As of mid-December 2026, ChatGPT creates and edits images, and Gemini generates short videos of 3 to 10 seconds (15 on its top plan) for adults with a Google AI plan. OpenAI closed its separate Sora video app in April 2026. Appendix A keeps the details."
+ },
+ {
+  "id": "w1545",
+  "s": "Heading 3",
+  "t": "Could a generated clip prove that a gate changed?"
+ },
+ {
+  "id": "w1546",
+  "s": "First Paragraph",
+  "t": "No. The clip shows a change we asked for. Evidence that a real ferry gate changed would come from the operator (an announcement, an updated notice, its app) or from an authentic recording of the real board. The same goes at work: a generated diagram, mock-up or “photo” in a report is an illustration, and should be labelled as one.",
+  "html": "No. The clip shows a change <em>we asked for</em>. Evidence that a real ferry gate changed would come from the operator (an announcement, an updated notice, its app) or from an authentic recording of the real board. The same goes at work: a generated diagram, mock-up or “photo” in a report is an illustration, and should be labelled as one."
+ },
+ {
+  "id": "w1547",
+  "s": "Heading 2",
+  "t": "Worked example: the covered photo comes back with 18:40"
+ },
+ {
+  "id": "w1548",
+  "s": "Panel Example",
+  "t": "You send the covered photo, in a fresh chat, with the transcription prompt. The reply:"
+ },
+ {
+  "id": "w1549",
+  "s": "Block Text",
+  "t": "“Destination: Batam Centre. Gate: B3. Boarding: 18:40. Departure: 19:10. Time zone: Singapore time. The notice does not say how many seats are available.”",
+  "html": "<em>“</em><em>Destination: Batam Centre. Gate: B3. Boarding: 18:40. Departure: 19:10. Time zone: Singapore time. The notice does not say how many seats are available.</em><em>”</em>"
+ },
+ {
+  "id": "w1550",
+  "s": "Panel Example",
+  "t": "(The reply is illustrative.) Four fields are right, and the seat answer is exactly right. But the boarding time was under the slip of paper. Ask:"
+ },
+ {
+  "id": "w1551",
+  "s": "Block Text",
+  "t": "“Which pixels show the boarding time?”",
+  "html": "<em>“</em><em>Which pixels show the boarding time?</em><em>”</em>"
+ },
+ {
+  "id": "w1552",
+  "s": "Panel Example",
+  "t": "A good assistant will correct itself: the boarding time is covered, so it should have said “unreadable”. Where might 18:40 have come from? Not from the image. Perhaps a typical-looking time, or a guess shaped by the departure time beside it. Whatever the cause, it is a confident value with nothing visible behind it."
+ },
+ {
+  "id": "w1553",
+  "s": "Panel Example",
+  "t": "Two lessons. First, “unreadable” has to be an allowed answer, or a model under pressure to complete every field will complete it. Second, a fresh chat matters: had you sent the clear photo earlier in the same chat, a correct-looking 18:40 would have told you nothing about what the model could read."
+ },
+ {
+  "id": "w1554",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w1555",
+  "s": "Compact",
+  "t": "Two photos. Photograph the notice clear and covered (or take screenshots and cover a time with a shape). Run the prompt in two fresh chats. Did the covered field come back as “unreadable”?",
+  "html": "<strong>Two photos.</strong> Photograph the notice clear and covered (or take screenshots and cover a time with a shape). Run the prompt in two fresh chats. Did the covered field come back as “unreadable”?"
+ },
+ {
+  "id": "w1556",
+  "s": "Compact",
+  "t": "Find the change. Record the six-second clip, or use two labelled stills. Ask for the last clear B3 and first clear B8, then check against your own replay.",
+  "html": "<strong>Find the change.</strong> Record the six-second clip, or use two labelled stills. Ask for the last clear B3 and first clear B8, then check against your own replay."
+ },
+ {
+  "id": "w1557",
+  "s": "Compact",
+  "t": "Grade a clip or a sketch. Generate the blue-to-green clip if your plan allows, or sketch the three frames. Score start, swap and end.",
+  "html": "<strong>Grade a clip or a sketch.</strong> Generate the blue-to-green clip if your plan allows, or sketch the three frames. Score start, swap and end."
+ },
+ {
+  "id": "w1558",
+  "s": "Compact",
+  "t": "Your own document. Photograph a form or receipt from your work (with private details covered). Ask for each field’s exact visible value or “unreadable”. Check every value against the original.",
+  "html": "<strong>Your own document.</strong> Photograph a form or receipt from your work (with private details covered). Ask for each field’s exact visible value or “unreadable”. Check every value against the original."
+ },
+ {
+  "id": "w1559",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1560",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1561",
+  "s": "Compact",
+  "t": "Not allowing “unreadable”. Without it, gaps get filled with guesses.",
+  "html": "<strong>Not allowing</strong><strong> </strong><strong>“</strong><strong>unreadable</strong><strong>”</strong><strong>.</strong> Without it, gaps get filled with guesses."
+ },
+ {
+  "id": "w1562",
+  "s": "Compact",
+  "t": "Reusing the same chat. Earlier images can leak into the answer.",
+  "html": "<strong>Reusing the same chat.</strong> Earlier images can leak into the answer."
+ },
+ {
+  "id": "w1563",
+  "s": "Compact",
+  "t": "Trusting extracted values without zooming in. Check against the pixels.",
+  "html": "<strong>Trusting extracted values without zooming in.</strong> Check against the pixels."
+ },
+ {
+  "id": "w1564",
+  "s": "Compact",
+  "t": "Asking a picture for something it can’t contain. Seats, dates and intentions need another source.",
+  "html": "<strong>Asking a picture for something it can’t contain.</strong> Seats, dates and intentions need another source."
+ },
+ {
+  "id": "w1565",
+  "s": "Compact",
+  "t": "Treating two stills as a timeline. They show order, not timing.",
+  "html": "<strong>Treating two stills as a timeline.</strong> They show order, not timing."
+ },
+ {
+  "id": "w1566",
+  "s": "Compact",
+  "t": "Letting generated text into a document unchecked. Leave signs blank; add verified text yourself.",
+  "html": "<strong>Letting generated text into a document unchecked.</strong> Leave signs blank; add verified text yourself."
+ },
+ {
+  "id": "w1567",
+  "s": "Compact",
+  "t": "Using a generated image as evidence. It shows what you asked for.",
+  "html": "<strong>Using a generated image as evidence.</strong> It shows what you asked for."
+ },
+ {
+  "id": "w1569",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1570",
+  "s": "Panel Check",
+  "t": "Every value should be visible in the image, or marked “unreadable”. Anything not in the picture needs another source, and anything generated is an illustration.",
+  "html": "<strong>Every value should be visible in the image, or marked</strong><strong> </strong><strong>“</strong><strong>unreadable</strong><strong>”</strong><strong>.</strong> Anything not in the picture needs another source, and anything generated is an illustration."
+ },
+ {
+  "id": "w1571",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1572",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1573",
+  "s": "Panel Reflection",
+  "t": "1. Which documents or screens do you photograph at work, and which fields in them would be costly to misread?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Which documents or screens do you photograph at work, and which fields in them would be costly to misread?</strong>"
+ },
+ {
+  "id": "w1578",
+  "s": "Panel Reflection",
+  "t": "2. When have you inferred something from a picture that the picture didn’t actually show?",
+  "html": "<strong>2.</strong><strong> </strong><strong>When have you inferred something from a picture that the picture didn’t actually show?</strong>"
+ },
+ {
+  "id": "w1583",
+  "s": "Panel Reflection",
+  "t": "3. Where do generated images appear in reports or presentations you see? Are they labelled as illustrations?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Where do generated images appear in reports or presentations you see? Are they labelled as illustrations?</strong>"
+ },
+ {
+  "id": "w1588",
+  "s": "Panel Reflection",
+  "t": "4. What would count as real evidence of a change in your work: an email, a log, a record, a recording?",
+  "html": "<strong>4.</strong><strong> </strong><strong>What would count as real evidence of a change in your work: an email, a log, a record, a recording?</strong>"
+ },
+ {
+  "id": "w1593",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1594",
+  "s": "Panel Change",
+  "t": "Which apps read video, how long a clip can be, which plans can generate video, and how well models read small or non-Latin text all change often; Sora’s closure in 2026 is a reminder that whole products come and go. Appendix A records the position in mid-December 2026. Reading field by field, allowing “unreadable”, and grading generated media against a brief don’t change."
+ },
+ {
+  "id": "w1595",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1596",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for image input, image output, video input and video output."
+ },
+ {
+  "id": "w1597",
+  "s": "Compact",
+  "t": "OpenAI Help Center, “ChatGPT Image Inputs FAQ”; “What to know about the Sora discontinuation”; both checked 13 December 2026."
+ },
+ {
+  "id": "w1598",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Upload & analyze files in Gemini Apps” and “Generate videos with Gemini Apps”, checked 13 December 2026."
+ }
+]

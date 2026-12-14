@@ -1,0 +1,112 @@
+[
+ {
+  "id": "w18",
+  "s": "Heading 1",
+  "t": "Preface · About this book"
+ },
+ {
+  "id": "w19",
+  "s": "First Paragraph",
+  "t": "This book is for people who use AI assistants at work and at home and want to use them well: to know roughly how they work, what they can and can’t do, and how to check what they give back. You don’t need to know any programming. A few optional exercises use code, and they say so."
+ },
+ {
+  "id": "w20",
+  "s": "Heading 2",
+  "t": "How to read it"
+ },
+ {
+  "id": "w21",
+  "s": "First Paragraph",
+  "t": "The book has six Parts, and each builds on the ones before it. Part I explains how an assistant works: tokens and prediction, how a model is made, and what it can see in a conversation. Part II is about choosing an assistant and directing it. Part III is about getting the facts right with web search, deep research and documents. Part IV is about what an assistant makes: numbers, charts, small apps and code changes. Part V goes beyond text, to voice, pictures and memory. Part VI puts it together: delegating multi-step work, and one checklist for everything."
+ },
+ {
+  "id": "w22",
+  "s": "Body Text",
+  "t": "Every chapter has the same layout, shown on the page after the contents. Each ends with one check: the thing to do before you rely on that kind of answer. Chapter 18 gathers all of them into one checklist, and Appendix H puts each Part on a single page. The answers to every chapter’s exercises are in Appendix E. Appendix C explains the terms the book defines, and Appendix D collects its prompts, each with the check that goes with it.",
+  "html": "Every chapter has the same layout, shown on the page after the contents. Each ends with <strong>one check</strong>: the thing to do before you rely on that kind of answer. Chapter 18 gathers all of them into one checklist, and Appendix H puts each Part on a single page. The answers to every chapter’s exercises are in Appendix E. Appendix C explains the terms the book defines, and Appendix D collects its prompts, each with the check that goes with it."
+ },
+ {
+  "id": "w23",
+  "s": "Body Text",
+  "t": "If you read only one sentence of this book, make it this one:"
+ },
+ {
+  "id": "w24",
+  "s": "Block Text",
+  "t": "Give AI a clear task, provide the right context, use the appropriate tools, and check what matters."
+ },
+ {
+  "id": "w25",
+  "s": "Heading 2",
+  "t": "Facts are dated"
+ },
+ {
+  "id": "w26",
+  "s": "First Paragraph",
+  "t": "AI products change every few weeks. Model names, plans, prices and features in this book are given as they stood in mid-December 2026, and they are collected in Appendix A so that one appendix can be refreshed without rewriting the chapters. Before you rely on any name, plan or price, check Appendix A and then the provider’s own page. The habits the chapters teach don’t depend on any of those details.",
+  "html": "AI products change every few weeks. Model names, plans, prices and features in this book are given as they stood in <strong>mid-December 2026</strong>, and they are collected in <strong>Appendix A</strong> so that one appendix can be refreshed without rewriting the chapters. Before you rely on any name, plan or price, check Appendix A and then the provider’s own page. The habits the chapters teach don’t depend on any of those details."
+ },
+ {
+  "id": "w27",
+  "s": "Heading 2",
+  "t": "The examples used throughout"
+ },
+ {
+  "id": "w28",
+  "s": "First Paragraph",
+  "t": "A handful of examples return across the book, so you meet each one once and then see it from new angles:"
+ },
+ {
+  "id": "w29",
+  "s": "Compact",
+  "t": "The Batam trip. Three adults, one room, four nights, S$700 for accommodation, and a late ferry from Singapore. It runs from Chapter 3 to Chapter 18.",
+  "html": "<strong>The Batam trip.</strong> Three adults, one room, four nights, S$700 for accommodation, and a late ferry from Singapore. It runs from Chapter 3 to Chapter 18."
+ },
+ {
+  "id": "w30",
+  "s": "Compact",
+  "t": "The ferry timetables. Real operators’ published schedules, as they were recorded on the dates given (Chapters 8 to 10, 17 and 18).",
+  "html": "<strong>The ferry timetables.</strong> Real operators’ published schedules, as they were recorded on the dates given (Chapters 8 to 10, 17 and 18)."
+ },
+ {
+  "id": "w31",
+  "s": "Compact",
+  "t": "The ferry notice. A fictional notice, HarbourFront to Batam Centre, gate B3 and later B8 (Chapters 4, 14 to 16 and 18).",
+  "html": "<strong>The ferry notice.</strong> A <em>fictional</em> notice, HarbourFront to Batam Centre, gate B3 and later B8 (Chapters 4, 14 to 16 and 18)."
+ },
+ {
+  "id": "w32",
+  "s": "Compact",
+  "t": "The dinner committee. A fictional alumni association’s meeting notes (Chapters 5 and 17).",
+  "html": "<strong>The dinner committee.</strong> A <em>fictional</em> alumni association’s meeting notes (Chapters 5 and 17)."
+ },
+ {
+  "id": "w33",
+  "s": "Compact",
+  "t": "The OpenAI funding rows. Four dated announcements, used to practise checking a chart (Chapter 11).",
+  "html": "<strong>The OpenAI funding rows.</strong> Four dated announcements, used to practise checking a chart (Chapter 11)."
+ },
+ {
+  "id": "w34",
+  "s": "Compact",
+  "t": "Adam Smith’s nail maker. A passage from The Wealth of Nations (1776), read closely and turned into a practice app (Chapters 10 and 12).",
+  "html": "<strong>Adam Smith’s nail maker.</strong> A passage from <em>The Wealth of Nations</em> (1776), read closely and turned into a practice app (Chapters 10 and 12)."
+ },
+ {
+  "id": "w35",
+  "s": "Compact",
+  "t": "Noughts and crosses. A win on the ninth move, and the same ordering trap in an expense spreadsheet (Chapter 13).",
+  "html": "<strong>Noughts and crosses.</strong> A win on the ninth move, and the same ordering trap in an expense spreadsheet (Chapter 13)."
+ },
+ {
+  "id": "w36",
+  "s": "Compact",
+  "t": "The Korean tutor. A reusable assistant, tested on a sentence it hasn’t seen (Chapter 16).",
+  "html": "<strong>The Korean tutor.</strong> A reusable assistant, tested on a sentence it hasn’t seen (Chapter 16)."
+ },
+ {
+  "id": "w37",
+  "s": "First Paragraph",
+  "t": "Fictional props are labelled as fictional where they appear. Replies from an assistant that weren’t captured from a real run are labelled “(illustrative)”."
+ }
+]

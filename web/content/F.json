@@ -1,0 +1,500 @@
+[
+ {
+  "id": "w2411",
+  "s": "Heading 1",
+  "t": "Appendix F · Sources and further reading"
+ },
+ {
+  "id": "w2412",
+  "s": "First Paragraph",
+  "t": "This appendix gathers the sources behind every chapter in one place, grouped by kind. The chapter numbers in brackets show where each is used. Help pages and product pages change often: the date given is when the page was checked for this book, and Appendix A records what each one said at that time. For anything you rely on, open the page again."
+ },
+ {
+  "id": "w2413",
+  "s": "Heading 2",
+  "t": "The main reference talk"
+ },
+ {
+  "id": "w2414",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025). One reference among several, credited where an idea starts there: the picture of a model as a compressed file of parameters (Chapters 2 and 3); a chat as one token stream (Chapter 4); checking which model you use and the “LLM council” (Chapter 6); the bug-finding example, in the video’s chapter “Thinking models and when to use them” (from 22:54) (Chapter 7); the TV-episode and Vercel questions (Chapter 8); the AI-labs table and the supplement research (Chapter 9); reading books and papers with an assistant (Chapter 10); the code tool and the valuation chart (Chapter 11); building apps and diagrams (Chapter 12); the confetti request to a coding agent (Chapter 13); speech input and output, live voice and audio briefings (Chapter 14); image and video input and output (Chapter 15); memory, custom instructions and the language tutor (Chapter 16)."
+ },
+ {
+  "id": "w2415",
+  "s": "Heading 2",
+  "t": "Foundations and history"
+ },
+ {
+  "id": "w2416",
+  "s": "Compact",
+  "t": "IBM, “What is artificial intelligence (AI)?” (IBM Think), for the list of abilities and the grouping of learning approaches (Chapter 1; Appendix B)."
+ },
+ {
+  "id": "w2417",
+  "s": "Compact",
+  "t": "J. McCarthy, M. Minsky, N. Rochester and C. Shannon, proposal for the Dartmouth summer research project on artificial intelligence (1955) (Chapter 1)."
+ },
+ {
+  "id": "w2418",
+  "s": "Compact",
+  "t": "A. L. Samuel, “Some studies in machine learning using the game of checkers”, IBM Journal of Research and Development (1959) (Chapter 1).",
+  "html": "A. L. Samuel, “Some studies in machine learning using the game of checkers”, <em>IBM Journal of Research and Development</em> (1959) (Chapter 1)."
+ },
+ {
+  "id": "w2419",
+  "s": "Compact",
+  "t": "D. Rumelhart, G. Hinton and R. Williams, “Learning representations by back-propagating errors”, Nature (1986) (Appendix B).",
+  "html": "D. Rumelhart, G. Hinton and R. Williams, “Learning representations by back-propagating errors”, <em>Nature</em> (1986) (Appendix B)."
+ },
+ {
+  "id": "w2420",
+  "s": "Compact",
+  "t": "A. Krizhevsky, I. Sutskever and G. Hinton, “ImageNet classification with deep convolutional neural networks” (2012) (Chapter 1)."
+ },
+ {
+  "id": "w2421",
+  "s": "Compact",
+  "t": "D. Kingma and J. Ba, “Adam: a method for stochastic optimization” (2014) (Appendix B)."
+ },
+ {
+  "id": "w2422",
+  "s": "Compact",
+  "t": "K. He, X. Zhang, S. Ren and J. Sun, “Deep residual learning for image recognition” (2015) (Appendix B)."
+ },
+ {
+  "id": "w2423",
+  "s": "Compact",
+  "t": "A. Vaswani et al., “Attention is all you need” (2017) (Chapter 1)."
+ },
+ {
+  "id": "w2424",
+  "s": "Compact",
+  "t": "“Deep Dive Conceptual Breakdown: Demystifying AI, Machine Learning and Neural Networks”, the source document for the author’s foundations material, for the rules-versus-examples framing, the nesting dolls and several images in Appendix B (Chapter 1; Appendix B)."
+ },
+ {
+  "id": "w2425",
+  "s": "Heading 2",
+  "t": "Research on how language models are built and behave"
+ },
+ {
+  "id": "w2426",
+  "s": "Compact",
+  "t": "Kimi Team, “Kimi K2: Open Agentic Intelligence”, technical report (arXiv 2507.20534, July 2025): https://arxiv.org/abs/2507.20534. Parameter count, pre-training tokens, base and instruct releases, post-training methods (Chapters 2 and 3)."
+ },
+ {
+  "id": "w2427",
+  "s": "Compact",
+  "t": "B. Cottier, R. Rahman, L. Fattorini, N. Maslej and D. Owen, “The rising costs of training frontier AI models” (Epoch AI, 2024; arXiv 2405.21015): https://arxiv.org/abs/2405.21015 (Chapter 3)."
+ },
+ {
+  "id": "w2428",
+  "s": "Compact",
+  "t": "Epoch AI, data insight on the resources used to train Grok 4: https://epoch.ai/data-insights/grok-4-training-resources (Chapter 3)."
+ },
+ {
+  "id": "w2429",
+  "s": "Compact",
+  "t": "N. F. Liu et al., “Lost in the middle: how language models use long contexts” (arXiv 2307.03172, 2023; Transactions of the ACL, 2024) (Chapter 4).",
+  "html": "N. F. Liu et al., “Lost in the middle: how language models use long contexts” (arXiv 2307.03172, 2023; <em>Transactions of the ACL</em>, 2024) (Chapter 4)."
+ },
+ {
+  "id": "w2430",
+  "s": "Compact",
+  "t": "K. Hong, A. Troynikov and J. Huber, “Context Rot: How Increasing Input Tokens Impacts LLM Performance” (Chroma technical report, 14 July 2025): https://research.trychroma.com/context-rot (Chapter 4)."
+ },
+ {
+  "id": "w2431",
+  "s": "Compact",
+  "t": "OpenAI, “Learning to reason with LLMs” (12 September 2024), on o1 and performance with more thinking time (Chapter 7)."
+ },
+ {
+  "id": "w2432",
+  "s": "Compact",
+  "t": "DeepSeek-AI, “DeepSeek-R1: Incentivizing reasoning capability in LLMs via reinforcement learning” (arXiv 2501.12948, January 2025) (Chapter 7)."
+ },
+ {
+  "id": "w2433",
+  "s": "Compact",
+  "t": "Anthropic, “Reasoning models don’t always say what they think” (3 April 2025) (Chapter 7)."
+ },
+ {
+  "id": "w2434",
+  "s": "Heading 2",
+  "t": "Security and safe delegation"
+ },
+ {
+  "id": "w2435",
+  "s": "Compact",
+  "t": "OWASP GenAI Security Project, “LLM01:2026 Prompt Injection” (genai.owasp.org; page modified 27 October 2026), checked 13 December 2026 (Chapter 17)."
+ },
+ {
+  "id": "w2436",
+  "s": "Compact",
+  "t": "Meta AI, “Agents Rule of Two: A Practical Approach to AI Agent Security” (31 October 2025) (Chapter 17)."
+ },
+ {
+  "id": "w2437",
+  "s": "Compact",
+  "t": "National Cyber Security Centre (UK), “Prompt injection is not SQL injection (it may be worse)” (8 December 2025) (Chapter 17)."
+ },
+ {
+  "id": "w2438",
+  "s": "Heading 2",
+  "t": "Provider help pages and announcements"
+ },
+ {
+  "id": "w2439",
+  "s": "First Paragraph",
+  "t": "Each line gives the date the page was checked for this book. Appendix A records what each said, and names the page behind each of its rows."
+ },
+ {
+  "id": "w2440",
+  "s": "Body Text",
+  "t": "OpenAI and ChatGPT",
+  "html": "<strong>OpenAI and ChatGPT</strong>"
+ },
+ {
+  "id": "w2441",
+  "s": "Compact",
+  "t": "Help Center, “What are tokens and how to count them?”, checked 11 December 2026 (Chapter 2)."
+ },
+ {
+  "id": "w2442",
+  "s": "Compact",
+  "t": "tiktoken library (o200k_base encoding), used on 3 December 2026 for the token counts (Chapters 2 and 4)."
+ },
+ {
+  "id": "w2443",
+  "s": "Compact",
+  "t": "Developer docs, “Models” (developers.openai.com/api/docs/models), for published knowledge cutoffs, checked 11 December 2026 (Chapter 3)."
+ },
+ {
+  "id": "w2444",
+  "s": "Compact",
+  "t": "Help Center, “Why does ChatGPT say ‘Context window full’ or ‘Chat memory full’?”, checked 11 December 2026 (Chapter 4)."
+ },
+ {
+  "id": "w2445",
+  "s": "Compact",
+  "t": "Help Center, “Data controls in ChatGPT” and “Temporary chat FAQ”, checked 11 December 2026 (Chapter 5)."
+ },
+ {
+  "id": "w2446",
+  "s": "Compact",
+  "t": "Help Center, “Choosing a model in ChatGPT” (help.openai.com/en/articles/20001354; formerly “GPT-6 and other models in ChatGPT”), and ChatGPT release notes, checked 12 December 2026 (Chapters 3, 6 and 7)."
+ },
+ {
+  "id": "w2447",
+  "s": "Compact",
+  "t": "ChatGPT pricing page (chatgpt.com/pricing), checked 11 December 2026 for context windows (Chapter 4) and 12 December 2026 for search, deep research, data analysis and Codex (Chapters 8, 9, 11 and 13)."
+ },
+ {
+  "id": "w2448",
+  "s": "Compact",
+  "t": "Help Center, “Searching the web with ChatGPT”, checked 12 December 2026 (Chapter 8)."
+ },
+ {
+  "id": "w2449",
+  "s": "Compact",
+  "t": "Help Center, “Visual Retrieval with PDFs FAQ”, checked 12 December 2026 (Chapter 10)."
+ },
+ {
+  "id": "w2450",
+  "s": "Compact",
+  "t": "Help Center, “What is the canvas feature in ChatGPT and how do I use it?”, checked 12 December 2026 (Chapter 12)."
+ },
+ {
+  "id": "w2451",
+  "s": "Compact",
+  "t": "Help Center, “Retiring Advanced and Standard Voice in ChatGPT”, checked 13 December 2026; OpenAI, “Introducing GPT-Live” (8 July 2026), checked 3 December 2026 (Chapter 14)."
+ },
+ {
+  "id": "w2452",
+  "s": "Compact",
+  "t": "Help Center, “ChatGPT Image Inputs FAQ” and “What to know about the Sora discontinuation”, checked 13 December 2026 (Chapter 15)."
+ },
+ {
+  "id": "w2453",
+  "s": "Compact",
+  "t": "Help Center, “Temporary chat in ChatGPT”, “Projects in ChatGPT”, “Memory in ChatGPT”, “Custom GPT retirement and migration FAQ” and “Plugins in ChatGPT”, checked 13 December 2026 (Chapters 16 and 17)."
+ },
+ {
+  "id": "w2454",
+  "s": "Compact",
+  "t": "“ChatGPT for your most ambitious work” (9 July 2026), introducing ChatGPT Work; Help Center, “ChatGPT agent”, “ChatGPT Work and Codex”, “Scheduled tasks in ChatGPT” and “Using cloud browser in ChatGPT”; “Introducing Lockdown Mode and Elevated Risk labels in ChatGPT” (13 February 2026, updated 4 June 2026); all checked 13 December 2026 (Chapter 17)."
+ },
+ {
+  "id": "w2455",
+  "s": "First Paragraph",
+  "t": "Anthropic and Claude",
+  "html": "<strong>Anthropic and Claude</strong>"
+ },
+ {
+  "id": "w2456",
+  "s": "Compact",
+  "t": "Claude Help Center, “How do usage and length limits work?”, checked 11 December 2026 (Chapter 2)."
+ },
+ {
+  "id": "w2457",
+  "s": "Compact",
+  "t": "Claude developer docs, “Models overview” (platform.claude.com/docs/en/about-claude/models/overview), checked 11 December 2026 (Chapter 3)."
+ },
+ {
+  "id": "w2458",
+  "s": "Compact",
+  "t": "Claude Help Center, “How large is the context window on paid Claude plans?”, checked 11 December 2026 (Chapter 4)."
+ },
+ {
+  "id": "w2459",
+  "s": "Compact",
+  "t": "Anthropic Privacy Center, “How do I change my model improvement privacy settings?” (updated 3 August 2026), and Claude Help Center, on incognito chats, checked 11 December 2026 (Chapter 5)."
+ },
+ {
+  "id": "w2460",
+  "s": "Compact",
+  "t": "claude.com/pricing, and Claude Help Center, “Claude Fable models on your plan” (support.claude.com/en/articles/15424964), checked 12 December 2026 (Chapter 6)."
+ },
+ {
+  "id": "w2461",
+  "s": "Compact",
+  "t": "Claude Help Center, “Change the model, effort, and thinking settings”, checked 12 December 2026 (Chapter 7)."
+ },
+ {
+  "id": "w2462",
+  "s": "Compact",
+  "t": "Claude Help Center, “Enable and use web search” (Chapter 8) and “Use research on Claude” (Chapter 9), checked 12 December 2026."
+ },
+ {
+  "id": "w2463",
+  "s": "Compact",
+  "t": "Claude Help Center, “Upload files to Claude”, checked 12 December 2026 (Chapter 10)."
+ },
+ {
+  "id": "w2464",
+  "s": "Compact",
+  "t": "Claude Help Center, “Create and edit files with Claude” (Chapter 11) and “What are artifacts and how do I use them?” (Chapter 12), checked 12 December 2026."
+ },
+ {
+  "id": "w2465",
+  "s": "Compact",
+  "t": "Claude Help Center, on chat search and memory: project memory, turning memory off for a chat, incognito chats, checked 13 December 2026 (Chapter 16)."
+ },
+ {
+  "id": "w2466",
+  "s": "Compact",
+  "t": "“Claude Cowork and chat are now one Claude” (16 September 2026); Claude Help Center, “Claude Cowork and chat are one Claude”, “Schedule recurring tasks in Claude Cowork”, “Use connectors to extend Claude’s capabilities”, “Claude in Chrome permissions guide”, “Use Claude in Chrome safely” and “Let Claude use your computer in Cowork”; all checked 13 December 2026 (Chapter 17)."
+ },
+ {
+  "id": "w2467",
+  "s": "First Paragraph",
+  "t": "Google and Gemini",
+  "html": "<strong>Google and Gemini</strong>"
+ },
+ {
+  "id": "w2468",
+  "s": "Compact",
+  "t": "Gemini API docs, “Google AI Studio quickstart” (ai.google.dev), checked 11 December 2026 (Chapter 2)."
+ },
+ {
+  "id": "w2469",
+  "s": "Compact",
+  "t": "Google DeepMind model cards for Gemini 4 Argon, Carbon, Neon and Hydrogen (deepmind.google/models/model-cards), checked 11 December 2026 (Chapter 3)."
+ },
+ {
+  "id": "w2470",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Gemini Apps limits & upgrades for Google AI subscribers”, checked 11 December 2026 (Chapter 4)."
+ },
+ {
+  "id": "w2471",
+  "s": "Compact",
+  "t": "Gemini Apps Help, on Gemini History and “Use Gemini Apps”; Gemini Apps Privacy Hub (last updated 2 December 2026); checked 11 December 2026 (Chapter 5)."
+ },
+ {
+  "id": "w2472",
+  "s": "Compact",
+  "t": "Google AI plans page (one.google.com/about/google-ai-plans) and Gemini Apps Help, “About Gemini models”, checked 12 December 2026 (Chapters 6 and 7)."
+ },
+ {
+  "id": "w2473",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Use Deep Research in Gemini Apps”, checked 12 December 2026 (Chapter 9)."
+ },
+ {
+  "id": "w2474",
+  "s": "Compact",
+  "t": "“NotebookLM is now Gemini Notebook” (16 July 2026), and Gemini Notebook Help, “Use chat in Gemini Notebook”, checked 12 December 2026 (Chapter 10)."
+ },
+ {
+  "id": "w2475",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Upload & analyze files in Gemini Apps”, checked 12 December 2026 (Chapter 11)."
+ },
+ {
+  "id": "w2476",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Create docs, apps & more with Canvas”, checked 12 December 2026 (Chapter 12)."
+ },
+ {
+  "id": "w2477",
+  "s": "Compact",
+  "t": "Gemini Notebook Help, “Generate Audio Overview in Gemini Notebook”, checked 13 December 2026 (Chapter 14)."
+ },
+ {
+  "id": "w2478",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Upload & analyze files in Gemini Apps” and “Generate videos with Gemini Apps”, checked 13 December 2026 (Chapter 15)."
+ },
+ {
+  "id": "w2479",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Use Gems in Gemini Apps”, checked 13 December 2026 (Chapter 16)."
+ },
+ {
+  "id": "w2480",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Manage your tasks & workflows in Gemini Apps” (the earlier “Use Gemini Agent for multi-step tasks” page now leads there) and “Schedule actions in Gemini Apps”, checked 13 December 2026 (Chapter 17)."
+ },
+ {
+  "id": "w2481",
+  "s": "First Paragraph",
+  "t": "Others",
+  "html": "<strong>Others</strong>"
+ },
+ {
+  "id": "w2482",
+  "s": "Compact",
+  "t": "xAI, Grok pricing page (grok.com/pricing; x.ai/pricing now redirects there), checked 12 December 2026 (Chapter 6)."
+ },
+ {
+  "id": "w2483",
+  "s": "Compact",
+  "t": "Grok, “Cursor is now Grok Build” (30 November 2026), and press coverage of it, checked 12 December 2026 (Chapter 13)."
+ },
+ {
+  "id": "w2484",
+  "s": "Compact",
+  "t": "Visual Studio Code documentation, “Review and revert agent changes” (code.visualstudio.com), checked 12 December 2026 (Chapter 13)."
+ },
+ {
+  "id": "w2485",
+  "s": "Compact",
+  "t": "Vercel documentation, “Postgres on Vercel” (vercel.com/docs/postgres), checked 12 December 2026 (Chapter 8)."
+ },
+ {
+  "id": "w2486",
+  "s": "Compact",
+  "t": "Mermaid, flowchart syntax (mermaid.js.org), checked 3 December 2026 (Chapter 12)."
+ },
+ {
+  "id": "w2487",
+  "s": "Compact",
+  "t": "Microsoft Support and Apple Support, on Windows voice typing and Mac Dictation, checked 13 December 2026 (Chapter 14)."
+ },
+ {
+  "id": "w2488",
+  "s": "Heading 2",
+  "t": "Sources for the worked examples"
+ },
+ {
+  "id": "w2489",
+  "s": "Compact",
+  "t": "Batamfast, trip schedule (batamfast.com/tripschedule/index.ashx), schedule effective 29 November 2026, as recorded on 3 December 2026; and “Daily Ferry Schedule, with effect from 29 Nov 2026” (PDF), checked 12 December 2026 (Chapters 8, 9, 10, 17 and 18)."
+ },
+ {
+  "id": "w2490",
+  "s": "Compact",
+  "t": "Sindo Ferry, schedule (app.sindoferry.com.sg/schedule), effective 1 December 2026; Terms and Conditions, clauses 7.1.1 and 7.1.2 (sindoferry.com.sg/terms-and-condition; on 12 December 2026 the page numbered them 7(a)(i) and 7(a)(ii)); both checked 12 December 2026 (Chapter 9)."
+ },
+ {
+  "id": "w2491",
+  "s": "Compact",
+  "t": "Horizon Fast Ferry, FAQ (horizonfastferry.com.sg/faq), checked 12 December 2026 (Chapter 9)."
+ },
+ {
+  "id": "w2492",
+  "s": "Compact",
+  "t": "Ferryscanner and Openferry route pages for HarbourFront–Batam Centre (operators listed include Majestic Fast Ferry), checked 12 December 2026 (Chapter 9)."
+ },
+ {
+  "id": "w2493",
+  "s": "Compact",
+  "t": "OpenAI announcements of 11 December 2015, 2 October 2024, 31 March 2025 and 31 March 2026 (“OpenAI raises $122 billion to accelerate the next phase of AI”), checked 3 December 2026 (Chapter 11)."
+ },
+ {
+  "id": "w2494",
+  "s": "Compact",
+  "t": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776), Book I, Chapter III; Toronto Metropolitan University Pressbooks edition, checked 3 December 2026 (Chapters 10 and 12).",
+  "html": "Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em> (1776), Book I, Chapter III; Toronto Metropolitan University Pressbooks edition, checked 3 December 2026 (Chapters 10 and 12)."
+ },
+ {
+  "id": "w2495",
+  "s": "Compact",
+  "t": "The fictional props (the ferry notice, the dinner-committee notes, the hotels in Chapters 7 and 17, the Royal Palms Retreat listing) were written for this book and are labelled fictional where they appear."
+ },
+ {
+  "id": "w2496",
+  "s": "Compact",
+  "t": "Calculations, test games and arithmetic were rerun in Python on 3 December 2026 (Chapters 7, 11, 13 and 18); Appendix E prints the scripts for Chapters 7 and 11. The expense formula in Chapter 13 was checked by hand."
+ },
+ {
+  "id": "w2497",
+  "s": "Heading 2",
+  "t": "Other sources"
+ },
+ {
+  "id": "w2498",
+  "s": "Compact",
+  "t": "The author’s training material plan (unpublished), for the CRAFT pattern, follow-up moves, sample notes and safety rules (Chapter 5)."
+ },
+ {
+  "id": "w2499",
+  "s": "Compact",
+  "t": "The “What to check” sections of Chapters 1 to 17 of this book, as they stood on 3 December 2026 (Chapter 18)."
+ },
+ {
+  "id": "w2500",
+  "s": "Heading 2",
+  "t": "Further reading: prompting guides from the providers"
+ },
+ {
+  "id": "w2501",
+  "s": "First Paragraph",
+  "t": "Chapter 5 refers here. Each provider publishes its own guide to writing prompts; links checked 10 December 2026."
+ },
+ {
+  "id": "w2502",
+  "s": "Compact",
+  "t": "OpenAI Help Center, “Prompt engineering best practices for ChatGPT”: https://help.openai.com/en/articles/10032626"
+ },
+ {
+  "id": "w2503",
+  "s": "Compact",
+  "t": "Anthropic, “Best practices for prompt engineering” (10 November 2025): https://claude.com/blog/best-practices-for-prompt-engineering, and the more technical “Prompt engineering overview”: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
+ },
+ {
+  "id": "w2504",
+  "s": "Compact",
+  "t": "Google, “Gemini for Google Workspace: Prompting guide 101”: https://workspace.google.com/resources/ai/writing-effective-prompts/, and Google Workspace Learning Center, “Tips to write prompts for Gemini” (support.google.com/a/users/answer/14200040)."
+ },
+ {
+  "id": "w2505",
+  "s": "Heading 2",
+  "t": "Licences for the icons in the figures"
+ },
+ {
+  "id": "w2506",
+  "s": "First Paragraph",
+  "t": "The icons in this book’s figures come from Lucide (lucide.dev). Lucide is published under the ISC licence below. Some Lucide icons derive from the Feather project and are also covered by the MIT licence that follows it."
+ },
+ {
+  "id": "w2507",
+  "s": "Source Code",
+  "t": "ISC License\n\nCopyright (c) 2026 Lucide Icons and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF\nOR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE."
+ },
+ {
+  "id": "w2508",
+  "s": "Source Code",
+  "t": "The MIT License (MIT) (for the Lucide icons derived from Feather)\n\nCopyright (c) 2013-present Cole Bemis\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+ }
+]

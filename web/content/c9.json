@@ -1,0 +1,567 @@
+[
+ {
+  "id": "w816",
+  "s": "Heading 1",
+  "t": "Chapter 9 · Deep research: from a lookup to a decision"
+ },
+ {
+  "id": "w817",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w818",
+  "s": "Compact",
+  "t": "Tell when a question needs deep research rather than a single search."
+ },
+ {
+  "id": "w819",
+  "s": "Compact",
+  "t": "Write a research brief tied to a decision, and review the plan before it runs."
+ },
+ {
+  "id": "w820",
+  "s": "Compact",
+  "t": "Audit a report: open the source behind the decision, check that every candidate is accounted for, and repair summary sentences that overstate."
+ },
+ {
+  "id": "w821",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w822",
+  "s": "Panel Idea",
+  "t": "Deep research is the mode, called deep research in ChatGPT, Research in Claude, Deep Research in Gemini and Perplexity, that plans an investigation, runs many searches, follows up on what it finds and writes a report with citations, usually in a few minutes. It earns its time when the conclusion depends on reconciling several sources, judging claims that compete, or finding what is missing. Its weak spot is that a long, well-cited report looks thorough. Citations show where the included claims came from; they cannot show what was left out, or what a source actually measured. So give the research a decision to support, and afterwards audit the decision, not the citation count.",
+  "html": "<strong>Deep research</strong> is the mode, called deep research in ChatGPT, Research in Claude, Deep Research in Gemini and Perplexity, that plans an investigation, runs many searches, follows up on what it finds and writes a report with citations, usually in a few minutes. It earns its time when the conclusion depends on <strong>reconciling several sources, judging claims that compete, or finding what is missing</strong>. Its weak spot is that a long, well-cited report <em>looks</em> thorough. Citations show where the included claims came from; they cannot show what was left out, or what a source actually measured. So give the research a decision to support, and afterwards <strong>audit the decision, not the citation count</strong>."
+ },
+ {
+  "id": "w823",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w824",
+  "s": "Heading 3",
+  "t": "From a lookup to a decision"
+ },
+ {
+  "id": "w825",
+  "s": "First Paragraph",
+  "t": "Chapter 8 needed one authoritative timetable, and web search was enough. Now the three adults want more. They ask you to compare three operators, Batamfast, Sindo Ferry and Horizon Fast Ferry: which terminal each one reaches, how late they can leave Singapore, and what they would still need to confirm. That is no longer a lookup. The answer depends on several pages agreeing, on rules buried in terms and conditions, and on not forgetting anyone (Figure 9.1)."
+ },
+ {
+  "id": "w826",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-9-1",
+  "w": 1300,
+  "h": 720,
+  "cap": "Figure 9.1 · What deep research does, and the three situations where it is worth the wait."
+ },
+ {
+  "id": "w827",
+  "s": "Image Caption",
+  "t": "Figure 9.1 · What deep research does, and the three situations where it is worth the wait."
+ },
+ {
+  "id": "w828",
+  "s": "Body Text",
+  "t": "We practise on a comparison small enough to check by hand. That is deliberate: you learn to audit a report on a question where you can see every row."
+ },
+ {
+  "id": "w829",
+  "s": "Heading 3",
+  "t": "Give the research a decision to support"
+ },
+ {
+  "id": "w830",
+  "s": "First Paragraph",
+  "t": "A topic (“tell me about ferries to Batam”) produces an essay. A decision produces a table you can check. Here is a brief written for this exercise:"
+ },
+ {
+  "id": "w831",
+  "s": "Source Code",
+  "t": "Using the timetables in force on 3 December 2026, compare\nBatamfast, Sindo Ferry and Horizon for three adults travelling\nfrom HarbourFront to Batam Centre. We want a scheduled\ndeparture at or after 20:30 Singapore time. Use operator\nsources. Account for all three named operators, including\nexclusions.\n\nFor each qualifying option, list the scheduled departures\nmeeting the cutoff, the effective date and a source. Identify\nthe latest option among these three and the counter check-in\ntime required for it. Show how you calculated it. State what\nstill requires a date-specific booking or service check."
+ },
+ {
+  "id": "w832",
+  "s": "First Paragraph",
+  "t": "Six things make it a good brief (Figure 9.2). It fixes a date, so pages that change tomorrow don’t change the answer. It names an exact destination, Batam Centre, not just “Batam”. It sets a clear cutoff. It has a source rule: operator pages, not blogs. It asks for every candidate to be accounted for, exclusions included; this is the easiest to leave out. And it asks for the open questions: what still needs a booking check.",
+  "html": "Six things make it a good brief (Figure 9.2). It fixes <strong>a date</strong>, so pages that change tomorrow don’t change the answer. It names <strong>an exact destination</strong>, Batam Centre, not just “Batam”. It sets <strong>a clear cutoff</strong>. It has <strong>a source rule</strong>: operator pages, not blogs. It asks for <strong>every candidate to be accounted for, exclusions included</strong>; this is the easiest to leave out. And it asks for <strong>the open questions</strong>: what still needs a booking check."
+ },
+ {
+  "id": "w833",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-9-2",
+  "w": 1300,
+  "h": 670,
+  "cap": "Figure 9.2 · Six parts of a research brief. The fifth, “every candidate accounted for”, is the easiest to leave out."
+ },
+ {
+  "id": "w834",
+  "s": "Image Caption",
+  "t": "Figure 9.2 · Six parts of a research brief. The fifth, “every candidate accounted for”, is the easiest to leave out."
+ },
+ {
+  "id": "w835",
+  "s": "Body Text",
+  "t": "Before you run it, predict what should come back: one row per operator; columns for the departures after the cutoff, the effective date, the source and the decision. Asking the report to show its calculation and to say what it can’t confirm makes the audit much quicker."
+ },
+ {
+  "id": "w836",
+  "s": "Heading 3",
+  "t": "Review the plan before it runs"
+ },
+ {
+  "id": "w837",
+  "s": "First Paragraph",
+  "t": "Some apps show a research plan first. As of mid-December 2026, Gemini, for example, has an Edit plan button before you press Start research. Read the plan as you would read a junior colleague’s: will it do the work the decision needs?",
+  "html": "Some apps show a research plan first. As of mid-December 2026, Gemini, for example, has an <strong>Edit plan</strong> button before you press Start research. Read the plan as you would read a junior colleague’s: will it do the work the decision needs?"
+ },
+ {
+  "id": "w838",
+  "s": "Body Text",
+  "t": "A plan that fits this brief would:"
+ },
+ {
+  "id": "w839",
+  "s": "Compact",
+  "t": "Check each operator’s Batam destination."
+ },
+ {
+  "id": "w840",
+  "s": "Compact",
+  "t": "Read each operator’s outbound timetable for the date."
+ },
+ {
+  "id": "w841",
+  "s": "Compact",
+  "t": "Find the chosen operator’s check-in terms."
+ },
+ {
+  "id": "w842",
+  "s": "First Paragraph",
+  "t": "Edit the plan if it proposes searching general Batam travel blogs (second-hand and possibly out of date), or if it never opens an operator’s terms. The check-in time lives in the terms, not the timetable."
+ },
+ {
+  "id": "w843",
+  "s": "Body Text",
+  "t": "No research mode on your plan? Do it by hand: one chat per operator, each with web search, then combine the findings in one table. Research runs take several minutes and sometimes longer, so start one before a meeting, not during it."
+ },
+ {
+  "id": "w844",
+  "s": "Heading 3",
+  "t": "Audit the report, row by row"
+ },
+ {
+  "id": "w845",
+  "s": "First Paragraph",
+  "t": "Figure 9.3 is an illustrative report, written for this chapter from the operators’ own pages as they stood on 3 December 2026."
+ },
+ {
+  "id": "w846",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-9-3",
+  "w": 1300,
+  "h": 750,
+  "cap": "Figure 9.3 · An illustrative report to audit. Each row’s decision should follow from its evidence, and the excluded row stays in."
+ },
+ {
+  "id": "w847",
+  "s": "Image Caption",
+  "t": "Figure 9.3 · An illustrative report to audit. Each row’s decision should follow from its evidence, and the excluded row stays in."
+ },
+ {
+  "id": "w848",
+  "s": "Compact",
+  "t": "Batamfast: timetable effective 29 November 2026. Its late outbound sailings are 20:20 and 21:40, Singapore time. 21:40 qualifies; 20:20 misses the 20:30 cutoff.",
+  "html": "<strong>Batamfast:</strong> timetable effective 29 November 2026. Its late outbound sailings are 20:20 and 21:40, Singapore time. 21:40 qualifies; 20:20 misses the 20:30 cutoff."
+ },
+ {
+  "id": "w849",
+  "s": "Compact",
+  "t": "Sindo Ferry: timetable effective 1 December 2026. Its late outbound sailings are 20:45 and 21:50. Both qualify, and 21:50 is the latest of the three operators.",
+  "html": "<strong>Sindo Ferry:</strong> timetable effective 1 December 2026. Its late outbound sailings are 20:45 and 21:50. Both qualify, and 21:50 is the latest of the three operators."
+ },
+ {
+  "id": "w850",
+  "s": "Compact",
+  "t": "Horizon Fast Ferry: its FAQ says it sails between the Singapore Cruise Centre at HarbourFront and the Harbour Bay Ferry Terminal in Batam. The three adults asked for Batam Centre, so Horizon is excluded.",
+  "html": "<strong>Horizon Fast Ferry:</strong> its FAQ says it sails between the Singapore Cruise Centre at HarbourFront and the <strong>Harbour Bay</strong> Ferry Terminal in Batam. The three adults asked for Batam Centre, so Horizon is excluded."
+ },
+ {
+  "id": "w851",
+  "s": "First Paragraph",
+  "t": "Keep the excluded row. A reader can’t check an exclusion they can’t see. If Horizon simply vanished from the table, nobody could tell whether it was considered and rejected or never looked at. Could the travellers go to Harbour Bay instead? Possibly, but that changes the brief. A good report flags the option without quietly changing the question.",
+  "html": "<strong>Keep the excluded row.</strong> A reader can’t check an exclusion they can’t see. If Horizon simply vanished from the table, nobody could tell whether it was considered and rejected or never looked at. Could the travellers go to Harbour Bay instead? Possibly, but that changes the brief. A good report flags the option without quietly changing the question."
+ },
+ {
+  "id": "w852",
+  "s": "Body Text",
+  "t": "Which row would you check first? Usually the Sindo row, because it decides the answer."
+ },
+ {
+  "id": "w853",
+  "s": "Heading 3",
+  "t": "Open the source that decides the answer"
+ },
+ {
+  "id": "w854",
+  "s": "First Paragraph",
+  "t": "Sindo’s terms and conditions, clause 7.1.1, cover its HarbourFront and Tanah Merah services. One clause sets four different times for the 21:50 sailing (Figure 9.4):",
+  "html": "Sindo’s terms and conditions, clause 7.1.1, cover its HarbourFront and Tanah Merah services. One clause sets <strong>four different times</strong> for the 21:50 sailing (Figure 9.4):"
+ },
+ {
+  "id": "w855",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-9-4",
+  "w": 1300,
+  "h": 640,
+  "cap": "Figure 9.4 · One clause, four events. “Departs at 21:50” is not the same as “can board at 21:50”."
+ },
+ {
+  "id": "w856",
+  "s": "Image Caption",
+  "t": "Figure 9.4 · One clause, four events. “Departs at 21:50” is not the same as “can board at 21:50”."
+ },
+ {
+  "id": "w857",
+  "s": "Compact",
+  "t": "20:50: passengers must check in and collect boarding passes at the counter at least an hour before departure.",
+  "html": "<strong>20:50:</strong> passengers must check in and collect boarding passes at the counter at least an hour before departure."
+ },
+ {
+  "id": "w858",
+  "s": "Compact",
+  "t": "21:05: Sindo may cancel a confirmed booking if a passenger checks in less than 45 minutes before departure.",
+  "html": "<strong>21:05:</strong> Sindo may cancel a confirmed booking if a passenger checks in less than 45 minutes before departure."
+ },
+ {
+  "id": "w859",
+  "s": "Compact",
+  "t": "21:35: the departure gate closes 15 minutes before departure.",
+  "html": "<strong>21:35:</strong> the departure gate closes 15 minutes before departure."
+ },
+ {
+  "id": "w860",
+  "s": "Compact",
+  "t": "21:50: the scheduled departure.",
+  "html": "<strong>21:50:</strong> the scheduled departure."
+ },
+ {
+  "id": "w861",
+  "s": "First Paragraph",
+  "t": "The next clause, 7.1.2, adds that these timings can change at short notice because of decisions by the terminal operators. So even the deciding source tells you to recheck. The three adults still need to confirm the sailing date, three seats, and any change to the service."
+ },
+ {
+  "id": "w862",
+  "s": "Body Text",
+  "t": "Why does the brief say “counter check-in”? Because it fixed an assumption. If an operator offers another way to check in, the times could differ, and the report should say which it assumed."
+ },
+ {
+  "id": "w863",
+  "s": "Heading 3",
+  "t": "What citations can’t show"
+ },
+ {
+  "id": "w864",
+  "s": "First Paragraph",
+  "t": "Two of Karpathy’s own research runs show checks that no citation count can replace."
+ },
+ {
+  "id": "w865",
+  "s": "Body Text",
+  "t": "Check what the report left out. He asked for a table of US AI labs and noticed that one well-known lab, xAI, was missing. A citation beside every row that was there would never have exposed the row that wasn’t. Before comparing anything, check the list of candidates: how is “lab” defined, and what counts as US-based?",
+  "html": "<strong>Check what the report left out.</strong> He asked for a table of US AI labs and noticed that one well-known lab, xAI, was missing. A citation beside every row that <em>was</em> there would never have exposed the row that wasn’t. Before comparing anything, check the list of candidates: how is “lab” defined, and what counts as US-based?"
+ },
+ {
+  "id": "w866",
+  "s": "Body Text",
+  "t": "Check what each source measured. He also researched a supplement, calcium alpha-ketoglutarate, asking about how it might work and about studies in animals and people. If a paper measures a marker of ageing in mice, what can it tell you about human lifespan? Very little on its own. A defensible report says, for each claim, the species, the study design (a trial or an observation) and the outcome actually measured (a marker, or lifespan itself).",
+  "html": "<strong>Check what each source measured.</strong> He also researched a supplement, calcium alpha-ketoglutarate, asking about how it might work and about studies in animals and people. If a paper measures a marker of ageing in mice, what can it tell you about human lifespan? Very little on its own. A defensible report says, for each claim, the <strong>species</strong>, the <strong>study design</strong> (a trial or an observation) and the <strong>outcome actually measured</strong> (a marker, or lifespan itself)."
+ },
+ {
+  "id": "w867",
+  "s": "Body Text",
+  "t": "Our own brief has the same blind spot as the AI-labs table. When we checked this chapter, listings on ferry booking sites showed a fourth operator, Majestic Fast Ferry, also sailing from HarbourFront to Batam Centre. A brief that names three operators will never find a fourth. That doesn’t make the worked report wrong. Its conclusion is scoped to “the latest of the three operators”, and that scope is exactly what protects it. But a claim about “the last ferry to Batam Centre” would need Majestic’s own timetable too.",
+  "html": "Our own brief has the same blind spot as the AI-labs table. When we checked this chapter, listings on ferry booking sites showed a fourth operator, <strong>Majestic Fast Ferry</strong>, also sailing from HarbourFront to Batam Centre. A brief that names three operators will never find a fourth. That doesn’t make the worked report wrong. Its conclusion is scoped to “the latest of the three operators”, and that scope is exactly what protects it. But a claim about “the last ferry to Batam Centre” would need Majestic’s own timetable too."
+ },
+ {
+  "id": "w868",
+  "s": "Heading 3",
+  "t": "The habit: audit the decision, not the citation count"
+ },
+ {
+  "id": "w869",
+  "s": "First Paragraph",
+  "t": "A report arrives with 27 citations. What do you check first? Not all 27. Two things:"
+ },
+ {
+  "id": "w870",
+  "s": "Compact",
+  "t": "Open the source behind the decision. Here: Sindo’s timetable and clause 7.1.1.",
+  "html": "<strong>Open the source behind the decision.</strong> Here: Sindo’s timetable and clause 7.1.1."
+ },
+ {
+  "id": "w871",
+  "s": "Compact",
+  "t": "Look for what is missing. A candidate or finding the report left out. Here: was Horizon checked, and is there an operator nobody named? In Karpathy’s table: xAI.",
+  "html": "<strong>Look for what is missing.</strong> A candidate or finding the report left out. Here: was Horizon checked, and is there an operator nobody named? In Karpathy’s table: xAI."
+ },
+ {
+  "id": "w872",
+  "s": "First Paragraph",
+  "t": "A long list of citations can make a report look thorough. It doesn’t show that the report is complete."
+ },
+ {
+  "id": "w873",
+  "s": "Heading 2",
+  "t": "Worked example: repair this sentence"
+ },
+ {
+  "id": "w874",
+  "s": "Panel Example",
+  "t": "The report’s summary ends with this sentence:"
+ },
+ {
+  "id": "w875",
+  "s": "Block Text",
+  "t": "“Sindo has the last ferry to Batam, and all three travellers can board at 21:50.” (illustrative)",
+  "html": "<em>“</em><em>Sindo has the last ferry to Batam, and all three travellers can board at 21:50.</em><em>”</em> (illustrative)"
+ },
+ {
+  "id": "w876",
+  "s": "Panel Example",
+  "t": "Before reading on, compare each phrase with the brief, the table and clause 7.1.1. What is overstated? There are four things (Figure 9.5)."
+ },
+ {
+  "id": "w877",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-9-5",
+  "w": 1300,
+  "h": 810,
+  "cap": "Figure 9.5 · Four repairs, each matched to evidence you can open."
+ },
+ {
+  "id": "w878",
+  "s": "Image Caption",
+  "t": "Figure 9.5 · Four repairs, each matched to evidence you can open."
+ },
+ {
+  "id": "w879",
+  "s": "Compact",
+  "t": "“The last ferry” becomes “among the three operators we checked”. Only three were compared, and a fourth operator exists.",
+  "html": "<strong>“</strong><strong>The last ferry</strong><strong>”</strong> becomes <strong>“</strong><strong>among the three operators we checked</strong><strong>”</strong>. Only three were compared, and a fourth operator exists."
+ },
+ {
+  "id": "w880",
+  "s": "Compact",
+  "t": "“To Batam” becomes “to Batam Centre”. Horizon reaches Batam too, at Harbour Bay, and was excluded.",
+  "html": "<strong>“</strong><strong>To Batam</strong><strong>”</strong> becomes <strong>“</strong><strong>to Batam Centre</strong><strong>”</strong>. Horizon reaches Batam too, at Harbour Bay, and was excluded."
+ },
+ {
+  "id": "w881",
+  "s": "Compact",
+  "t": "“Board at 21:50” becomes “departs 21:50; check in by 20:50”. Boarding ends before departure: the gate closes at 21:35.",
+  "html": "<strong>“</strong><strong>Board at 21:50</strong><strong>”</strong> becomes <strong>“</strong><strong>departs 21:50; check in by 20:50</strong><strong>”</strong>. Boarding ends before departure: the gate closes at 21:35."
+ },
+ {
+  "id": "w882",
+  "s": "Compact",
+  "t": "“All three can board” becomes “seat availability is unconfirmed”. No source said three seats were free.",
+  "html": "<strong>“</strong><strong>All three can board</strong><strong>”</strong> becomes <strong>“</strong><strong>seat availability is unconfirmed</strong><strong>”</strong>. No source said three seats were free."
+ },
+ {
+  "id": "w883",
+  "s": "Panel Example",
+  "t": "The defensible version:"
+ },
+ {
+  "id": "w884",
+  "s": "Block Text",
+  "t": "“Among the three operators we checked, Sindo lists the latest qualifying departure to Batam Centre, at 21:50 Singapore time. Counter passengers must check in by 20:50. Seat availability is unconfirmed.”",
+  "html": "<em>“</em><em>Among the three operators we checked, Sindo lists the latest qualifying departure to Batam Centre, at 21:50 Singapore time. Counter passengers must check in by 20:50. Seat availability is unconfirmed.</em><em>”</em>"
+ },
+ {
+  "id": "w885",
+  "s": "Panel Example",
+  "t": "It is less exciting, and every phrase in it can be opened and checked. The boarding-versus-departure repair is the easiest to miss."
+ },
+ {
+  "id": "w886",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w887",
+  "s": "Compact",
+  "t": "Run the brief. Paste the brief into a deep research mode, changing “3 December 2026” to today’s date, or split it into one chat per operator. Before reading the report, sketch the table you expect. Then audit it: does each row cite the operator’s own page? Is Horizon there, with its reason? Is anything missing?",
+  "html": "<strong>Run the brief.</strong> Paste the brief into a deep research mode, changing “3 December 2026” to today’s date, or split it into one chat per operator. Before reading the report, sketch the table you expect. Then audit it: does each row cite the operator’s own page? Is Horizon there, with its reason? Is anything missing?"
+ },
+ {
+  "id": "w888",
+  "s": "Compact",
+  "t": "Turn a decision from your work into a brief. Use the six parts in Figure 9.2. Which part was hardest to write?",
+  "html": "<strong>Turn a decision from your work into a brief.</strong> Use the six parts in Figure 9.2. Which part was hardest to write?"
+ },
+ {
+  "id": "w889",
+  "s": "Compact",
+  "t": "Find the deciding source. For a report you have received recently, which one or two citations carry the conclusion? Open them.",
+  "html": "<strong>Find the deciding source.</strong> For a report you have received recently, which one or two citations carry the conclusion? Open them."
+ },
+ {
+  "id": "w890",
+  "s": "Compact",
+  "t": "Repair a sentence. Take one summary sentence from your own work and check each phrase against its evidence. What does it overstate?",
+  "html": "<strong>Repair a sentence.</strong> Take one summary sentence from your own work and check each phrase against its evidence. What does it overstate?"
+ },
+ {
+  "id": "w891",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w892",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w893",
+  "s": "Compact",
+  "t": "Asking about a topic instead of a decision. You get an essay rather than a table you can audit.",
+  "html": "<strong>Asking about a topic instead of a decision.</strong> You get an essay rather than a table you can audit."
+ },
+ {
+  "id": "w894",
+  "s": "Compact",
+  "t": "Letting the plan drift. It searches blogs and never reaches the operator’s terms, where the deciding rule lives.",
+  "html": "<strong>Letting the plan drift.</strong> It searches blogs and never reaches the operator’s terms, where the deciding rule lives."
+ },
+ {
+  "id": "w895",
+  "s": "Compact",
+  "t": "Dropping excluded candidates. The reader can no longer tell “rejected” from “never checked”.",
+  "html": "<strong>Dropping excluded candidates.</strong> The reader can no longer tell “rejected” from “never checked”."
+ },
+ {
+  "id": "w896",
+  "s": "Compact",
+  "t": "Counting citations instead of opening one. The source behind the decision matters more than the other 26.",
+  "html": "<strong>Counting citations instead of opening one.</strong> The source behind the decision matters more than the other 26."
+ },
+ {
+  "id": "w897",
+  "s": "Compact",
+  "t": "Confusing related times. Check-in, cancellation risk, gate closing and departure are four different events.",
+  "html": "<strong>Confusing related times.</strong> Check-in, cancellation risk, gate closing and departure are four different events."
+ },
+ {
+  "id": "w898",
+  "s": "Compact",
+  "t": "Letting scope slip. “The latest of the three we checked” quietly becomes “the last ferry”.",
+  "html": "<strong>Letting scope slip.</strong> “The latest of the three we checked” quietly becomes “the last ferry”."
+ },
+ {
+  "id": "w899",
+  "s": "Compact",
+  "t": "Reading a study beyond what it measured. A marker in mice is not lifespan in people.",
+  "html": "<strong>Reading a study beyond what it measured.</strong> A marker in mice is not lifespan in people."
+ },
+ {
+  "id": "w901",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w902",
+  "s": "Panel Check",
+  "t": "Before you accept a report, open the source behind the decision, and look for what is missing.",
+  "html": "Before you accept a report, <strong>open the source behind the decision, and look for what is missing.</strong>"
+ },
+ {
+  "id": "w903",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w904",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w905",
+  "s": "Panel Reflection",
+  "t": "1. Which decision in your work would benefit from a brief with a fixed date, a clear cutoff and a source rule?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Which decision in your work would benefit from a brief with a fixed date, a clear cutoff and a source rule?</strong>"
+ },
+ {
+  "id": "w910",
+  "s": "Panel Reflection",
+  "t": "2. Recall a report that looked thorough but left something important out. How could you have spotted it sooner?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Recall a report that looked thorough but left something important out. How could you have spotted it sooner?</strong>"
+ },
+ {
+  "id": "w915",
+  "s": "Panel Reflection",
+  "t": "3. Which words in your own summaries tend to overstate: “all”, “the last”, “can”, “will”, “always”?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Which words in your own summaries tend to overstate:</strong><strong> </strong><strong>“</strong><strong>all</strong><strong>”</strong><strong>,</strong><strong> </strong><strong>“</strong><strong>the last</strong><strong>”</strong><strong>,</strong><strong> </strong><strong>“</strong><strong>can</strong><strong>”</strong><strong>,</strong><strong> </strong><strong>“</strong><strong>will</strong><strong>”</strong><strong>,</strong><strong> </strong><strong>“</strong><strong>always</strong><strong>”</strong><strong>?</strong>"
+ },
+ {
+  "id": "w920",
+  "s": "Panel Reflection",
+  "t": "4. In your next recommendation, who should see the options you excluded, and why?",
+  "html": "<strong>4.</strong><strong> </strong><strong>In your next recommendation, who should see the options you excluded, and why?</strong>"
+ },
+ {
+  "id": "w925",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w926",
+  "s": "Panel Change",
+  "t": "Who gets deep research, and how much, changes often. As of mid-December 2026, ChatGPT offers deep research on every plan, with a limited allowance on Free and Go and larger ones on Plus and Pro; Claude’s Research needs a paid plan (Pro, Max, Ultra, Team or Enterprise) and web search switched on; Gemini offers Deep Research with a plan you can edit, with higher limits on Google AI Pro and Ultra. Appendix A keeps these details current. Ferry timetables and terms change too: Sindo’s schedule in this chapter took effect on 1 December 2026, and its own terms warn that timings can change at short notice. The audit habit does not change."
+ },
+ {
+  "id": "w927",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w928",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for the AI-labs table and the supplement research."
+ },
+ {
+  "id": "w929",
+  "s": "Compact",
+  "t": "Sindo Ferry, schedule (app.sindoferry.com.sg/schedule), effective 1 December 2026; Terms and Conditions, clauses 7.1.1 and 7.1.2 (sindoferry.com.sg/terms-and-condition; on 12 December 2026 the page numbered them 7(a)(i) and 7(a)(ii)); both checked 12 December 2026."
+ },
+ {
+  "id": "w930",
+  "s": "Compact",
+  "t": "Horizon Fast Ferry, FAQ (horizonfastferry.com.sg/faq), checked 12 December 2026."
+ },
+ {
+  "id": "w931",
+  "s": "Compact",
+  "t": "Batamfast, trip schedule (batamfast.com/tripschedule/index.ashx), effective 29 November 2026, as recorded on 3 December 2026."
+ },
+ {
+  "id": "w932",
+  "s": "Compact",
+  "t": "Ferryscanner and Openferry route pages for HarbourFront–Batam Centre (operators listed include Majestic Fast Ferry), checked 12 December 2026."
+ },
+ {
+  "id": "w933",
+  "s": "Compact",
+  "t": "Claude Help Center, “Use research on Claude”; Gemini Apps Help, “Use Deep Research in Gemini Apps”; ChatGPT pricing page; all checked 12 December 2026."
+ }
+]

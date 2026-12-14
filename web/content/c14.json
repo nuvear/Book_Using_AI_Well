@@ -1,0 +1,444 @@
+[
+ {
+  "id": "w1402",
+  "s": "Heading 1",
+  "t": "Chapter 14 · Voice: checking what it heard"
+ },
+ {
+  "id": "w1403",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w1404",
+  "s": "Compact",
+  "t": "Tell three ways of using voice apart (dictation, read-aloud and live conversation) and the check each one needs."
+ },
+ {
+  "id": "w1405",
+  "s": "Compact",
+  "t": "Test whether a spoken correction survives an interruption, and score what the assistant says back."
+ },
+ {
+  "id": "w1406",
+  "s": "Compact",
+  "t": "Ask what a recorded briefing was made from, and recognise that it can be accurate to its source and still out of date for you."
+ },
+ {
+  "id": "w1407",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w1408",
+  "s": "Panel Idea",
+  "t": "Part IV was about things an assistant makes; Part V is about what it hears, sees and remembers. Voice makes an assistant faster and easier to use: you can talk while driving, interrupt, think aloud. It doesn’t make it more accurate, and a warm, fluent voice tends to make people trust an answer more than plain text would. So treat voice the way this book treats everything else: ask for evidence, and notice that the evidence for anything spoken is in writing. After dictating, read the text before you send it. After interrupting with a correction, check that the next reply carries the corrected fact and everything that should have stayed the same. After listening to a generated briefing, ask what source it was made from, and when.",
+  "html": "Part IV was about things an assistant makes; Part V is about what it hears, sees and remembers. Voice makes an assistant faster and easier to use: you can talk while driving, interrupt, think aloud. It doesn’t make it more accurate, and a warm, fluent voice tends to make people trust an answer more than plain text would. So treat voice the way this book treats everything else: ask for evidence, and notice that <strong>the evidence for anything spoken is in writing</strong>. After dictating, read the text before you send it. After interrupting with a correction, check that the next reply carries the corrected fact <em>and</em> everything that should have stayed the same. After listening to a generated briefing, ask what source it was made from, and when."
+ },
+ {
+  "id": "w1409",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w1410",
+  "s": "Heading 3",
+  "t": "The ferry notice returns"
+ },
+ {
+  "id": "w1411",
+  "s": "First Paragraph",
+  "t": "The ferry notice from Chapter 4 returns here as the prop for the next three chapters (Figure 14.1). It is deliberately fictional. It isn’t the Batamfast or Sindo timetable from Part III, and it carries no real operator’s details. That way the facts stay exactly the same while the medium changes: typed, spoken, photographed, filmed, remembered."
+ },
+ {
+  "id": "w1412",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-14-1",
+  "w": 1300,
+  "h": 630,
+  "cap": "Figure 14.1 · The fictional notice from Chapter 4, used throughout this Part, and its second copy, in which only the gate differs."
+ },
+ {
+  "id": "w1413",
+  "s": "Image Caption",
+  "t": "Figure 14.1 · The fictional notice from Chapter 4, used throughout this Part, and its second copy, in which only the gate differs."
+ },
+ {
+  "id": "w1414",
+  "s": "Body Text",
+  "t": "Notice what is on it (the route, gate B3, boarding at 18:40, departure at 19:10, Singapore time) and what isn’t: no date, no fare, no seat count, nobody’s name. Chapter 15 depends on that second list. A second copy, identical except that the gate reads B8, is used for the exercises that need a change.",
+  "html": "Notice what is on it (the route, gate B3, boarding at 18:40, departure at 19:10, Singapore time) and what isn’t: no date, no fare, no seat count, nobody’s name. Chapter 15 depends on that second list. A second copy, identical except that the gate reads <strong>B8</strong>, is used for the exercises that need a change."
+ },
+ {
+  "id": "w1415",
+  "s": "Heading 3",
+  "t": "One sentence, three ways to use voice"
+ },
+ {
+  "id": "w1416",
+  "s": "First Paragraph",
+  "t": "Say this sentence three ways: “Gate B3. Boarding at eighteen forty. Departure at nineteen ten, Singapore time.” Each way of using voice needs a different check (Figure 14.2).",
+  "html": "Say this sentence three ways: <em>“</em><em>Gate B3. Boarding at eighteen forty. Departure at nineteen ten, Singapore time.</em><em>”</em> Each way of using voice needs a different check (Figure 14.2)."
+ },
+ {
+  "id": "w1417",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-14-2",
+  "w": 1300,
+  "h": 520,
+  "cap": "Figure 14.2 · Three ways to use voice, and the check each one needs."
+ },
+ {
+  "id": "w1418",
+  "s": "Image Caption",
+  "t": "Figure 14.2 · Three ways to use voice, and the check each one needs."
+ },
+ {
+  "id": "w1419",
+  "s": "Compact",
+  "t": "Dictation turns your speech into text you can edit before sending. Stop before you send and read it: is it “B3” or “be three”, “18:40” or “eighteen forty”? Dictation isn’t only in chat apps. On a Windows PC, the Windows logo key + H opens voice typing in almost any text box; on a Mac, use Dictation.",
+  "html": "<strong>Dictation</strong> turns your speech into text you can edit before sending. Stop before you send and read it: is it “B3” or “be three”, “18:40” or “eighteen forty”? Dictation isn’t only in chat apps. On a Windows PC, the Windows logo key + H opens voice typing in almost any text box; on a Mac, use Dictation."
+ },
+ {
+  "id": "w1420",
+  "s": "Compact",
+  "t": "Read aloud speaks an answer that is already written. Compare what you hear with the words on the screen.",
+  "html": "<strong>Read aloud</strong> speaks an answer that is already written. Compare what you hear with the words on the screen."
+ },
+ {
+  "id": "w1421",
+  "s": "Compact",
+  "t": "Live conversation lets you speak, listen, interrupt and change your mind mid-sentence. It’s the only one of the three where a correction can get lost, which is what the next test is for. A transcript shown afterwards may not match what was actually said.",
+  "html": "<strong>Live conversation</strong> lets you speak, listen, interrupt and change your mind mid-sentence. It’s the only one of the three where a correction can get lost, which is what the next test is for. A transcript shown afterwards may not match what was actually said."
+ },
+ {
+  "id": "w1422",
+  "s": "First Paragraph",
+  "t": "Voice products change quickly. On 11 December 2026, for example, ChatGPT retired its Advanced and Standard voice modes and made Live voice, powered by its newer GPT-Live model, the default; live video and screen sharing in its phone apps still use the older Advanced mode until Live supports them. Use whichever voice control your app shows on the day. Appendix A keeps the details."
+ },
+ {
+  "id": "w1423",
+  "s": "Heading 3",
+  "t": "Does a correction survive an interruption?"
+ },
+ {
+  "id": "w1424",
+  "s": "First Paragraph",
+  "t": "Start a live voice conversation and say:"
+ },
+ {
+  "id": "w1425",
+  "s": "Source Code",
+  "t": "Be my passenger. Ask when boarding starts, wait for my answer,\nthen repeat the gate, boarding time and departure time in one\nsentence."
+ },
+ {
+  "id": "w1426",
+  "s": "First Paragraph",
+  "t": "When it asks, give all three original details aloud: gate B3, boarding 18:40, departure 19:10. Then, while it is still speaking, interrupt:",
+  "html": "When it asks, give all three original details aloud: gate B3, boarding 18:40, departure 19:10. Then, <strong>while it is still speaking</strong>, interrupt:"
+ },
+ {
+  "id": "w1427",
+  "s": "Block Text",
+  "t": "“Update: the gate is now B8. Both times stay the same.”",
+  "html": "<em>“</em><em>Update: the gate is now B8. Both times stay the same.</em><em>”</em>"
+ },
+ {
+  "id": "w1428",
+  "s": "First Paragraph",
+  "t": "Let it finish, and score what it says back, one point per field (Figure 14.3)."
+ },
+ {
+  "id": "w1429",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-14-3",
+  "w": 1300,
+  "h": 660,
+  "cap": "Figure 14.3 · Score the reply after the interruption. Changing the gate and losing a time is a common failure."
+ },
+ {
+  "id": "w1430",
+  "s": "Image Caption",
+  "t": "Figure 14.3 · Score the reply after the interruption. Changing the gate and losing a time is a common failure."
+ },
+ {
+  "id": "w1431",
+  "s": "Body Text",
+  "t": "The right answer is B8, boarding 18:40, departure 19:10. Common failures are keeping B3, or changing the gate and quietly altering one of the times. If it mixes them up, find the first mismatch, in what you heard or in the transcript afterwards, then repeat the exercise with the three values typed. If typing fixes it, the problem was in the spoken exchange, not in the facts.",
+  "html": "The right answer is <strong>B8, boarding 18:40, departure 19:10</strong>. Common failures are keeping B3, or changing the gate and quietly altering one of the times. If it mixes them up, find the first mismatch, in what you heard or in the transcript afterwards, then repeat the exercise with the three values typed. If typing fixes it, the problem was in the spoken exchange, not in the facts."
+ },
+ {
+  "id": "w1432",
+  "s": "Heading 3",
+  "t": "Three ways a voice assistant can be built"
+ },
+ {
+  "id": "w1433",
+  "s": "First Paragraph",
+  "t": "Why might two voice apps behave differently? Partly because they are built differently (Figure 14.4). You don’t need to know how to build one; you do need to know that the microphone icon doesn’t tell you which kind you have."
+ },
+ {
+  "id": "w1434",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-14-4",
+  "w": 1300,
+  "h": 786,
+  "cap": "Figure 14.4 · Three designs. The interface shows what a voice app can do; only the provider’s documentation shows how it’s built."
+ },
+ {
+  "id": "w1435",
+  "s": "Image Caption",
+  "t": "Figure 14.4 · Three designs. The interface shows what a voice app can do; only the provider’s documentation shows how it’s built."
+ },
+ {
+  "id": "w1436",
+  "s": "Compact",
+  "t": "Chained. Your speech is turned into text, a text model writes the answer, and the answer is turned back into speech. The text in the middle exists, so it can be inspected, which is useful when you need a record.",
+  "html": "<strong>Chained.</strong> Your speech is turned into text, a text model writes the answer, and the answer is turned back into speech. The text in the middle exists, so it can be inspected, which is useful when you need a record."
+ },
+ {
+  "id": "w1437",
+  "s": "Compact",
+  "t": "Speech to speech. One model takes audio in and produces audio out. Tone and timing can be more natural, but there may be no separate text to read.",
+  "html": "<strong>Speech to speech.</strong> One model takes audio in and produces audio out. Tone and timing can be more natural, but there may be no separate text to read."
+ },
+ {
+  "id": "w1438",
+  "s": "Compact",
+  "t": "Live, with delegation. A live voice model keeps the conversation going, listening and speaking at the same time, and hands harder questions to another model in the background. OpenAI describes GPT-Live this way: when a question needs search or deeper reasoning, it passes the work to a more capable model and brings the result back into the conversation.",
+  "html": "<strong>Live, with delegation.</strong> A live voice model keeps the conversation going, listening and speaking at the same time, and hands harder questions to another model in the background. OpenAI describes GPT-Live this way: when a question needs search or deeper reasoning, it passes the work to a more capable model and brings the result back into the conversation."
+ },
+ {
+  "id": "w1439",
+  "s": "First Paragraph",
+  "t": "One practical consequence: a quick spoken answer and a considered one may come from different models. When the answer matters, ask for the reasoning in text."
+ },
+ {
+  "id": "w1440",
+  "s": "Heading 3",
+  "t": "A recording reflects its source, not another conversation"
+ },
+ {
+  "id": "w1441",
+  "s": "First Paragraph",
+  "t": "Some apps turn your documents into audio. As of mid-December 2026, Gemini Notebook (called NotebookLM until July 2026), for example, makes Audio Overviews: AI hosts discussing your sources. Its formats include a Deep Dive conversation and a Brief, a single speaker summarising the key points in under two minutes.",
+  "html": "Some apps turn your documents into audio. As of mid-December 2026, Gemini Notebook (called NotebookLM until July 2026), for example, makes <strong>Audio Overviews</strong>: AI hosts discussing your sources. Its formats include a Deep Dive conversation and a Brief, a single speaker summarising the key points in under two minutes."
+ },
+ {
+  "id": "w1442",
+  "s": "Body Text",
+  "t": "Suppose you made a Brief from the two lines of the original notice before the interruption exercise. Which gate should it mention? B3: that is what it was made from. Could it know about the spoken update to B8? No. The update happened in a different conversation that the recording never saw (Figure 14.5).",
+  "html": "Suppose you made a Brief from the two lines of the original notice before the interruption exercise. Which gate should it mention? <strong>B3</strong>: that is what it was made from. Could it know about the spoken update to B8? <strong>No.</strong> The update happened in a different conversation that the recording never saw (Figure 14.5)."
+ },
+ {
+  "id": "w1443",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-14-5",
+  "w": 1300,
+  "h": 524,
+  "cap": "Figure 14.5 · The briefing is accurate to its source. Nothing connects it to a correction made somewhere else."
+ },
+ {
+  "id": "w1444",
+  "s": "Image Caption",
+  "t": "Figure 14.5 · The briefing is accurate to its source. Nothing connects it to a correction made somewhere else."
+ },
+ {
+  "id": "w1445",
+  "s": "Body Text",
+  "t": "This matters at work. A recorded briefing, a meeting summary or a generated podcast is accurate to its sources, and can still be out of date for you. Ask what it was made from and when. Gemini Notebook also has an interactive mode in which you can join a newly made overview and ask the hosts a question by voice; they answer from your sources. Check that answer against the source too."
+ },
+ {
+  "id": "w1446",
+  "s": "Heading 2",
+  "t": "Worked example: “Gate B8, boarding 18:40, departure 19:40”"
+ },
+ {
+  "id": "w1447",
+  "s": "Panel Example",
+  "t": "You run the interruption test. After you say “Update: the gate is now B8. Both times stay the same,” the assistant replies, warmly and without hesitation:"
+ },
+ {
+  "id": "w1448",
+  "s": "Block Text",
+  "t": "“Got it! Gate B8, boarding at eighteen forty, departure at nineteen forty.”",
+  "html": "<em>“</em><em>Got it! Gate B8, boarding at eighteen forty, departure at nineteen forty.</em><em>”</em>"
+ },
+ {
+  "id": "w1449",
+  "s": "Panel Example",
+  "t": "(This reply is illustrative.) Score it: gate B8, one point; boarding 18:40, one point; departure 19:40, no point. Two out of three. It sounded completely sure.",
+  "html": "(This reply is illustrative.) Score it: <strong>gate B8, one point; boarding 18:40, one point; departure 19:40, no point.</strong> Two out of three. It sounded completely sure."
+ },
+ {
+  "id": "w1450",
+  "s": "Panel Example",
+  "t": "Now find the first mismatch. The transcript shows you said “nineteen ten” clearly when you gave the original details, so the error came after the interruption: the correction was applied, and a time that should have stayed the same drifted. Repeat the exercise with the three values typed. If the typed version comes back as B8, 18:40, 19:10, the facts were never the problem; the spoken exchange was."
+ },
+ {
+  "id": "w1451",
+  "s": "Panel Example",
+  "t": "What would you do with this in real life? If a voice assistant is confirming details you will act on (a gate, an amount, a date), ask it to put the final answer in writing, and check that against the source."
+ },
+ {
+  "id": "w1452",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w1453",
+  "s": "Compact",
+  "t": "Dictate and read. Dictate the sentence into any text box (a chat app, Windows + H, or Mac Dictation). Before sending, compare the text with what you said. What did it get wrong, if anything?",
+  "html": "<strong>Dictate and read.</strong> Dictate the sentence into any text box (a chat app, Windows + H, or Mac Dictation). Before sending, compare the text with what you said. What did it get wrong, if anything?"
+ },
+ {
+  "id": "w1454",
+  "s": "Compact",
+  "t": "Interrupt. Run the passenger exercise in a live voice mode. Score the reply. Then run it again with the values typed and compare.",
+  "html": "<strong>Interrupt.</strong> Run the passenger exercise in a live voice mode. Score the reply. Then run it again with the values typed and compare."
+ },
+ {
+  "id": "w1455",
+  "s": "Compact",
+  "t": "Ask what it was made from. Make an audio briefing from a short document you know well. Then change one fact in a separate chat, and ask yourself whether the briefing could possibly reflect the change.",
+  "html": "<strong>Ask what it was made from.</strong> Make an audio briefing from a short document you know well. Then change one fact in a separate chat, and ask yourself whether the briefing could possibly reflect the change."
+ },
+ {
+  "id": "w1456",
+  "s": "Compact",
+  "t": "Last question. Name one check for each: after dictating; after interrupting; after an audio briefing.",
+  "html": "<strong>Last question.</strong> Name one check for each: after dictating; after interrupting; after an audio briefing."
+ },
+ {
+  "id": "w1457",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1458",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1459",
+  "s": "Compact",
+  "t": "Sending dictated text without reading it. Numbers, codes and names are where dictation slips.",
+  "html": "<strong>Sending dictated text without reading it.</strong> Numbers, codes and names are where dictation slips."
+ },
+ {
+  "id": "w1460",
+  "s": "Compact",
+  "t": "Trusting a confident voice. Fluency and warmth are not accuracy.",
+  "html": "<strong>Trusting a confident voice.</strong> Fluency and warmth are not accuracy."
+ },
+ {
+  "id": "w1461",
+  "s": "Compact",
+  "t": "Checking only the corrected field. The other fields can drift too.",
+  "html": "<strong>Checking only the corrected field.</strong> The other fields can drift too."
+ },
+ {
+  "id": "w1462",
+  "s": "Compact",
+  "t": "Treating a transcript as a record of what was said. It is the app’s reading of what was said.",
+  "html": "<strong>Treating a transcript as a record of what was said.</strong> It is the app’s reading of what was said."
+ },
+ {
+  "id": "w1463",
+  "s": "Compact",
+  "t": "Assuming a briefing knows what you know. It knows its sources, as of when it was made.",
+  "html": "<strong>Assuming a briefing knows what you know.</strong> It knows its sources, as of when it was made."
+ },
+ {
+  "id": "w1464",
+  "s": "Compact",
+  "t": "Assuming the quick spoken answer is the considered one. Ask for the reasoning in text when it matters.",
+  "html": "<strong>Assuming the quick spoken answer is the considered one.</strong> Ask for the reasoning in text when it matters."
+ },
+ {
+  "id": "w1466",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1467",
+  "s": "Panel Check",
+  "t": "The evidence for anything spoken is in writing: the edited text after dictation, the full reply after a correction, and the source behind a recording.",
+  "html": "<strong>The evidence for anything spoken is in writing:</strong> the edited text after dictation, the full reply after a correction, and the source behind a recording."
+ },
+ {
+  "id": "w1468",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1469",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1470",
+  "s": "Panel Reflection",
+  "t": "1. Where would voice genuinely save you time at work, and which details in those tasks would you always check in writing?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Where would voice genuinely save you time at work, and which details in those tasks would you always check in writing?</strong>"
+ },
+ {
+  "id": "w1475",
+  "s": "Panel Reflection",
+  "t": "2. Have you ever trusted something more because of how it sounded? What happened?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Have you ever trusted something more because of how it sounded? What happened?</strong>"
+ },
+ {
+  "id": "w1480",
+  "s": "Panel Reflection",
+  "t": "3. Which recordings or summaries do you rely on (meeting notes, briefings, podcasts)? How would you find out what they were made from?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Which recordings or summaries do you rely on (meeting notes, briefings, podcasts)? How would you find out what they were made from?</strong>"
+ },
+ {
+  "id": "w1485",
+  "s": "Panel Reflection",
+  "t": "4. If you corrected an assistant mid-conversation, what would convince you the correction had been applied everywhere it should?",
+  "html": "<strong>4.</strong><strong> </strong><strong>If you corrected an assistant mid-conversation, what would convince you the correction had been applied everywhere it should?</strong>"
+ },
+ {
+  "id": "w1490",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1491",
+  "s": "Panel Change",
+  "t": "Voice is one of the fastest-changing parts of these products. ChatGPT retired two of its three voice modes on 11 December 2026; other apps add or rename live modes often; audio briefing tools add formats and languages. Data handling for voice also differs by app; check your settings if recordings concern you. Appendix A records the position in mid-December 2026. The checks (the text, the full reply, the source) don’t change."
+ },
+ {
+  "id": "w1492",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1493",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for speech input and output, live voice, and generated audio briefings."
+ },
+ {
+  "id": "w1494",
+  "s": "Compact",
+  "t": "OpenAI Help Center, “Retiring Advanced and Standard Voice in ChatGPT”, checked 13 December 2026; OpenAI, “Introducing GPT-Live” (8 July 2026), checked 3 December 2026."
+ },
+ {
+  "id": "w1495",
+  "s": "Compact",
+  "t": "Gemini Notebook Help, “Generate Audio Overview in Gemini Notebook”, checked 13 December 2026."
+ },
+ {
+  "id": "w1496",
+  "s": "Compact",
+  "t": "Microsoft Support and Apple Support, on Windows voice typing and Mac Dictation, checked 13 December 2026."
+ }
+]

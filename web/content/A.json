@@ -1,0 +1,193 @@
+[
+ {
+  "id": "w1954",
+  "s": "Heading 1",
+  "t": "Appendix A · Platform facts, mid-December 2026"
+ },
+ {
+  "id": "w1955",
+  "s": "First Paragraph",
+  "t": "AI products change every few weeks. This appendix keeps, in one place, the product details that the chapters point to: model and plan names, where the controls are, which plan includes which feature, and how each app handles voice, pictures, memory and multi-step work. The chapters themselves rely on habits that don’t change; this appendix is the part to refresh. Every row gives the chapter that uses it, the source, and the date the source was checked. Before you rely on any name, plan, limit or price, open the provider’s page again."
+ },
+ {
+  "id": "w1956",
+  "s": "Heading 2",
+  "t": "How to read the tables"
+ },
+ {
+  "id": "w1957",
+  "s": "Compact",
+  "t": "Checked is the date the source page was read for this book. A fact can change the day after.",
+  "html": "<strong>Checked</strong> is the date the source page was read for this book. A fact can change the day after."
+ },
+ {
+  "id": "w1958",
+  "s": "Compact",
+  "t": "Plan names are the provider’s own. “Paid plans” means every plan above the free one, unless a row says otherwise."
+ },
+ {
+  "id": "w1959",
+  "s": "Compact",
+  "t": "Where a provider’s pages don’t answer a question, the row says so rather than guessing."
+ },
+ {
+  "id": "w1960",
+  "s": "Heading 2",
+  "t": "ChatGPT (OpenAI)"
+ },
+ {
+  "id": "wt12",
+  "s": "table",
+  "t": "[[\"Topic\", \"As recorded\", \"Chapter\", \"Source\", \"Checked\"], [\"Token counts and settings\", \"The help pages checked describe no token counter and no temperature setting in the chat app. OpenAI\\u2019s help page on tokens points to its interactive Tokenizer tool for counting them, and puts one token at about three-quarters of an English word.\", \"2\", \"Help Center, \\u201cWhat are tokens and how to count them?\\u201d\", \"11 Dec 2026\"], [\"Knowledge cutoffs\", \"OpenAI publishes cutoffs on its developer model pages: GPT-6.2 Sol, 1 June 2026; GPT-6.2 Astra and GPT-6 Luna, 18 May 2026. ChatGPT\\u2019s help page on its models gives no cutoffs and doesn\\u2019t say which date applies to each model in the app.\", \"3\", \"OpenAI developer docs, \\u201cModels\\u201d; Help Center, \\u201cGPT-6 and other models in ChatGPT\\u201d\", \"11 Dec 2026\"], [\"Context window\", \"Depends on the plan and on whether an instant or a reasoning model answers. Instant: 27K tokens on Free (about 12 pages of input), 54K on Go and Plus (about 40 pages), 128K on Pro (about 250 pages). Reasoning: varies on Free, 256K on Go and Plus, 400K on Pro. No figures are listed for Business and Enterprise. The space for your own input is smaller than the total, because instructions and memories share the window.\", \"4\", \"ChatGPT pricing page\", \"11 Dec 2026\"], [\"Long chats\", \"On the Free plan, a chat that fills up shows \\u201cContext window full\\u201d or \\u201cChat memory full\\u201d. You can start a new chat (where offered, with a summary, which may leave out details) or upgrade to continue in the same one. Deleting saved memories doesn\\u2019t free room in the chat. The page doesn\\u2019t describe paid plans.\", \"4\", \"Help Center, \\u201cWhy does ChatGPT say \\u2018Context window full\\u2019 or \\u2018Chat memory full\\u2019?\\u201d\", \"11 Dec 2026\"], [\"Privacy settings\", \"Improve the model for everyone (Settings \\u203a Data controls) decides whether your chats help train OpenAI\\u2019s models. It is on by default for personal Free, Plus and Pro accounts; turning it off keeps your chat history. Content from Business, Enterprise and Edu workspaces isn\\u2019t used for training by default. Temporary chat (chosen when you open a new chat) stays out of your history, isn\\u2019t used to improve the models and creates no memories; OpenAI may keep a copy for up to 30 days for safety.\", \"5\", \"Help Center, \\u201cData controls in ChatGPT\\u201d; \\u201cTemporary chat FAQ\\u201d\", \"11 Dec 2026\"], [\"Models and thinking levels\", \"In Chat, paid plans pick a model, such as GPT-6.2 or GPT-6, and a thinking level. With GPT-6 (run by GPT-6 Sol) the levels are Instant, Medium, High and Extra High; GPT-6.2 offers Instant and Thinking. Plus gets Instant, Medium and High, and no Pro models. Pro adds Extra High and GPT-6 Pro (run by GPT-6 Astra), which has its own message limit. Business, Enterprise and Edu workspaces can offer all four levels; Pro models need separate access. Free and Go use GPT-6 Luna, without these levels. GPT-6.2 began rolling out in the Chat tab on 23 November 2026, for Plus, Pro, Business and Enterprise.\", \"6, 7\", \"Help Center, \\u201cChoosing a model in ChatGPT\\u201d (formerly \\u201cGPT-6 and other models in ChatGPT\\u201d); ChatGPT release notes\", \"12 Dec 2026\"], [\"\\u201cThink harder\\u201d\", \"The thinking control is in the message box: select the current level. Since September 2026, Plus and Pro no longer switch from Instant to more thinking by themselves; you choose the level. The pages checked don\\u2019t say whether asking for more thinking in a message changes the level. On Free and Go, Think (on the web) or Think harder (in the + menu on mobile) gives one message more time.\", \"7\", \"Same pages\", \"12 Dec 2026\"], [\"Web search\", \"Available on every plan (Free, Go, Plus, Pro, Business, Enterprise and Edu), and even without signing in. ChatGPT may search by itself when a question needs current information, or you can choose Search yourself. Searches count towards your plan\\u2019s usage limits. In Enterprise and Edu workspaces, an admin can turn search off.\", \"8\", \"Help Center, \\u201cSearching the web with ChatGPT\\u201d and \\u201cChatGPT search for Enterprise and Edu\\u201d; ChatGPT pricing page\", \"12 Dec 2026\"], [\"Deep research\", \"The pricing page lists it as limited on Free and Go, expanded on Plus and the maximum on Pro. It gives no allowance for Business or Enterprise; in Enterprise and Edu workspaces, admins control access. An in-app counter shows how many tasks you have left. ChatGPT proposes a research plan that you can review and change before it starts. Availability also depends on your country.\", \"9\", \"Help Center, \\u201cDeep research in ChatGPT\\u201d; ChatGPT pricing page\", \"12 Dec 2026\"], [\"Reading PDFs\", \"Visual reading of PDFs (the images, charts and diagrams inside the file) is for ChatGPT Enterprise only; the FAQ says it isn\\u2019t supported on Free, Pro, Team or Edu. Even on Enterprise, PDFs added as project files or GPT knowledge are read as text only. On other plans, attach a screenshot of a page that matters.\", \"10\", \"Help Center, \\u201cVisual Retrieval with PDFs FAQ\\u201d\", \"12 Dec 2026\"], [\"Code tool (data analysis)\", \"The pricing page lists data analysis as limited on Free and included on Go, Plus and Pro. It doesn\\u2019t list Business or Enterprise.\", \"11\", \"ChatGPT pricing page\", \"12 Dec 2026\"], [\"Interactive outputs\", \"Canvas renders HTML and React code in a sandbox, so you can see and try the result; ChatGPT may open a canvas by itself for longer pieces of writing or code. Canvas isn\\u2019t available with the Pro models. The help page doesn\\u2019t mention diagrams, and doesn\\u2019t say which plans include canvas; sharing a canvas works on every plan.\", \"12\", \"Help Center, \\u201cWhat is the canvas feature in ChatGPT and how do I use it?\\u201d\", \"12 Dec 2026\"], [\"Coding agent\", \"Codex is included on every ChatGPT plan, Free and Go included, with usage limits that vary by plan: the pricing page lists it as limited on Free and Go, included on Plus and expanded on Pro. Codex Cloud, which runs tasks on OpenAI\\u2019s computers, isn\\u2019t included with Free or Go.\", \"13\", \"Help Center, \\u201cUsing Codex with your ChatGPT plan\\u201d; ChatGPT pricing page\", \"12 Dec 2026\"], [\"Voice\", \"Advanced and Standard Voice retired on 11 December 2026; voice conversations now use Live voice, powered by GPT-Live, by default. GPT-Live listens and speaks at the same time, and can hand complex questions to OpenAI\\u2019s text models while it keeps talking. Live video and screen sharing in the iOS and Android apps still use Advanced Voice until GPT-Live supports them. Read Aloud is unchanged.\", \"14\", \"Help Center, \\u201cRetiring Advanced and Standard Voice in ChatGPT\\u201d\", \"13 Dec 2026\"], [\"Images and video\", \"Creates and edits images on every plan. The image-inputs FAQ says text in non-Latin alphabets, such as Japanese or Korean, is read less well, and suggests enlarging small text. ChatGPT accepts video files, Free included, but its analysis may not cover the whole video or interpret its audio accurately. The Sora web and app service closed on 26 April 2026, and the Sora API on 24 September 2026.\", \"15\", \"Help Center, \\u201cImages in ChatGPT\\u201d; \\u201cChatGPT Image Inputs FAQ\\u201d; \\u201cWhat to know about the Sora discontinuation\\u201d\", \"13 Dec 2026\"], [\"Memory\", \"Depending on plan and region, memory can draw on past chats, saved memories, custom instructions, saved files and connected apps. Review and manage it under Settings > Personalization > Memory.\", \"16\", \"Help Center, \\u201cMemory in ChatGPT\\u201d\", \"13 Dec 2026\"], [\"Temporary chat\", \"Choose Unpersonalized before the first message for a chat that uses no memory, custom instructions or plugins; the choice can\\u2019t be changed once the chat begins. A temporary chat stays out of your history unless you save it, and doesn\\u2019t create memories.\", \"16\", \"Help Center, \\u201cTemporary chat in ChatGPT\\u201d\", \"13 Dec 2026\"], [\"Projects\", \"Project instructions apply only within the project and override your general custom instructions. A project can use default or project-only memory; shared projects always use project-only memory.\", \"16\", \"Help Center, \\u201cProjects in ChatGPT\\u201d\", \"13 Dec 2026\"], [\"Custom GPTs and plugins\", \"Custom GPTs retired on 11 December 2026 for most accounts; FedRAMP workspaces and Enterprise workspaces with an approved deferral have until 28 February 2027. Retired GPTs disappear from the sidebar; past conversations stay in your history. Creators could migrate a GPT to a plugin: its instructions become a skill, its knowledge files become reference files and its connected apps carry over, but custom actions and the selected model don\\u2019t. A plugin is OpenAI\\u2019s package of skills (reusable instructions) and apps that connect ChatGPT to other services.\", \"16, 17\", \"Help Center, \\u201cCustom GPT retirement and migration FAQ\\u201d; \\u201cPlugins in ChatGPT\\u201d\", \"13 Dec 2026\"], [\"Work (multi-step tasks)\", \"Work, launched 9 July 2026, is OpenAI\\u2019s agent for longer, multi-step tasks that end in a finished deliverable, on eligible paid plans. It can use your files, plugins and a cloud browser and, in the desktop app, local files and apps with your permission. You can follow its progress and approve important actions; on the web and on mobile, approvals use on-screen controls, not spoken replies. The help pages say the earlier agent mode is no longer available and give no date for its retirement.\", \"17\", \"\\u201cChatGPT for your most ambitious work\\u201d; Help Center, \\u201cChatGPT Work and Codex\\u201d and \\u201cChatGPT agent\\u201d\", \"13 Dec 2026\"], [\"Scheduled tasks\", \"Tasks can run once or repeatedly, watch for changes, or, in Work, respond to events in connected apps such as Gmail, Slack or GitHub (not on Free or Go). Actions that need approval may pause a task.\", \"17\", \"Help Center, \\u201cScheduled tasks in ChatGPT\\u201d; \\u201cChatGPT Work and Codex\\u201d\", \"13 Dec 2026\"], [\"Cloud browser\", \"A browser on a separate computer in the cloud that Work can use, on paid plans except Free and Go, in supported regions. The English help page says it can sign in to websites: you type the username and password into a secure form, and the model doesn\\u2019t see them. Some translated versions of the page still carry older wording saying it stops when a site needs a sign-in.\", \"17\", \"Help Center, \\u201cUsing cloud browser in ChatGPT\\u201d\", \"13 Dec 2026\"], [\"Lockdown Mode\", \"An optional setting that tightly limits how ChatGPT can interact with outside systems, to reduce the risk of data being sent out through prompt injection. Introduced on 13 February 2026 for some business and education workspaces; rolling out to personal accounts and self-serve Business accounts since 4 June 2026.\", \"17\", \"\\u201cIntroducing Lockdown Mode and Elevated Risk labels in ChatGPT\\u201d\", \"13 Dec 2026\"]]",
+  "data": [
+   [
+    "Topic",
+    "As recorded",
+    "Chapter",
+    "Source",
+    "Checked"
+   ],
+   "f12-1",
+   "f12-2",
+   "f12-3",
+   "f12-4",
+   "f12-5",
+   "f12-6",
+   "f12-7",
+   "f12-8",
+   "f12-9",
+   "f12-10",
+   "f12-11",
+   "f12-12",
+   "f12-13",
+   "f12-14",
+   "f12-15",
+   "f12-16",
+   "f12-17",
+   "f12-18",
+   "f12-19",
+   "f12-20",
+   "f12-21",
+   "f12-22",
+   "f12-23"
+  ]
+ },
+ {
+  "id": "w1961",
+  "s": "Heading 2",
+  "t": "Claude (Anthropic)"
+ },
+ {
+  "id": "wt13",
+  "s": "table",
+  "t": "[[\"Topic\", \"As recorded\", \"Chapter\", \"Source\", \"Checked\"], [\"Token counts and settings\", \"The help pages checked describe no token counter and no temperature setting in the chat app. Settings \\u203a Usage shows how much of your usage limit you have used, which is not a token count.\", \"2\", \"Help Center, \\u201cHow do usage and length limits work?\\u201d\", \"11 Dec 2026\"], [\"Knowledge cutoffs\", \"Reliable knowledge cutoff of June 2026 for Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5. Anthropic\\u2019s Transparency Hub gives the training-data cutoffs.\", \"3\", \"Claude developer docs, \\u201cModels overview\\u201d\", \"11 Dec 2026\"], [\"Context window\", \"On paid plans: 1M tokens with Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5; 500K or 200K with older models. The page gives no figure for the Free plan.\", \"4\", \"Help Center, \\u201cHow large is the context window on paid Claude plans?\\u201d\", \"11 Dec 2026\"], [\"Long chats\", \"On paid plans with code execution switched on, Claude summarises earlier messages as a chat nears its limit (automatic context management), so most chats can carry on. The full history is kept, a long chat uses more of your allowance, and you may see a note that Claude is \\u201corganizing its thoughts\\u201d.\", \"4\", \"Same page\", \"11 Dec 2026\"], [\"Privacy settings\", \"Help Improve our AI models (Settings \\u203a Privacy) decides whether your chats may be used to improve the models, on Free, Pro and Max accounts; work plans are covered by separate terms. Incognito chats (the ghost icon at the top right of a new chat, on every plan) aren\\u2019t saved to your history or to memory and aren\\u2019t used for training; they are kept for 30 days, or longer where an Enterprise organisation sets its own retention.\", \"5\", \"Privacy Center, \\u201cHow do I change my model improvement privacy settings?\\u201d (updated 3 Aug 2026); Help Center, on incognito chats\", \"11 Dec 2026\"], [\"Models and plans\", \"Current models Haiku, Sonnet and Opus 5.5, plus Fable 5.2. Free gets Sonnet and Haiku; Pro adds Opus, and can use Fable with pay-as-you-go usage credits; Max and Ultra include Fable up to half the weekly limit. On Team and Enterprise plans, Fable access depends on the type of seat.\", \"6\", \"claude.com/pricing; Help Center, \\u201cClaude Fable models on your plan\\u201d\", \"12 Dec 2026\"], [\"Thinking control\", \"The model menu next to the send button sets the model, the effort level and, on some models, thinking. Effort levels are Low, Medium, High, Extra high (on newer models) and Max, with a default marked for each model. Thinking can\\u2019t be turned off on Fable 5.2, Haiku 5.5, Sonnet 5.5 or Opus 5.5; to make Claude think less on these, choose a lower effort level.\", \"7\", \"Help Center, \\u201cChange the model, effort, and thinking settings\\u201d\", \"12 Dec 2026\"], [\"Web search\", \"Searches with citations on every plan. In what the help page calls the new Claude experience there is no web search switch: Claude searches when that helps. Otherwise, Web search is turned on from the + menu in a chat; on Team and Enterprise plans, an Owner must first allow it for the workspace. Searches count towards your usage limits.\", \"8\", \"Help Center, \\u201cEnable and use web search\\u201d; Anthropic, \\u201cClaude can now search the web\\u201d\", \"12 Dec 2026\"], [\"Research\", \"Needs a paid plan (Pro, Max, Ultra, Team or Enterprise) and web search turned on. Start it from the + menu, then Research.\", \"9\", \"Help Center, \\u201cUse research on Claude\\u201d\", \"12 Dec 2026\"], [\"Reading PDFs\", \"Analyses both text and visuals (images, charts and graphics) in PDFs of up to 100 pages; reads only the text of PDFs from 101 to 1,000 pages. Larger PDFs can\\u2019t be uploaded.\", \"10\", \"Help Center, \\u201cUpload files to Claude\\u201d\", \"12 Dec 2026\"], [\"Code tool\", \"Code execution and file creation is available on every plan. On Free, Pro, Max and Ultra, turn on \\u201cCode execution and file creation\\u201d (called \\u201cCreate and edit files\\u201d in the newer settings layout) in Settings > Capabilities. On Team and new Enterprise organisations it is on by default, and owners can turn it off.\", \"11\", \"Help Center, \\u201cCreate and edit files with Claude\\u201d\", \"12 Dec 2026\"], [\"Artifacts\", \"Interactive outputs on every plan; artifacts start private to you. Data storage on Pro, Max, Ultra, Team and Enterprise, on the web and in the desktop app: personal (each person\\u2019s entries kept separate) or shared (everyone sees the same data), and whoever builds the artifact decides which. Artifacts made in a chat before 16 September 2026 (\\u201clegacy\\u201d artifacts) ask before they change shared data. Creating artifacts in a chat needs the code-execution setting above.\", \"12\", \"Help Center, \\u201cWhat are artifacts and how do I use them?\\u201d\", \"12 Dec 2026\"], [\"Coding agent\", \"Claude Code is included on Pro, Max, Ultra, Team and Enterprise plans, not on Free; on older Enterprise plans it depends on the type of seat. It runs in the terminal, in the desktop app and in code editors such as VS Code and JetBrains IDEs.\", \"13\", \"Claude pricing page; Help Center, \\u201cUse Claude Code with your Pro, Max, or Ultra plan\\u201d and \\u201cUse Claude Code with your Team or Enterprise plan\\u201d\", \"12 Dec 2026\"], [\"Memory\", \"Builds memory from your chats, and you can review and edit what\\u2019s saved. Memory can be turned off for a single chat from the \\u201c+\\u201d menu. Incognito chats, which stay out of your history and memory, are available on every plan.\", \"16\", \"Help Center, \\u201cUse Claude\\u2019s chat search and memory to build on previous context\\u201d\", \"13 Dec 2026\"], [\"Projects\", \"Instructions and files are kept in projects, and each project has its own memory. To keep a project\\u2019s memory fully separate from your other chats, turn off \\u201cUse account memory\\u201d on the project\\u2019s page.\", \"16\", \"Same page\", \"13 Dec 2026\"], [\"Chat and Cowork\", \"One conversation for quick questions and longer tasks, announced on 16 September 2026 and reaching accounts in stages: on Pro, Max and Ultra plans, and on Team and Enterprise plans where it\\u2019s turned on. A permission setting in the message box controls approvals: Auto (rolling out as the default on Pro, Max, Ultra and Team) runs automated safety checks before most actions; Manual (the default on Enterprise) asks before actions.\", \"17\", \"\\u201cClaude Cowork and chat are now one Claude\\u201d; Help Center, \\u201cClaude Cowork and chat are one Claude\\u201d\", \"13 Dec 2026\"], [\"Scheduled tasks\", \"On all paid plans (Pro, Max, Ultra, Team and Enterprise). They run in the cloud, so they keep going when your computer is off. A task that needs a connector tool set to \\u201cAlways ask\\u201d may wait for your answer or finish without the tool.\", \"17\", \"Help Center, \\u201cSchedule recurring tasks in Claude Cowork\\u201d\", \"13 Dec 2026\"], [\"Connectors\", \"Link Claude to other apps and services, built on the Model Context Protocol (MCP). The pages disagree about Free plans: the help page says web connectors are available for all users; the connectors FAQ says Free plans have no connector access.\", \"17\", \"Help Center, \\u201cUse connectors to extend Claude\\u2019s capabilities\\u201d; Claude Docs, connectors FAQ\", \"13 Dec 2026\"], [\"Claude in Chrome\", \"An extension for Chrome on paid plans, with three permission modes: Manual, Auto and Skip all approvals. It asks before downloading a file, entering sensitive information or granting an authorisation, even on a site you\\u2019ve allowed. Anthropic advises Skip only when you completely trust every action, connector, file and app the task involves.\", \"17\", \"Help Center, \\u201cClaude in Chrome permissions guide\\u201d; \\u201cUse Claude in Chrome safely\\u201d\", \"13 Dec 2026\"], [\"Computer use\", \"Claude can use apps on your computer through Claude Desktop, on Pro, Max and Ultra plans; on Team and Enterprise it is in beta and works once an owner turns it on. Claude asks before permanently deleting files in folders you\\u2019ve connected, but that protection doesn\\u2019t cover computer use.\", \"17\", \"Help Center, \\u201cClaude Cowork and chat are one Claude\\u201d\", \"13 Dec 2026\"]]",
+  "data": [
+   [
+    "Topic",
+    "As recorded",
+    "Chapter",
+    "Source",
+    "Checked"
+   ],
+   "f13-1",
+   "f13-2",
+   "f13-3",
+   "f13-4",
+   "f13-5",
+   "f13-6",
+   "f13-7",
+   "f13-8",
+   "f13-9",
+   "f13-10",
+   "f13-11",
+   "f13-12",
+   "f13-13",
+   "f13-14",
+   "f13-15",
+   "f13-16",
+   "f13-17",
+   "f13-18",
+   "f13-19",
+   "f13-20"
+  ]
+ },
+ {
+  "id": "w1962",
+  "s": "Heading 2",
+  "t": "Gemini (Google)"
+ },
+ {
+  "id": "wt14",
+  "s": "table",
+  "t": "[[\"Topic\", \"As recorded\", \"Chapter\", \"Source\", \"Checked\"], [\"Token counts and settings\", \"The help pages checked describe no token counter and no temperature setting in the Gemini app. Google AI Studio, Google\\u2019s tool for developers, has a Run settings panel for adjusting the model\\u2019s parameters.\", \"2\", \"Gemini Apps Help; Gemini API docs, \\u201cGoogle AI Studio quickstart\\u201d\", \"11 Dec 2026\"], [\"Knowledge cutoffs\", \"Google gives March 2026 as the knowledge cutoff for Gemini 4, adding that knowledge in some areas may be less recent. Gemini 4 Carbon is based on Gemini 4 Argon; Neon and Hydrogen are adapted from Carbon.\", \"3\", \"Google DeepMind model cards, \\u201cGemini 4 Argon\\u201d, \\u201cGemini 4 Carbon\\u201d, \\u201cGemini 4 Neon\\u201d, \\u201cGemini 4 Hydrogen\\u201d\", \"11 Dec 2026\"], [\"Context window\", \"32K tokens without a Google AI plan, 128K on Google AI Plus, and 1 million on Google AI Pro and AI Ultra.\", \"4\", \"Gemini Apps Help, \\u201cGemini Apps limits & upgrades for Google AI subscribers\\u201d\", \"11 Dec 2026\"], [\"Long chats\", \"The help pages checked don\\u2019t say what happens when a chat outgrows the window.\", \"4\", \"Gemini Apps Help\", \"11 Dec 2026\"], [\"Privacy settings\", \"Gemini History (Settings, or myactivity.google.com/product/gemini) saves your chats to your Google Account; it is on by default if you are 18 or over. With History off, future chats aren\\u2019t used to train Google\\u2019s models unless you send feedback. A Temporary chat (next to New chat) doesn\\u2019t appear in your recent chats or history and isn\\u2019t used for training, and it can\\u2019t use Gems or personalisation. Temporary chats, and chats made with History off, are kept for around two months.\", \"5\", \"Gemini Apps Help, on Gemini History and \\u201cUse Gemini Apps\\u201d; Gemini Apps Privacy Hub (last updated 2 Dec 2026)\", \"11 Dec 2026\"], [\"Models and plans\", \"Without a Google AI plan: Auto only. Google AI Plus adds Gemini 4 Hydrogen, Pro adds Neon, and Ultra adds Carbon. On Auto, Gemini picks the model and the thinking level for each prompt. When you pick a model yourself (at the bottom of the chat box), you can also pick a thinking level: Low, Medium or High. If you don\\u2019t pick one, it is Low.\", \"6, 7\", \"Gemini Apps Help, \\u201cAbout Gemini models\\u201d; Google AI plans page\", \"12 Dec 2026\"], [\"Deep Research\", \"You must be 18 or over and signed in. Gemini creates a research plan; Edit plan changes it before you press Start research. Google AI Pro and Ultra get higher limits on how many reports you can create; the page gives no numbers.\", \"9\", \"Gemini Apps Help, \\u201cUse Deep Research in Gemini Apps\\u201d\", \"12 Dec 2026\"], [\"Gemini Notebook\", \"NotebookLM was renamed Gemini Notebook on 16 July 2026; notebooks also open inside the Gemini app. Answers cite your sources with quotes: hover over a citation to see the full quote, or select it to go to the passage in context.\", \"10\", \"Google, \\u201cNotebookLM is now Gemini Notebook\\u201d; Gemini Notebook Help, \\u201cUse chat in Gemini Notebook\\u201d\", \"12 Dec 2026\"], [\"Charts from spreadsheets\", \"You can ask the Gemini web app for a chart based on an attached spreadsheet, then zoom in and customise it. The help page doesn\\u2019t say how the chart is computed. Higher upload limits come with a Google AI plan.\", \"11\", \"Gemini Apps Help, \\u201cUpload & analyze files in Gemini Apps\\u201d\", \"12 Dec 2026\"], [\"Canvas\", \"Builds apps in Canvas, where you can open the code and find errors, logs and recent changes. Anyone with a Canvas app\\u2019s public link can view and edit the data associated with the app; an app that shares data between users keeps it in a public database.\", \"12\", \"Gemini Apps Help, \\u201cCreate docs, apps & more with Canvas\\u201d and \\u201cCanvas safety & security in Gemini Apps\\u201d\", \"12 Dec 2026\"], [\"Audio Overview\", \"Gemini Notebook (called NotebookLM until July 2026) makes Audio Overviews from your sources. Formats: Deep Dive (the default, two hosts), Brief (one speaker, under two minutes), Critique and Debate.\", \"14\", \"Gemini Notebook Help, \\u201cGenerate Audio Overview in Gemini Notebook\\u201d\", \"13 Dec 2026\"], [\"Video\", \"Accepts uploaded videos (up to 5 minutes in total, or 1 hour with Google AI Pro or Ultra). Generates videos of 3 to 10 seconds, or up to 15 seconds with Google AI Ultra; video generation needs a Google AI plan and is for users aged 18 and over.\", \"15\", \"Gemini Apps Help, \\u201cUpload & analyze files in Gemini Apps\\u201d and \\u201cGenerate videos with Gemini Apps\\u201d; Gemini\\u2019s video-generation overview\", \"13 Dec 2026\"], [\"Gems\", \"Saves repeatable instructions as Gems. The help page asks only that you\\u2019re signed in (13 or over with a personal account) and names no plan. Gems can\\u2019t be used with Gemini Live.\", \"16\", \"Gemini Apps Help, \\u201cUse Gems in Gemini Apps\\u201d\", \"13 Dec 2026\"], [\"Tasks (multi-step work)\", \"Below the text box you switch from Chat to Task; Gemini can then work through multi-step jobs using connected apps such as Gmail, Calendar, Docs and Drive, and a browser on your computer or in the cloud. You must be 18 or over, use a personal Google account and have History on. Not available in the European Economic Area, Nigeria, Switzerland or the United Kingdom; only in the mobile app, the Mac app and the web app. Google says it always asks for your review before sending communications, deleting your data, sharing sensitive information, making purchases or payments, and filling out and submitting web forms. Google\\u2019s earlier help page for Gemini Agent now leads to this page, which says that Spark, tested in beta since May, was renamed Task.\", \"17\", \"Gemini Apps Help, \\u201cManage your tasks & workflows in Gemini Apps\\u201d\", \"13 Dec 2026\"], [\"Schedules\", \"Tasks can run at a set time or after an event; chats have their own scheduled actions. Google advises against scheduling sensitive tasks and warns that if a schedule runs while you\\u2019re offline, you may not be able to stop an unintended action.\", \"17\", \"Gemini Apps Help, \\u201cManage your tasks & workflows in Gemini Apps\\u201d; \\u201cSchedule actions in Gemini Apps\\u201d\", \"13 Dec 2026\"]]",
+  "data": [
+   [
+    "Topic",
+    "As recorded",
+    "Chapter",
+    "Source",
+    "Checked"
+   ],
+   "f14-1",
+   "f14-2",
+   "f14-3",
+   "f14-4",
+   "f14-5",
+   "f14-6",
+   "f14-7",
+   "f14-8",
+   "f14-9",
+   "f14-10",
+   "f14-11",
+   "f14-12",
+   "f14-13",
+   "f14-14",
+   "f14-15"
+  ]
+ },
+ {
+  "id": "w1963",
+  "s": "Heading 2",
+  "t": "Grok (xAI)"
+ },
+ {
+  "id": "wt15",
+  "s": "table",
+  "t": "[[\"Topic\", \"As recorded\", \"Chapter\", \"Source\", \"Checked\"], [\"Plans\", \"Five personal plans: Free, Plus, Premium, Super and Ultra. \\u201cLatest Grok models\\u201d start at Premium; Super and Ultra mainly add usage (15 and 50 times Plus) and earlier access to new features.\", \"6\", \"Grok pricing page (x.ai/pricing now redirects there)\", \"12 Dec 2026\"], [\"Grok Build\", \"The Cursor desktop app became the Grok Build desktop app on 30 November 2026; the Grok Build terminal app now runs Cursor\\u2019s agent harness, with third-party models built in. On the Grok pricing page, Free has limited Grok Build agent requests and Plus and above include Grok Build; third-party models in Grok Build are billed separately.\", \"13\", \"Grok, \\u201cCursor is now Grok Build\\u201d; Grok pricing page\", \"12 Dec 2026\"]]",
+  "data": [
+   [
+    "Topic",
+    "As recorded",
+    "Chapter",
+    "Source",
+    "Checked"
+   ],
+   "f15-1",
+   "f15-2"
+  ]
+ },
+ {
+  "id": "w1964",
+  "s": "Heading 2",
+  "t": "Other tools named in the book"
+ },
+ {
+  "id": "wt16",
+  "s": "table",
+  "t": "[[\"Topic\", \"As recorded\", \"Chapter\", \"Source\", \"Checked\"], [\"Tokenizer\", \"OpenAI\\u2019s o200k_base encoding (tiktoken), listed for GPT-4o and the GPT-5 family; used for the token counts in Chapters 2 and 4. About 100 tokens to 75 English words.\", \"2, 4\", \"OpenAI tiktoken; Help Center, \\u201cWhat are tokens and how to count them?\\u201d\", \"3 Dec 2026 (rule of thumb 11 Dec 2026)\"], [\"Vercel Postgres\", \"No longer available. Existing Vercel Postgres databases were moved to Neon in December 2024; new projects connect Postgres through Marketplace integrations, such as Neon, Prisma Postgres, Supabase and AWS Aurora Postgres.\", \"8\", \"Vercel docs, \\u201cPostgres on Vercel\\u201d\", \"12 Dec 2026\"], [\"Visual Studio Code\", \"Coding agents run inside it. Its list of an agent\\u2019s changes doesn\\u2019t include changes made through terminal commands, scripts or other untracked tools; review those separately, and review the resulting files before you commit.\", \"13\", \"VS Code docs, \\u201cReview and revert agent changes\\u201d\", \"12 Dec 2026\"], [\"Voice typing\", \"On Windows, the Windows logo key + H opens voice typing wherever you can type. On a Mac, Dictation works anywhere you can type: press the Microphone key, use the Dictation shortcut or choose Edit > Start Dictation.\", \"14\", \"Microsoft Support; Apple Support, \\u201cDictate messages and documents on Mac\\u201d\", \"13 Dec 2026\"], [\"Workflow tools\", \"Zapier, Make and Microsoft Power Automate run workflows you set up, and each offers AI steps inside them: AI by Zapier steps in a Zap, Make AI Agents in a scenario, and the Run a prompt action in a Power Automate flow.\", \"17\", \"Zapier, \\u201cAI by Zapier\\u201d guide; Make Help, \\u201cMake AI Agents\\u201d; Microsoft Learn, \\u201cUse your prompt in Power Automate\\u201d\", \"13 Dec 2026\"]]",
+  "data": [
+   [
+    "Topic",
+    "As recorded",
+    "Chapter",
+    "Source",
+    "Checked"
+   ],
+   "f16-1",
+   "f16-2",
+   "f16-3",
+   "f16-4",
+   "f16-5"
+  ]
+ }
+]

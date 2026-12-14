@@ -1,0 +1,410 @@
+[
+ {
+  "id": "w311",
+  "s": "Heading 1",
+  "t": "Chapter 4 · The context window: what the model can see"
+ },
+ {
+  "id": "w312",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w313",
+  "s": "Compact",
+  "t": "Picture a chat as one shared stream of tokens that you and the model take turns writing."
+ },
+ {
+  "id": "w314",
+  "s": "Compact",
+  "t": "Tell apart the model’s two kinds of “memory”: what it learned in training, and what is in front of it in this conversation."
+ },
+ {
+  "id": "w315",
+  "s": "Compact",
+  "t": "Decide when to paste a source in, when to restate a fact, and when to start a fresh chat."
+ },
+ {
+  "id": "w316",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w317",
+  "s": "Panel Idea",
+  "t": "Behind the chat bubbles there is a single sequence of tokens. You write into it, the model writes into it, and the app may add things to it that you never see. That sequence is the context window, and it is the model’s working memory for this conversation: everything in it is directly available to the model as it writes. Anything outside it (your other chats, your files, yesterday’s news) is not, unless the app puts it there. The context window has a maximum size, and even well within that size, models become less reliable as it fills. Most practical advice about using assistants well comes down to managing what is in this window.",
+  "html": "Behind the chat bubbles there is a single sequence of tokens. You write into it, the model writes into it, and the app may add things to it that you never see. That sequence is the <strong>context window</strong>, and it is the model’s working memory for this conversation: everything in it is directly available to the model as it writes. Anything outside it (your other chats, your files, yesterday’s news) is not, unless the app puts it there. The context window has a maximum size, and even well within that size, models become less reliable as it fills. Most practical advice about using assistants well comes down to managing what is in this window."
+ },
+ {
+  "id": "w318",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w319",
+  "s": "Heading 3",
+  "t": "One stream, two writers"
+ },
+ {
+  "id": "w320",
+  "s": "First Paragraph",
+  "t": "When you start a new chat, the app begins an empty sequence. You type a message and press Enter: your message is cut into tokens and added. Control passes to the model, which adds its reply one token at a time, and ends with a special “I’m done” token. Control returns to you. Turn by turn, you and the model build one stream (Figure 4.1)."
+ },
+ {
+  "id": "w321",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-4-1",
+  "w": 1300,
+  "h": 460,
+  "cap": "Figure 4.1 · Behind the chat bubbles, you and the model take turns writing into one stream of tokens. Token splits from the o200k_base tokenizer."
+ },
+ {
+  "id": "w322",
+  "s": "Image Caption",
+  "t": "Figure 4.1 · Behind the chat bubbles, you and the model take turns writing into one stream of tokens. Token splits from the o200k_base tokenizer."
+ },
+ {
+  "id": "w323",
+  "s": "Body Text",
+  "t": "When the model writes its next reply, it reads the whole stream, every earlier turn, every time. That is why “somewhere cheaper?” makes sense to it: the earlier suggestion is right there. And it is why a new chat knows nothing of this one: it starts a new, empty stream."
+ },
+ {
+  "id": "w324",
+  "s": "Heading 3",
+  "t": "What else goes into the window"
+ },
+ {
+  "id": "w325",
+  "s": "First Paragraph",
+  "t": "Your messages are not the only thing in the stream. Before and during the conversation, the app may add the provider’s own instructions (which you usually can’t see), your standing instructions, saved memories from earlier chats, files you attach, and the results of any tools it uses (Figure 4.2)."
+ },
+ {
+  "id": "w326",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-4-2",
+  "w": 1300,
+  "h": 670,
+  "cap": "Figure 4.2 · Six kinds of content can share the context window. The model reads all of it every time it writes."
+ },
+ {
+  "id": "w327",
+  "s": "Image Caption",
+  "t": "Figure 4.2 · Six kinds of content can share the context window. The model reads all of it every time it writes."
+ },
+ {
+  "id": "w328",
+  "s": "Body Text",
+  "t": "All of this competes for the same space, and all of it shapes the answer. When an assistant seems to “know” something you didn’t tell it in this chat, the explanation is usually one of these, not the model remembering you."
+ },
+ {
+  "id": "w329",
+  "s": "Heading 3",
+  "t": "Two kinds of memory"
+ },
+ {
+  "id": "w330",
+  "s": "First Paragraph",
+  "t": "The model draws on two very different stores (Figure 4.3). What it learned in training is a compressed, blurred version of the training text, frozen at the cutoff, and you can’t change it from a chat. What is in the context window is the conversation word for word, directly available to the model, and gone when you start a new chat."
+ },
+ {
+  "id": "w331",
+  "s": "Body Text",
+  "t": "Neither is the feature many apps call memory (Chapter 16). That is a third thing: notes the app saves from your chats and copies into the context window at the start of a new one. Once copied in, they are simply part of the window.",
+  "html": "Neither is the feature many apps call <strong>memory</strong> (Chapter 16). That is a third thing: notes the app saves from your chats and copies into the context window at the start of a new one. Once copied in, they are simply part of the window."
+ },
+ {
+  "id": "w332",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-4-3",
+  "w": 1300,
+  "h": 590,
+  "cap": "Figure 4.3 · Learned knowledge and working memory, and the habit that follows."
+ },
+ {
+  "id": "w333",
+  "s": "Image Caption",
+  "t": "Figure 4.3 · Learned knowledge and working memory, and the habit that follows."
+ },
+ {
+  "id": "w334",
+  "s": "Body Text",
+  "t": "The practical habit follows directly: if it matters, put it in the chat. A policy, a set of figures, the terms of a contract, the details of your situation: paste the relevant part in, rather than hoping the model remembers it correctly or knows it at all. Answers grounded in text in the window are much more reliable than answers from recall.",
+  "html": "The practical habit follows directly: <strong>if it matters, put it in the chat.</strong> A policy, a set of figures, the terms of a contract, the details of your situation: paste the relevant part in, rather than hoping the model remembers it correctly or knows it at all. Answers grounded in text in the window are much more reliable than answers from recall."
+ },
+ {
+  "id": "w335",
+  "s": "Heading 3",
+  "t": "The window has a size, and fills unevenly"
+ },
+ {
+  "id": "w336",
+  "s": "First Paragraph",
+  "t": "Every model has a maximum context window, measured in tokens. Sizes vary a lot between models, and in some apps the window you get also depends on your plan, so the app may give you less than the model can handle (Appendix A gives the figures). For a sense of scale, 100,000 tokens is about 75,000 words of English, roughly a 250-page book."
+ },
+ {
+  "id": "w337",
+  "s": "Body Text",
+  "t": "That sounds like plenty, and for a single chat it usually is. But two things limit it in practice."
+ },
+ {
+  "id": "w338",
+  "s": "Body Text",
+  "t": "First, reliability falls as the window fills, well before it is full. Researchers have measured this repeatedly. A 2023 study found that models used information at the start and end of a long input better than information in the middle. A July 2025 report from Chroma tested 18 models, including leading ones from OpenAI, Anthropic and Google, and found that performance became steadily less reliable as input length grew, even on simple tasks, and that similar-but-wrong passages (“distractors”) made it worse. Newer models are better at this, but the direction of the effect has not gone away.",
+  "html": "First, <strong>reliability falls as the window fills, well before it is full.</strong> Researchers have measured this repeatedly. A 2023 study found that models used information at the start and end of a long input better than information in the middle. A July 2025 report from Chroma tested 18 models, including leading ones from OpenAI, Anthropic and Google, and found that performance became steadily less reliable as input length grew, even on simple tasks, and that similar-but-wrong passages (“distractors”) made it worse. Newer models are better at this, but the direction of the effect has not gone away."
+ },
+ {
+  "id": "w339",
+  "s": "Body Text",
+  "t": "Second, apps handle a full window in different ways. Some stop the chat and ask you to start a new one. Some quietly drop or summarise older turns to make room, which means the model may no longer have the exact wording of something you said an hour ago. Check how your app behaves (Appendix A), and don’t assume a long chat still contains everything it once did.",
+  "html": "Second, <strong>apps handle a full window in different ways.</strong> Some stop the chat and ask you to start a new one. Some quietly drop or summarise older turns to make room, which means the model may no longer have the exact wording of something you said an hour ago. Check how your app behaves (Appendix A), and don’t assume a long chat still contains everything it once did."
+ },
+ {
+  "id": "w340",
+  "s": "Heading 3",
+  "t": "Habits for working with the window"
+ },
+ {
+  "id": "w341",
+  "s": "Compact",
+  "t": "One topic, one chat. Start a new chat when you change subject. Old material from the previous topic is clutter at best and a distractor at worst.",
+  "html": "<strong>One topic, one chat.</strong> Start a new chat when you change subject. Old material from the previous topic is clutter at best and a distractor at worst."
+ },
+ {
+  "id": "w342",
+  "s": "Compact",
+  "t": "Restate what matters. In a long chat, repeat the key facts and constraints when you ask the important question, rather than relying on something said 40 turns ago.",
+  "html": "<strong>Restate what matters.</strong> In a long chat, repeat the key facts and constraints when you ask the important question, rather than relying on something said 40 turns ago."
+ },
+ {
+  "id": "w343",
+  "s": "Compact",
+  "t": "Paste the part, not the pile. Give the model the sections that bear on the question. More text is not more help if most of it is irrelevant.",
+  "html": "<strong>Paste the part, not the pile.</strong> Give the model the sections that bear on the question. More text is not more help if most of it is irrelevant."
+ },
+ {
+  "id": "w344",
+  "s": "Compact",
+  "t": "Restart with a summary. When a chat has gone off track, ask for a short summary of the decisions and facts so far, check it, and paste it into a new chat.",
+  "html": "<strong>Restart with a summary.</strong> When a chat has gone off track, ask for a short summary of the decisions and facts so far, check it, and paste it into a new chat."
+ },
+ {
+  "id": "w345",
+  "s": "Compact",
+  "t": "Edit rather than argue. Most apps let you edit an earlier message and regenerate from there. If the model misunderstood your first request, fixing the request often works better than adding corrections on top of a wrong answer.",
+  "html": "<strong>Edit rather than argue.</strong> Most apps let you edit an earlier message and regenerate from there. If the model misunderstood your first request, fixing the request often works better than adding corrections on top of a wrong answer."
+ },
+ {
+  "id": "w346",
+  "s": "Compact",
+  "t": "Remember what you pasted. Everything in the window has been sent to the provider. Chapter 5 sets out what should never go in.",
+  "html": "<strong>Remember what you pasted.</strong> Everything in the window has been sent to the provider. Chapter 5 sets out what should never go in."
+ },
+ {
+  "id": "w347",
+  "s": "Heading 2",
+  "t": "Worked example: a gate change"
+ },
+ {
+  "id": "w348",
+  "s": "Panel Example",
+  "t": "You are planning the evening ferry from HarbourFront to Batam Centre. Early in a chat you paste in the ferry notice from the booking (a fictional one, used again in Chapters 14 to 18):"
+ },
+ {
+  "id": "w349",
+  "s": "Block Text",
+  "t": "Gate B3. Boarding 18:40. Departure 19:10, Singapore time."
+ },
+ {
+  "id": "w350",
+  "s": "Panel Example",
+  "t": "Twenty turns later, after questions about hotels and dinner, you type: “Update: the gate is now B8.” Then you ask the assistant to write a short message to your two travelling companions with the boarding details.",
+  "html": "Twenty turns later, after questions about hotels and dinner, you type: <em>“</em><em>Update: the gate is now B8.</em><em>”</em> Then you ask the assistant to write a short message to your two travelling companions with the boarding details."
+ },
+ {
+  "id": "w351",
+  "s": "Panel Example",
+  "t": "Three things can happen, and each teaches something about the window (Figure 4.4):"
+ },
+ {
+  "id": "w352",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-4-4",
+  "w": 1300,
+  "h": 690,
+  "cap": "Figure 4.4 · One late correction, three possible outcomes."
+ },
+ {
+  "id": "w353",
+  "s": "Image Caption",
+  "t": "Figure 4.4 · One late correction, three possible outcomes."
+ },
+ {
+  "id": "w354",
+  "s": "Compact",
+  "t": "It writes B8, 18:40, 19:10. Both the notice and the update are in the window, and the model used the later one. This is the usual result in a short chat.",
+  "html": "<strong>It writes B8, 18:40, 19:10.</strong> Both the notice and the update are in the window, and the model used the later one. This is the usual result in a short chat."
+ },
+ {
+  "id": "w355",
+  "s": "Compact",
+  "t": "It writes B3. In a long, cluttered chat the original notice, which was stated clearly and formally, can outweigh a casual one-line update. The fix: restate all three details in the request (“Gate B8, boarding 18:40, departure 19:10”).",
+  "html": "<strong>It writes B3.</strong> In a long, cluttered chat the original notice, which was stated clearly and formally, can outweigh a casual one-line update. The fix: restate all three details in the request (“Gate B8, boarding 18:40, departure 19:10”)."
+ },
+ {
+  "id": "w356",
+  "s": "Compact",
+  "t": "You ask in a new chat and it has no idea. The update lived only in the old window. Unless your app has a memory feature that saved it, and you probably don’t want a one-off gate number saved as a lasting memory (Chapter 16), the new chat starts empty.",
+  "html": "<strong>You ask in a new chat and it has no idea.</strong> The update lived only in the old window. Unless your app has a memory feature that saved it, and you probably don’t want a one-off gate number saved as a lasting memory (Chapter 16), the new chat starts empty."
+ },
+ {
+  "id": "w357",
+  "s": "Panel Example",
+  "t": "Before you send the message, check the three details against the latest notice yourself. The assistant can only be as current as the window you gave it."
+ },
+ {
+  "id": "w358",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w359",
+  "s": "Compact",
+  "t": "In a new chat, give an assistant three facts about a fictional event (date, venue, number of guests). Chat about something unrelated for ten or more turns, then ask it to write the invitation. Are all three facts right? Repeat, but restate the facts in the final request. What changed?"
+ },
+ {
+  "id": "w360",
+  "s": "Compact",
+  "t": "Paste a two-page document into a chat and ask a question whose answer is in the middle of page one. Then ask one whose answer is on the last line. Did both come back accurately? Check against the text."
+ },
+ {
+  "id": "w361",
+  "s": "Compact",
+  "t": "Find out what your app does when a chat gets very long (Appendix A, or its help pages). Does it stop, warn you, or quietly summarise?"
+ },
+ {
+  "id": "w362",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w363",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w364",
+  "s": "Compact",
+  "t": "Expecting a new chat to remember the old one. Each chat is a new stream, apart from whatever a memory feature copies across.",
+  "html": "<strong>Expecting a new chat to remember the old one.</strong> Each chat is a new stream, apart from whatever a memory feature copies across."
+ },
+ {
+  "id": "w365",
+  "s": "Compact",
+  "t": "Running one endless chat for everything. It fills the window with clutter and makes later answers less reliable.",
+  "html": "<strong>Running one endless chat for everything.</strong> It fills the window with clutter and makes later answers less reliable."
+ },
+ {
+  "id": "w366",
+  "s": "Compact",
+  "t": "Assuming the model “knows” your documents because you mentioned them. If they aren’t in the window, it is guessing.",
+  "html": "<strong>Assuming the model</strong><strong> </strong><strong>“</strong><strong>knows</strong><strong>”</strong><strong> </strong><strong>your documents</strong> because you mentioned them. If they aren’t in the window, it is guessing."
+ },
+ {
+  "id": "w367",
+  "s": "Compact",
+  "t": "Pasting everything just in case. Irrelevant text costs tokens and can mislead.",
+  "html": "<strong>Pasting everything just in case.</strong> Irrelevant text costs tokens and can mislead."
+ },
+ {
+  "id": "w368",
+  "s": "Compact",
+  "t": "Forgetting what the app added. Memories, custom instructions and project files can steer an answer without appearing in the chat.",
+  "html": "<strong>Forgetting what the app added.</strong> Memories, custom instructions and project files can steer an answer without appearing in the chat."
+ },
+ {
+  "id": "w370",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w371",
+  "s": "Panel Check",
+  "t": "Before you rely on an answer, ask: was the information it needed actually in this chat? If it wasn’t, the answer came from recall, and Chapter 3’s checks apply.",
+  "html": "Before you rely on an answer, ask: <strong>was the information it needed actually in this chat?</strong> If it wasn’t, the answer came from recall, and Chapter 3’s checks apply."
+ },
+ {
+  "id": "w372",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w373",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w374",
+  "s": "Panel Reflection",
+  "t": "1. Do you tend to run one long chat or start new ones? What will you do differently now?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Do you tend to run one long chat or start new ones? What will you do differently now?</strong>"
+ },
+ {
+  "id": "w379",
+  "s": "Panel Reflection",
+  "t": "2. What facts or documents do you keep retyping that you could paste in once, at the start?",
+  "html": "<strong>2.</strong><strong> </strong><strong>What facts or documents do you keep retyping that you could paste in once, at the start?</strong>"
+ },
+ {
+  "id": "w384",
+  "s": "Panel Reflection",
+  "t": "3. What should a memory feature never keep about you or your work?",
+  "html": "<strong>3.</strong><strong> </strong><strong>What should a memory feature never keep about you or your work?</strong>"
+ },
+ {
+  "id": "w389",
+  "s": "Panel Reflection",
+  "t": "4. Write the short summary you would paste to restart a chat about something you are working on now.",
+  "html": "<strong>4.</strong><strong> </strong><strong>Write the short summary you would paste to restart a chat about something you are working on now.</strong>"
+ },
+ {
+  "id": "w394",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w395",
+  "s": "Panel Change",
+  "t": "Context window sizes grow with most new models, and apps keep changing how they handle long chats and what they add to the window (memory, projects, connected files). As of mid-December 2026, see Appendix A for the window sizes of the main models and how each app handles a full window. The underlying picture (one stream, read in full at every step, less reliable as it grows) has held for every model so far."
+ },
+ {
+  "id": "w396",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w397",
+  "s": "Compact",
+  "t": "N. F. Liu et al., “Lost in the middle: how language models use long contexts” (arXiv 2307.03172, 2023; Transactions of the ACL, 2024).",
+  "html": "N. F. Liu et al., “Lost in the middle: how language models use long contexts” (arXiv 2307.03172, 2023; <em>Transactions of the ACL</em>, 2024)."
+ },
+ {
+  "id": "w398",
+  "s": "Compact",
+  "t": "K. Hong, A. Troynikov and J. Huber, “Context Rot: How Increasing Input Tokens Impacts LLM Performance” (Chroma technical report, 14 July 2025): https://research.trychroma.com/context-rot"
+ },
+ {
+  "id": "w399",
+  "s": "Compact",
+  "t": "OpenAI, tiktoken library (o200k_base encoding), used on 3 December 2026 for the token counts in the chat example."
+ },
+ {
+  "id": "w400",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), as a reference for the picture of a chat as one token stream with an “I’m done” token."
+ }
+]

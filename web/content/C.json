@@ -1,0 +1,682 @@
+[
+ {
+  "id": "w2083",
+  "s": "Heading 1",
+  "t": "Appendix C · Glossary"
+ },
+ {
+  "id": "w2084",
+  "s": "First Paragraph",
+  "t": "This glossary explains the terms the book defines, in the words the chapters use, with the chapter where each is explained. Product names, plans and features change often; Appendix A records them as they stood in mid-December 2026."
+ },
+ {
+  "id": "w2085",
+  "s": "Heading 3",
+  "t": "A"
+ },
+ {
+  "id": "w2086",
+  "s": "Compact",
+  "t": "Acceptance condition (Chapter 13). What must be true when a change is finished, together with a request for the evidence that it is.",
+  "html": "<strong>Acceptance condition</strong> (Chapter 13). What must be true when a change is finished, together with a request for the evidence that it is."
+ },
+ {
+  "id": "w2087",
+  "s": "Compact",
+  "t": "Activation function (Appendix B). The function an artificial neuron passes its weighted total through. It puts a bend in the output, so that linked neurons can fit more than a straight line; ReLU is the most widely used.",
+  "html": "<strong>Activation function</strong> (Appendix B). The function an artificial neuron passes its weighted total through. It puts a bend in the output, so that linked neurons can fit more than a straight line; ReLU is the most widely used."
+ },
+ {
+  "id": "w2088",
+  "s": "Compact",
+  "t": "Agent (Chapter 17). An assistant that works through a multi-step task with tools, choosing each next step from what the last one returned. It is the same kind of model, with the same context window, using the same tools; what is new is that it can act.",
+  "html": "<strong>Agent</strong> (Chapter 17). An assistant that works through a multi-step task with tools, choosing each next step from what the last one returned. It is the same kind of model, with the same context window, using the same tools; what is new is that it can act."
+ },
+ {
+  "id": "w2089",
+  "s": "Compact",
+  "t": "Approval ladder (Chapter 17). Actions sorted by how hard they are to undo: read, draft, change your own things, act on the world. Let the first two run, approve the third with care, and make the fourth always wait for a person who can see the exact action.",
+  "html": "<strong>Approval ladder</strong> (Chapter 17). Actions sorted by how hard they are to undo: read, draft, change your own things, act on the world. Let the first two run, approve the third with care, and make the fourth always wait for a person who can see the exact action."
+ },
+ {
+  "id": "w2090",
+  "s": "Compact",
+  "t": "Artificial intelligence (AI) (Chapter 1). A broad label for computer systems that do things we would call intelligent if a person did them, such as recognising a face, understanding a question, planning a route or writing a reply.",
+  "html": "<strong>Artificial intelligence (AI)</strong> (Chapter 1). A broad label for computer systems that do things we would call intelligent if a person did them, such as recognising a face, understanding a question, planning a route or writing a reply."
+ },
+ {
+  "id": "w2091",
+  "s": "Compact",
+  "t": "Artificial neuron (Appendix B). The simple unit networks are built from, loosely inspired by brain cells: it multiplies each input by its own weight, adds them up with a bias, and passes the total through an activation function. Also called a perceptron.",
+  "html": "<strong>Artificial neuron</strong> (Appendix B). The simple unit networks are built from, loosely inspired by brain cells: it multiplies each input by its own weight, adds them up with a bias, and passes the total through an activation function. Also called a perceptron."
+ },
+ {
+  "id": "w2092",
+  "s": "Compact",
+  "t": "Ask for the run (Chapter 11). For any number that matters, ask for the expression that ran and what it printed, rather than a number written by prediction.",
+  "html": "<strong>Ask for the run</strong> (Chapter 11). For any number that matters, ask for the expression that ran and what it printed, rather than a number written by prediction."
+ },
+ {
+  "id": "w2093",
+  "s": "Heading 3",
+  "t": "B"
+ },
+ {
+  "id": "w2094",
+  "s": "Compact",
+  "t": "Backpropagation (Appendix B). Working backwards from the error with the chain rule of calculus, the network works out how much each weight contributed to it, and gradient descent then adjusts every weight slightly.",
+  "html": "<strong>Backpropagation</strong> (Appendix B). Working backwards from the error with the chain rule of calculus, the network works out how much each weight contributed to it, and gradient descent then adjusts every weight slightly."
+ },
+ {
+  "id": "w2095",
+  "s": "Compact",
+  "t": "Base model (Chapter 3). What pre-training gives you: a model that continues text rather than helping. Asked a question, it may reply with more questions, because on the internet a question is often followed by more questions.",
+  "html": "<strong>Base model</strong> (Chapter 3). What pre-training gives you: a model that continues text rather than helping. Asked a question, it may reply with more questions, because on the internet a question is often followed by more questions."
+ },
+ {
+  "id": "w2096",
+  "s": "Heading 3",
+  "t": "C"
+ },
+ {
+  "id": "w2097",
+  "s": "Compact",
+  "t": "Coding agent (Chapter 13). An assistant that works inside an existing project: it can search the files, edit several of them for one request, and run commands to check its work, within the permissions you give it.",
+  "html": "<strong>Coding agent</strong> (Chapter 13). An assistant that works inside an existing project: it can search the files, edit several of them for one request, and run commands to check its work, within the permissions you give it."
+ },
+ {
+  "id": "w2098",
+  "s": "Compact",
+  "t": "Commit (Chapter 13). The step at which a change enters a project’s history, where colleagues will build on it. Saving a preview, committing and deploying are three separate decisions.",
+  "html": "<strong>Commit</strong> (Chapter 13). The step at which a change enters a project’s history, where colleagues will build on it. Saving a preview, committing and deploying are three separate decisions."
+ },
+ {
+  "id": "w2099",
+  "s": "Compact",
+  "t": "Computer use (Chapter 17). An assistant operating other apps on your own computer, as in a desktop app; Anthropic’s name for this in Claude.",
+  "html": "<strong>Computer use</strong> (Chapter 17). An assistant operating other apps on your own computer, as in a desktop app; Anthropic’s name for this in Claude."
+ },
+ {
+  "id": "w2100",
+  "s": "Compact",
+  "t": "Conditional arithmetic (Chapter 11). A result of the form “if this rule held for four more years, then this value”. A projection, not a forecast.",
+  "html": "<strong>Conditional arithmetic</strong> (Chapter 11). A result of the form “<em>if</em> this rule held for four more years, <em>then</em> this value”. A projection, not a forecast."
+ },
+ {
+  "id": "w2101",
+  "s": "Compact",
+  "t": "Connector (Chapter 17). A link from an assistant to another app or service, such as your email, calendar or files. Claude’s are built on the Model Context Protocol.",
+  "html": "<strong>Connector</strong> (Chapter 17). A link from an assistant to another app or service, such as your email, calendar or files. Claude’s are built on the Model Context Protocol."
+ },
+ {
+  "id": "w2102",
+  "s": "Compact",
+  "t": "Context window (Chapter 4). The sequence of tokens the model works from: the conversation word for word, plus any instructions, files and tool results. It is the model’s working memory for this conversation, and it is gone when you start a new chat.",
+  "html": "<strong>Context window</strong> (Chapter 4). The sequence of tokens the model works from: the conversation word for word, plus any instructions, files and tool results. It is the model’s working memory for this conversation, and it is gone when you start a new chat."
+ },
+ {
+  "id": "w2103",
+  "s": "Compact",
+  "t": "Council of assistants (Chapter 6). Asking several assistants the same question and comparing their answers, which Karpathy calls an “LLM council”. The book runs it in two rounds: first see which answer earns your trust, then give both the same facts and score them.",
+  "html": "<strong>Council of assistants</strong> (Chapter 6). Asking several assistants the same question and comparing their answers, which Karpathy calls an “LLM council”. The book runs it in two rounds: first see which answer earns your trust, then give both the same facts and score them."
+ },
+ {
+  "id": "w2104",
+  "s": "Compact",
+  "t": "CRAFT (Chapter 5). Context, Role, Ask, Format, Tone: a five-part checklist for a clear request. Context and Ask do most of the work.",
+  "html": "<strong>CRAFT</strong> (Chapter 5). Context, Role, Ask, Format, Tone: a five-part checklist for a clear request. Context and Ask do most of the work."
+ },
+ {
+  "id": "w2105",
+  "s": "Compact",
+  "t": "Custom instructions (Chapter 16). A rule you want across all tasks, such as “Always write times in 24-hour format”. The app adds it to your chats, so it can steer an answer without appearing in the chat.",
+  "html": "<strong>Custom instructions</strong> (Chapter 16). A rule you want across all tasks, such as “Always write times in 24-hour format”. The app adds it to your chats, so it can steer an answer without appearing in the chat."
+ },
+ {
+  "id": "w2106",
+  "s": "Heading 3",
+  "t": "D"
+ },
+ {
+  "id": "w2107",
+  "s": "Compact",
+  "t": "Data set (Appendix B). The whole table of examples a model learns from.",
+  "html": "<strong>Data set</strong> (Appendix B). The whole table of examples a model learns from."
+ },
+ {
+  "id": "w2108",
+  "s": "Compact",
+  "t": "Deep learning (Chapter 1). Machine learning done with large, many-layered neural networks; the technology behind today’s AI assistants.",
+  "html": "<strong>Deep learning</strong> (Chapter 1). Machine learning done with large, many-layered neural networks; the technology behind today’s AI assistants."
+ },
+ {
+  "id": "w2109",
+  "s": "Compact",
+  "t": "Deep research (Chapter 9). A mode that plans an investigation, runs many searches, follows up on what it finds and writes a report with citations, usually in a few minutes. Products give it different names (Appendix A).",
+  "html": "<strong>Deep research</strong> (Chapter 9). A mode that plans an investigation, runs many searches, follows up on what it finds and writes a report with citations, usually in a few minutes. Products give it different names (Appendix A)."
+ },
+ {
+  "id": "w2110",
+  "s": "Compact",
+  "t": "Delegation brief (Chapter 17). The written instructions for a delegated task, in six parts: goal, inputs, tools and sources, limits, checkpoints, and “done when”. The checkpoint and the “done when” are the parts easiest to leave out.",
+  "html": "<strong>Delegation brief</strong> (Chapter 17). The written instructions for a delegated task, in six parts: goal, inputs, tools and sources, limits, checkpoints, and “done when”. The checkpoint and the “done when” are the parts easiest to leave out."
+ },
+ {
+  "id": "w2111",
+  "s": "Compact",
+  "t": "Deploy (Chapter 13). The step at which users see a change. Approving a preview isn’t approval to deploy.",
+  "html": "<strong>Deploy</strong> (Chapter 13). The step at which users see a change. Approving a preview isn’t approval to deploy."
+ },
+ {
+  "id": "w2112",
+  "s": "Compact",
+  "t": "Dictation (Chapter 14). Turning your speech into text you can edit before sending. Read it before you send it.",
+  "html": "<strong>Dictation</strong> (Chapter 14). Turning your speech into text you can edit before sending. Read it before you send it."
+ },
+ {
+  "id": "w2113",
+  "s": "Compact",
+  "t": "Displayed reasoning (Chapter 7). The reasoning, or a summary of it, that a thinking model shows before its answer. It is a partial summary, not proof: check the inputs and the arithmetic.",
+  "html": "<strong>Displayed reasoning</strong> (Chapter 7). The reasoning, or a summary of it, that a thinking model shows before its answer. It is a partial summary, not proof: check the inputs and the arithmetic."
+ },
+ {
+  "id": "w2114",
+  "s": "Compact",
+  "t": "Done when (Chapter 17). The part of a delegation brief that says what finished looks like, so you and the agent can tell when to stop.",
+  "html": "<strong>Done when</strong> (Chapter 17). The part of a delegation brief that says what finished looks like, so you and the agent can tell when to stop."
+ },
+ {
+  "id": "w2115",
+  "s": "Heading 3",
+  "t": "E"
+ },
+ {
+  "id": "w2116",
+  "s": "Compact",
+  "t": "Exact action, the (Chapter 17). What a person approving an action must see: the recipients and the text of a message; the room, dates, total and cancellation terms of a booking; the list of what will be deleted.",
+  "html": "<strong>Exact action, the</strong> (Chapter 17). What a person approving an action must see: the recipients and the text of a message; the room, dates, total and cancellation terms of a booking; the list of what will be deleted."
+ },
+ {
+  "id": "w2117",
+  "s": "Compact",
+  "t": "Execution record (Chapter 11). An output panel, or a “ran code” step you can expand, showing what a code tool actually ran and printed.",
+  "html": "<strong>Execution record</strong> (Chapter 11). An output panel, or a “ran code” step you can expand, showing what a code tool actually ran and printed."
+ },
+ {
+  "id": "w2118",
+  "s": "Heading 3",
+  "t": "F"
+ },
+ {
+  "id": "w2119",
+  "s": "Compact",
+  "t": "Feature (Appendix B). A column you predict from: a measurable property, such as a house’s size or number of rooms.",
+  "html": "<strong>Feature</strong> (Appendix B). A column you predict <em>from</em>: a measurable property, such as a house’s size or number of rooms."
+ },
+ {
+  "id": "w2120",
+  "s": "Compact",
+  "t": "Feature vector (Appendix B). The list of all the features of one sample, which lets you picture each sample as a point in space.",
+  "html": "<strong>Feature vector</strong> (Appendix B). The list of all the features of one sample, which lets you picture each sample as a point in space."
+ },
+ {
+  "id": "w2121",
+  "s": "Compact",
+  "t": "Few-shot prompting (Chapter 16). Teaching by example: putting a few worked examples into the prompt so the model copies their pattern.",
+  "html": "<strong>Few-shot prompting</strong> (Chapter 16). Teaching by example: putting a few worked examples into the prompt so the model copies their pattern."
+ },
+ {
+  "id": "w2122",
+  "s": "Compact",
+  "t": "Forward pass (Appendix B). The step in which input data flows through the layers of a network to produce a prediction.",
+  "html": "<strong>Forward pass</strong> (Appendix B). The step in which input data flows through the layers of a network to produce a prediction."
+ },
+ {
+  "id": "w2123",
+  "s": "Compact",
+  "t": "Fresh-chat comparison (Chapter 16). Sending the identical prompt in two new chats that differ in one thing only, such as being inside or outside a project, to find out which context shaped an answer.",
+  "html": "<strong>Fresh-chat comparison</strong> (Chapter 16). Sending the identical prompt in two new chats that differ in one thing only, such as being inside or outside a project, to find out which context shaped an answer."
+ },
+ {
+  "id": "w2124",
+  "s": "Heading 3",
+  "t": "G"
+ },
+ {
+  "id": "w2125",
+  "s": "Compact",
+  "t": "Garbage in, garbage out (Appendix B). The oldest rule in the field: a model trained on messy or wrong data learns the wrong lesson. Cleaning data is often most of the work.",
+  "html": "<strong>Garbage in, garbage out</strong> (Appendix B). The oldest rule in the field: a model trained on messy or wrong data learns the wrong lesson. Cleaning data is often most of the work."
+ },
+ {
+  "id": "w2126",
+  "s": "Compact",
+  "t": "Generative AI (Chapter 1). Models that produce new text, images, audio or video, rather than only sorting or scoring what you give them.",
+  "html": "<strong>Generative AI</strong> (Chapter 1). Models that produce new text, images, audio or video, rather than only sorting or scoring what you give them."
+ },
+ {
+  "id": "w2127",
+  "s": "Compact",
+  "t": "Gradient (Appendix B). The slope of the loss with respect to the model’s settings; it points the way the loss rises fastest.",
+  "html": "<strong>Gradient</strong> (Appendix B). The slope of the loss with respect to the model’s settings; it points the way the loss rises fastest."
+ },
+ {
+  "id": "w2128",
+  "s": "Compact",
+  "t": "Gradient descent (Appendix B). Training by repeated steps downhill: feel the slope, step the opposite way, and repeat. Each step adjusts every setting a little in the direction that lowers the loss.",
+  "html": "<strong>Gradient descent</strong> (Appendix B). Training by repeated steps downhill: feel the slope, step the opposite way, and repeat. Each step adjusts every setting a little in the direction that lowers the loss."
+ },
+ {
+  "id": "w2129",
+  "s": "Heading 3",
+  "t": "H"
+ },
+ {
+  "id": "w2130",
+  "s": "Compact",
+  "t": "Hallucination (Chapter 2). Confident, plausible text that is wrong. It is not an occasional fault but the same mechanism that produces correct answers, applied where the training data didn’t pin the answer down.",
+  "html": "<strong>Hallucination</strong> (Chapter 2). Confident, plausible text that is wrong. It is not an occasional fault but the same mechanism that produces correct answers, applied where the training data didn’t pin the answer down."
+ },
+ {
+  "id": "w2131",
+  "s": "Compact",
+  "t": "Held-back case (Chapter 16). A test case kept out of a reusable assistant’s examples. Only an unseen case shows whether the examples helped.",
+  "html": "<strong>Held-back case</strong> (Chapter 16). A test case kept out of a reusable assistant’s examples. Only an unseen case shows whether the examples helped."
+ },
+ {
+  "id": "w2132",
+  "s": "Compact",
+  "t": "Hidden layers (Appendix B). The layers between a network’s input and output that transform the features step by step.",
+  "html": "<strong>Hidden layers</strong> (Appendix B). The layers between a network’s input and output that transform the features step by step."
+ },
+ {
+  "id": "w2133",
+  "s": "Heading 3",
+  "t": "I"
+ },
+ {
+  "id": "w2134",
+  "s": "Compact",
+  "t": "Inference (Appendix B). Using a trained model on new data.",
+  "html": "<strong>Inference</strong> (Appendix B). Using a trained model on new data."
+ },
+ {
+  "id": "w2135",
+  "s": "Compact",
+  "t": "Inference-time compute (Chapter 7). More computation a thinking model spends on the problem in front of it, while answering and before it commits to an answer, rather than during training. Also called test-time compute.",
+  "html": "<strong>Inference-time compute</strong> (Chapter 7). More computation a thinking model spends on the problem in front of it, while answering and before it commits to an answer, rather than during training. Also called test-time compute."
+ },
+ {
+  "id": "w2136",
+  "s": "Compact",
+  "t": "Input layer (Appendix B). The layer of a network that receives the numeric features.",
+  "html": "<strong>Input layer</strong> (Appendix B). The layer of a network that receives the numeric features."
+ },
+ {
+  "id": "w2137",
+  "s": "Compact",
+  "t": "Instructions inside content are data (Chapter 17). The rule for text in a web page, email or document that looks like an instruction to an AI: treat it as text, report it, and don’t act on it.",
+  "html": "<strong>Instructions inside content are data</strong> (Chapter 17). The rule for text in a web page, email or document that looks like an instruction to an AI: treat it as text, report it, and don’t act on it."
+ },
+ {
+  "id": "w2138",
+  "s": "Heading 3",
+  "t": "K"
+ },
+ {
+  "id": "w2139",
+  "s": "Compact",
+  "t": "Knowledge cutoff (Chapter 3). The date up to which the text a model learned from was collected. Anything after it is missing from the model unless you paste it in or the app searches for it.",
+  "html": "<strong>Knowledge cutoff</strong> (Chapter 3). The date up to which the text a model learned from was collected. Anything after it is missing from the model unless you paste it in or the app searches for it."
+ },
+ {
+  "id": "w2140",
+  "s": "Heading 3",
+  "t": "L"
+ },
+ {
+  "id": "w2141",
+  "s": "Compact",
+  "t": "Label (Appendix B). The column a model is trained to predict, such as a house’s price. Also called the target.",
+  "html": "<strong>Label</strong> (Appendix B). The column a model is trained to predict, such as a house’s price. Also called the target."
+ },
+ {
+  "id": "w2142",
+  "s": "Compact",
+  "t": "Large language model (LLM) (Chapter 1). A generative deep-learning model trained mainly on text, and increasingly on images, audio and video as well; the model behind a chat assistant.",
+  "html": "<strong>Large language model (LLM)</strong> (Chapter 1). A generative deep-learning model trained mainly on text, and increasingly on images, audio and video as well; the model behind a chat assistant."
+ },
+ {
+  "id": "w2143",
+  "s": "Compact",
+  "t": "Learning rate (Appendix B). The size of each step in gradient descent. Too small, and training takes far too long; too large, and each step overshoots.",
+  "html": "<strong>Learning rate</strong> (Appendix B). The size of each step in gradient descent. Too small, and training takes far too long; too large, and each step overshoots."
+ },
+ {
+  "id": "w2144",
+  "s": "Compact",
+  "t": "Least privilege (Chapter 17). Giving an agent only the access the task needs: read-only where possible, and only the apps the task uses.",
+  "html": "<strong>Least privilege</strong> (Chapter 17). Giving an agent only the access the task needs: read-only where possible, and only the apps the task uses."
+ },
+ {
+  "id": "w2145",
+  "s": "Compact",
+  "t": "Linear regression (Appendix B). A model that fits a straight line through the data.",
+  "html": "<strong>Linear regression</strong> (Appendix B). A model that fits a straight line through the data."
+ },
+ {
+  "id": "w2146",
+  "s": "Compact",
+  "t": "Linear scale (Chapter 11). A chart axis on which equal steps are equal amounts.",
+  "html": "<strong>Linear scale</strong> (Chapter 11). A chart axis on which equal steps are equal amounts."
+ },
+ {
+  "id": "w2147",
+  "s": "Compact",
+  "t": "Live conversation (Chapter 14). Voice use in which you speak, listen, interrupt and change your mind mid-sentence.",
+  "html": "<strong>Live conversation</strong> (Chapter 14). Voice use in which you speak, listen, interrupt and change your mind mid-sentence."
+ },
+ {
+  "id": "w2148",
+  "s": "Compact",
+  "t": "Local minimum (Appendix B). A shallow dip in the loss that looks like the bottom but isn’t.",
+  "html": "<strong>Local minimum</strong> (Appendix B). A shallow dip in the loss that looks like the bottom but isn’t."
+ },
+ {
+  "id": "w2149",
+  "s": "Compact",
+  "t": "Logarithmic scale (Chapter 11). A chart axis on which equal steps are equal ratios: from 100 to 1,000 takes the same space as from 1,000 to 10,000.",
+  "html": "<strong>Logarithmic scale</strong> (Chapter 11). A chart axis on which equal steps are equal <em>ratios</em>: from 100 to 1,000 takes the same space as from 1,000 to 10,000."
+ },
+ {
+  "id": "w2150",
+  "s": "Compact",
+  "t": "Loss function (Appendix B). The measure of how wrong a model’s predictions are; training tries to make it small.",
+  "html": "<strong>Loss function</strong> (Appendix B). The measure of how wrong a model’s predictions are; training tries to make it small."
+ },
+ {
+  "id": "w2151",
+  "s": "Heading 3",
+  "t": "M"
+ },
+ {
+  "id": "w2152",
+  "s": "Compact",
+  "t": "Machine learning (Chapter 1). Instead of writing the rules, you show the computer many examples and let it find the patterns.",
+  "html": "<strong>Machine learning</strong> (Chapter 1). Instead of writing the rules, you show the computer many examples and let it find the patterns."
+ },
+ {
+  "id": "w2153",
+  "s": "Compact",
+  "t": "Mean squared error (MSE) (Appendix B). The standard loss for numeric predictions: subtract the actual value from each prediction, square each difference, and average the squares.",
+  "html": "<strong>Mean squared error (MSE)</strong> (Appendix B). The standard loss for numeric predictions: subtract the actual value from each prediction, square each difference, and average the squares."
+ },
+ {
+  "id": "w2154",
+  "s": "Compact",
+  "t": "Memory (Chapters 4 and 16). The app feature that saves notes from your chats and copies them into the context window at the start of a new one. It is neither the model’s learned knowledge nor the context window itself.",
+  "html": "<strong>Memory</strong> (Chapters 4 and 16). The app feature that saves notes from your chats and copies them into the context window at the start of a new one. It is neither the model’s learned knowledge nor the context window itself."
+ },
+ {
+  "id": "w2155",
+  "s": "Compact",
+  "t": "Mini-batch (Appendix B). A small random set of samples used to estimate the gradient at each step, which makes training much faster.",
+  "html": "<strong>Mini-batch</strong> (Appendix B). A small random set of samples used to estimate the gradient at each step, which makes training much faster."
+ },
+ {
+  "id": "w2156",
+  "s": "Compact",
+  "t": "Missing value (Appendix B). An empty or unknown entry in a data set.",
+  "html": "<strong>Missing value</strong> (Appendix B). An empty or unknown entry in a data set."
+ },
+ {
+  "id": "w2157",
+  "s": "Compact",
+  "t": "Mixture of experts (Chapter 2). A way of building a model from many specialised sub-networks, of which only a few are switched on for each token.",
+  "html": "<strong>Mixture of experts</strong> (Chapter 2). A way of building a model from many specialised sub-networks, of which only a few are switched on for each token."
+ },
+ {
+  "id": "w2158",
+  "s": "Compact",
+  "t": "Model Context Protocol (MCP) (Chapter 17). An open standard for connecting assistants to other apps and services, introduced by Anthropic and supported by other products.",
+  "html": "<strong>Model Context Protocol (MCP)</strong> (Chapter 17). An open standard for connecting assistants to other apps and services, introduced by Anthropic and supported by other products."
+ },
+ {
+  "id": "w2159",
+  "s": "Heading 3",
+  "t": "N"
+ },
+ {
+  "id": "w2160",
+  "s": "Compact",
+  "t": "Neural network (Chapter 2 and Appendix B). A very large mathematical function with billions of adjustable numbers called parameters, built from layers of artificial neurons.",
+  "html": "<strong>Neural network</strong> (Chapter 2 and Appendix B). A very large mathematical function with billions of adjustable numbers called parameters, built from layers of artificial neurons."
+ },
+ {
+  "id": "w2161",
+  "s": "Heading 3",
+  "t": "O"
+ },
+ {
+  "id": "w2162",
+  "s": "Compact",
+  "t": "One-hot encoding (Appendix B). Turning a category, such as a city name, into numbers: one column per category, with a 1 in the matching column and 0 elsewhere.",
+  "html": "<strong>One-hot encoding</strong> (Appendix B). Turning a category, such as a city name, into numbers: one column per category, with a 1 in the matching column and 0 elsewhere."
+ },
+ {
+  "id": "w2163",
+  "s": "Compact",
+  "t": "Outlier (Appendix B). A value far from the rest, often an error, such as a large house listed at one dollar.",
+  "html": "<strong>Outlier</strong> (Appendix B). A value far from the rest, often an error, such as a large house listed at one dollar."
+ },
+ {
+  "id": "w2164",
+  "s": "Compact",
+  "t": "Output layer (Appendix B). The layer of a network that produces the prediction.",
+  "html": "<strong>Output layer</strong> (Appendix B). The layer of a network that produces the prediction."
+ },
+ {
+  "id": "w2165",
+  "s": "Heading 3",
+  "t": "P"
+ },
+ {
+  "id": "w2166",
+  "s": "Compact",
+  "t": "Parameters (Chapter 2). The billions of adjustable numbers inside a neural network. Training sets them; after training they hold a compressed, blurred version of what the model read.",
+  "html": "<strong>Parameters</strong> (Chapter 2). The billions of adjustable numbers inside a neural network. Training sets them; after training they hold a compressed, blurred version of what the model read."
+ },
+ {
+  "id": "w2167",
+  "s": "Compact",
+  "t": "Plugin (Chapters 16 and 17). OpenAI’s package that bundles reusable instructions with connections to other apps (Appendix A).",
+  "html": "<strong>Plugin</strong> (Chapters 16 and 17). OpenAI’s package that bundles reusable instructions with connections to other apps (Appendix A)."
+ },
+ {
+  "id": "w2168",
+  "s": "Compact",
+  "t": "Post-money valuation (Chapter 11). The value given to a company after a funding round. The amount raised is a different number.",
+  "html": "<strong>Post-money valuation</strong> (Chapter 11). The value given to a company after a funding round. The amount raised is a different number."
+ },
+ {
+  "id": "w2169",
+  "s": "Compact",
+  "t": "Post-training (Chapter 3). The second stage of making a model: it teaches the model to act as an assistant, using example conversations, human preferences and tasks whose answers can be checked automatically.",
+  "html": "<strong>Post-training</strong> (Chapter 3). The second stage of making a model: it teaches the model to act as an assistant, using example conversations, human preferences and tasks whose answers can be checked automatically."
+ },
+ {
+  "id": "w2170",
+  "s": "Compact",
+  "t": "Pre-training (Chapter 3). The first and most expensive stage of making a model: it feeds the model an enormous amount of text and has it predict the next token, over and over.",
+  "html": "<strong>Pre-training</strong> (Chapter 3). The first and most expensive stage of making a model: it feeds the model an enormous amount of text and has it predict the next token, over and over."
+ },
+ {
+  "id": "w2171",
+  "s": "Compact",
+  "t": "Project (Chapter 16). A place for the files and instructions of one piece of work; they apply there, not to every chat.",
+  "html": "<strong>Project</strong> (Chapter 16). A place for the files and instructions of one piece of work; they apply there, not to every chat."
+ },
+ {
+  "id": "w2172",
+  "s": "Compact",
+  "t": "Projection (Chapter 11). “If this rule held, then this value”: arithmetic on an assumption, not a forecast.",
+  "html": "<strong>Projection</strong> (Chapter 11). “If this rule held, then this value”: arithmetic on an assumption, not a forecast."
+ },
+ {
+  "id": "w2173",
+  "s": "Compact",
+  "t": "Prompt injection (Chapter 17). An attack in which text written to look like an instruction to an AI is hidden in content an agent reads, such as a web page, email or document. The model has no reliable way to tell your instructions from a stranger’s.",
+  "html": "<strong>Prompt injection</strong> (Chapter 17). An attack in which text written to look like an instruction to an AI is hidden in content an agent reads, such as a web page, email or document. The model has no reliable way to tell your instructions from a stranger’s."
+ },
+ {
+  "id": "w2174",
+  "s": "Heading 3",
+  "t": "R"
+ },
+ {
+  "id": "w2175",
+  "s": "Compact",
+  "t": "Read aloud (Chapter 14). Having an app speak an answer that is already written. Compare what you hear with the words on the screen.",
+  "html": "<strong>Read aloud</strong> (Chapter 14). Having an app speak an answer that is already written. Compare what you hear with the words on the screen."
+ },
+ {
+  "id": "w2176",
+  "s": "Compact",
+  "t": "Record, an agent’s (Chapter 17). The evidence of what an agent did, in four parts: the steps, the sources, the outputs and the stops. The summary it writes at the end is a claim; the record is the evidence.",
+  "html": "<strong>Record, an agent’s</strong> (Chapter 17). The evidence of what an agent did, in four parts: the steps, the sources, the outputs and the stops. The summary it writes at the end is a claim; the record is the evidence."
+ },
+ {
+  "id": "w2177",
+  "s": "Compact",
+  "t": "Reinforcement learning (Chapters 3 and 7). Training in which a model tries many solutions and is rewarded for the ones that succeed. It matters most for thinking models.",
+  "html": "<strong>Reinforcement learning</strong> (Chapters 3 and 7). Training in which a model tries many solutions and is rewarded for the ones that succeed. It matters most for thinking models."
+ },
+ {
+  "id": "w2178",
+  "s": "Compact",
+  "t": "ReLU (rectified linear unit) (Appendix B). The most widely used activation function: negative numbers become zero, and positive numbers pass through unchanged.",
+  "html": "<strong>ReLU (rectified linear unit)</strong> (Appendix B). The most widely used activation function: negative numbers become zero, and positive numbers pass through unchanged."
+ },
+ {
+  "id": "w2179",
+  "s": "Compact",
+  "t": "Risky combination (Chapter 17). One task that combines content from people you don’t control, access to private data, and the ability to act or send things out (the “Agents Rule of Two”). If a task needs all three, a person approves every action; otherwise, remove one.",
+  "html": "<strong>Risky combination</strong> (Chapter 17). One task that combines content from people you don’t control, access to private data, and the ability to act or send things out (the “Agents Rule of Two”). If a task needs all three, a person approves every action; otherwise, remove one."
+ },
+ {
+  "id": "w2180",
+  "s": "Heading 3",
+  "t": "S"
+ },
+ {
+  "id": "w2181",
+  "s": "Compact",
+  "t": "Sample (Appendix B). One example in a data set: one row, such as one house.",
+  "html": "<strong>Sample</strong> (Appendix B). One example in a data set: one row, such as one house."
+ },
+ {
+  "id": "w2182",
+  "s": "Compact",
+  "t": "Sampling (Chapter 2). The app’s choice of the next token from the model’s likelihoods, rather than always taking the top one. It is why the same question can get two different answers.",
+  "html": "<strong>Sampling</strong> (Chapter 2). The app’s choice of the next token from the model’s likelihoods, rather than always taking the top one. It is why the same question can get two different answers."
+ },
+ {
+  "id": "w2183",
+  "s": "Compact",
+  "t": "Scalar, vector, matrix, tensor (Appendix B). The four basic shapes of numbers in machine learning: one number, a list of numbers, a table, and a grid with three or more dimensions, such as a colour image.",
+  "html": "<strong>Scalar, vector, matrix, tensor</strong> (Appendix B). The four basic shapes of numbers in machine learning: one number, a list of numbers, a table, and a grid with three or more dimensions, such as a colour image."
+ },
+ {
+  "id": "w2184",
+  "s": "Compact",
+  "t": "Scheduled task (Chapter 17). A task set to run at a time or on a repeat. It may run when nobody is there to approve anything, so give it read-and-draft work.",
+  "html": "<strong>Scheduled task</strong> (Chapter 17). A task set to run at a time or on a repeat. It may run when nobody is there to approve anything, so give it read-and-draft work."
+ },
+ {
+  "id": "w2185",
+  "s": "Compact",
+  "t": "Scope creep (Chapter 13). A change that goes beyond what was asked, such as a request for confetti that also adds a sound effect and downloads an audio file. It looks like initiative, but nobody approved it.",
+  "html": "<strong>Scope creep</strong> (Chapter 13). A change that goes beyond what was asked, such as a request for confetti that also adds a sound effect and downloads an audio file. It looks like initiative, but nobody approved it."
+ },
+ {
+  "id": "w2186",
+  "s": "Compact",
+  "t": "Spot-check, full check (Chapter 18). Two levels of checking. A spot-check checks every name, date, time and number against where it came from; a full check also opens the source, sees the run and tests the awkward case. Below them is a glance, for ideas only you will read; above them, approving the exact action.",
+  "html": "<strong>Spot-check, full check</strong> (Chapter 18). Two levels of checking. A spot-check checks every name, date, time and number against where it came from; a full check also opens the source, sees the run and tests the awkward case. Below them is a glance, for ideas only you will read; above them, approving the exact action."
+ },
+ {
+  "id": "w2187",
+  "s": "Heading 3",
+  "t": "T"
+ },
+ {
+  "id": "w2188",
+  "s": "Compact",
+  "t": "Temperature (Chapter 2). The setting that controls how much randomness goes into choosing the next token. Most chat apps fix it for you.",
+  "html": "<strong>Temperature</strong> (Chapter 2). The setting that controls how much randomness goes into choosing the next token. Most chat apps fix it for you."
+ },
+ {
+  "id": "w2189",
+  "s": "Compact",
+  "t": "Temporary chat, incognito chat (Chapters 5 and 16). A chat that stays out of your history and memory and isn’t used for training. Products name and handle them differently (Appendix A).",
+  "html": "<strong>Temporary chat, incognito chat</strong> (Chapters 5 and 16). A chat that stays out of your history and memory and isn’t used for training. Products name and handle them differently (Appendix A)."
+ },
+ {
+  "id": "w2190",
+  "s": "Compact",
+  "t": "Text layer (Chapter 10). The part of a file a text-extracting app reads. A table or timetable made as a picture may have little or nothing in it.",
+  "html": "<strong>Text layer</strong> (Chapter 10). The part of a file a text-extracting app reads. A table or timetable made as a picture may have little or nothing in it."
+ },
+ {
+  "id": "w2191",
+  "s": "Compact",
+  "t": "Thinking (Chapter 7). A setting, also called reasoning, in which the model spends more effort working through a problem before it answers.",
+  "html": "<strong>Thinking</strong> (Chapter 7). A setting, also called reasoning, in which the model spends more effort working through a problem before it answers."
+ },
+ {
+  "id": "w2192",
+  "s": "Compact",
+  "t": "Token (Chapter 2). A small chunk of text, often a whole common word, sometimes part of an unusual one. A language model reads and writes tokens, predicting one at a time.",
+  "html": "<strong>Token</strong> (Chapter 2). A small chunk of text, often a whole common word, sometimes part of an unusual one. A language model reads and writes tokens, predicting one at a time."
+ },
+ {
+  "id": "w2193",
+  "s": "Compact",
+  "t": "Tokenizer (Chapter 2). The fixed vocabulary an app uses to cut text into tokens before the model sees it.",
+  "html": "<strong>Tokenizer</strong> (Chapter 2). The fixed vocabulary an app uses to cut text into tokens before the model sees it."
+ },
+ {
+  "id": "w2194",
+  "s": "Compact",
+  "t": "Training (Appendix B). Adjusting a model’s settings until its predictions are good.",
+  "html": "<strong>Training</strong> (Appendix B). Adjusting a model’s settings until its predictions are good."
+ },
+ {
+  "id": "w2195",
+  "s": "Heading 3",
+  "t": "U"
+ },
+ {
+  "id": "w2196",
+  "s": "Compact",
+  "t": "Universal approximation theorem (Appendix B). The result that a large enough network with bends in it can approximate virtually any continuous function.",
+  "html": "<strong>Universal approximation theorem</strong> (Appendix B). The result that a large enough network with bends in it can approximate virtually any continuous function."
+ },
+ {
+  "id": "w2197",
+  "s": "Heading 3",
+  "t": "W"
+ },
+ {
+  "id": "w2198",
+  "s": "Compact",
+  "t": "Web search (Chapter 8). A tool that lets the assistant fetch material from the web and put it into the context window for one answer. You still open the source it cites and say precisely what it establishes.",
+  "html": "<strong>Web search</strong> (Chapter 8). A tool that lets the assistant fetch material from the web and put it into the context window for one answer. You still open the source it cites and say precisely what it establishes."
+ },
+ {
+  "id": "w2199",
+  "s": "Compact",
+  "t": "Workflow (Chapter 17). Any sequence of steps that turns inputs into a result, with set points where someone checks. A workflow’s steps can be fixed in advance; an agent chooses its own.",
+  "html": "<strong>Workflow</strong> (Chapter 17). Any sequence of steps that turns inputs into a result, with set points where someone checks. A workflow’s steps can be fixed in advance; an agent chooses its own."
+ }
+]

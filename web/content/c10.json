@@ -1,0 +1,526 @@
+[
+ {
+  "id": "w934",
+  "s": "Heading 1",
+  "t": "Chapter 10 · Reading documents"
+ },
+ {
+  "id": "w935",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w936",
+  "s": "Compact",
+  "t": "Give the assistant the same dated file everyone else reads, and ask for the file, page, heading and evidence you want back."
+ },
+ {
+  "id": "w937",
+  "s": "Compact",
+  "t": "Notice when an app has read a file badly, for example only its text layer, and fix it with a crop or screenshot."
+ },
+ {
+  "id": "w938",
+  "s": "Compact",
+  "t": "Test a summary against the author’s own words and numbers, and label which parts came from the author and which from the reader."
+ },
+ {
+  "id": "w939",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w940",
+  "s": "Panel Idea",
+  "t": "A website can change tomorrow; a dated file can’t. When the question is “what did this document actually say?”, attach the document and ask the assistant to take you to the passage. Apps read files in different ways: they extract the text, look at images of the pages, or fetch only the passages they judge relevant. What comes apart is predictable: tables, labels on diagrams, footnotes and the symbols that link them. So ask for evidence you can find on the page, give the assistant permission to say it can’t read something, and check any summary against the author’s own wording before you repeat it.",
+  "html": "A website can change tomorrow; a dated file can’t. When the question is <em>“</em><em>what did this document actually say?</em><em>”</em>, attach the document and ask the assistant to <strong>take you to the passage</strong>. Apps read files in different ways: they extract the text, look at images of the pages, or fetch only the passages they judge relevant. What comes apart is predictable: tables, labels on diagrams, footnotes and the symbols that link them. So ask for evidence you can find on the page, give the assistant permission to say it can’t read something, and check any summary against the author’s own wording before you repeat it."
+ },
+ {
+  "id": "w941",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w942",
+  "s": "Heading 3",
+  "t": "Give the assistant the same page as everyone else"
+ },
+ {
+  "id": "w943",
+  "s": "First Paragraph",
+  "t": "In Chapter 8 the three adults wanted today’s timetable. Now imagine an auditor asks a different question: “What did the timetable effective 29 November actually say?” The operator’s web page may have changed by then. The dated PDF of that timetable won’t. If everyone, the assistant included, reads the same file, everyone can point to the same row.",
+  "html": "In Chapter 8 the three adults wanted <em>today’s</em> timetable. Now imagine an auditor asks a different question: <em>“</em><em>What did the timetable effective 29 November actually say?</em><em>”</em> The operator’s web page may have changed by then. The dated PDF of that timetable won’t. If everyone, the assistant included, reads the same file, everyone can point to the same row."
+ },
+ {
+  "id": "w944",
+  "s": "Body Text",
+  "t": "So attach the file directly to the chat, and keep the original open beside the answer."
+ },
+ {
+  "id": "w945",
+  "s": "Heading 3",
+  "t": "How an app reads an attached file"
+ },
+ {
+  "id": "w946",
+  "s": "First Paragraph",
+  "t": "There are three broad ways an app can read what you attach (Figure 10.1):"
+ },
+ {
+  "id": "w947",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-10-1",
+  "w": 1300,
+  "h": 750,
+  "cap": "Figure 10.1 · Three ways an app may read a file, and what tends to come apart."
+ },
+ {
+  "id": "w948",
+  "s": "Image Caption",
+  "t": "Figure 10.1 · Three ways an app may read a file, and what tends to come apart."
+ },
+ {
+  "id": "w949",
+  "s": "Compact",
+  "t": "Extract the text. Fast and cheap, but layout is lost. A table becomes a stream of numbers, and a footnote mark may end up far from the row it belongs to.",
+  "html": "<strong>Extract the text.</strong> Fast and cheap, but layout is lost. A table becomes a stream of numbers, and a footnote mark may end up far from the row it belongs to."
+ },
+ {
+  "id": "w950",
+  "s": "Compact",
+  "t": "Look at the page images. Slower, but the model sees the page roughly as you do: tables, symbols, figures and where things sit.",
+  "html": "<strong>Look at the page images.</strong> Slower, but the model sees the page roughly as you do: tables, symbols, figures and where things sit."
+ },
+ {
+  "id": "w951",
+  "s": "Compact",
+  "t": "Retrieve selected passages. For long files, the app searches the document and passes the model only the parts it judges relevant. Anything it didn’t judge relevant, the model never sees.",
+  "html": "<strong>Retrieve selected passages.</strong> For long files, the app searches the document and passes the model only the parts it judges relevant. Anything it didn’t judge relevant, the model never sees."
+ },
+ {
+  "id": "w952",
+  "s": "First Paragraph",
+  "t": "Which one happens depends on the app, the plan and the file. As of mid-December 2026, Claude analyses both the text and the visuals in PDFs of up to 100 pages, and reads only the text of PDFs from 101 to 1,000 pages. OpenAI lists visual reading of PDFs for ChatGPT Enterprise only; on other plans, if a figure or table matters, attach a screenshot of the page as an image as well. Gemini Notebook (called NotebookLM until July 2026) links each citation to the passage it came from, so you can jump to it. Appendix A keeps these details current."
+ },
+ {
+  "id": "w953",
+  "s": "Heading 3",
+  "t": "When the picture holds the answer"
+ },
+ {
+  "id": "w954",
+  "s": "First Paragraph",
+  "t": "According to notes recorded on 3 December 2026, the Batamfast timetable PDF is a single page made in a graphic-design tool, and the departure times are part of the picture. Its text layer, the part a text-extracting app reads, contains the title, the date and the legend. It does not contain a single departure time (Figure 10.2).",
+  "html": "According to notes recorded on 3 December 2026, the Batamfast timetable PDF is a single page made in a graphic-design tool, and the departure times are part of the picture. Its <strong>text layer</strong>, the part a text-extracting app reads, contains the title, the date and the legend. It does not contain a single departure time (Figure 10.2)."
+ },
+ {
+  "id": "w955",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-10-2",
+  "w": 1300,
+  "h": 690,
+  "cap": "Figure 10.2 · The same file, read two ways. A text-only reading can describe the legend confidently and know nothing about the sailings."
+ },
+ {
+  "id": "w956",
+  "s": "Image Caption",
+  "t": "Figure 10.2 · The same file, read two ways. A text-only reading can describe the legend confidently and know nothing about the sailings."
+ },
+ {
+  "id": "w957",
+  "s": "Body Text",
+  "t": "An app that reads only text could answer questions about the legend fluently and still know nothing about the ferries. How can you tell which reading you got? Ask for something only the picture contains, such as one specific departure time, and check it against the page.",
+  "html": "An app that reads only text could answer questions about the legend fluently and still know nothing about the ferries. How can you tell which reading you got? <strong>Ask for something only the picture contains</strong>, such as one specific departure time, and check it against the page."
+ },
+ {
+  "id": "w958",
+  "s": "Body Text",
+  "t": "Whatever app you use, make the request precise: the file, the page, the heading, and the evidence you want back.",
+  "html": "Whatever app you use, make the request precise: <strong>the file, the page, the heading, and the evidence you want back.</strong>"
+ },
+ {
+  "id": "w959",
+  "s": "Heading 3",
+  "t": "Read a long text closely: the nail maker"
+ },
+ {
+  "id": "w960",
+  "s": "First Paragraph",
+  "t": "Karpathy also used an assistant to read a classic: Adam Smith’s The Wealth of Nations (1776). Long, written in older English, and full of the author’s own numbers, it is a good place to practise, because you can test a summary precisely.",
+  "html": "Karpathy also used an assistant to read a classic: Adam Smith’s <em>The Wealth of Nations</em> (1776). Long, written in older English, and full of the author’s own numbers, it is a good place to practise, because you can test a summary precisely."
+ },
+ {
+  "id": "w961",
+  "s": "Body Text",
+  "t": "In Book I, Chapter III, “That the Division of Labour is Limited by the Extent of the Market”, Smith imagines a nail maker in a remote part of the Scottish Highlands:",
+  "html": "In Book I, Chapter III, <em>“</em><em>That the Division of Labour is Limited by the Extent of the Market</em><em>”</em>, Smith imagines a nail maker in a remote part of the Scottish Highlands:"
+ },
+ {
+  "id": "w962",
+  "s": "Block Text",
+  "t": "“Such a workman at the rate of a thousand nails a day, and three hundred working days in the year, will make three hundred thousand nails in the year. But in such a situation it would be impossible to dispose of one thousand, that is, of one day’s work in the year.”",
+  "html": "<em>“</em><em>Such a workman at the rate of a thousand nails a day, and three hundred working days in the year, will make three hundred thousand nails in the year. But in such a situation it would be impossible to dispose of one thousand, that is, of one day’s work in the year.</em><em>”</em>"
+ },
+ {
+  "id": "w963",
+  "s": "First Paragraph",
+  "t": "Two numbers, and they mean very different things (Figure 10.3). 300,000 is what he could make in a year: 1,000 a day × 300 days. 1,000 is the most he could sell locally in a year, and Smith says even that would be impossible. It is an upper bound in an illustration, not a record of sales.",
+  "html": "Two numbers, and they mean very different things (Figure 10.3). <strong>300,000</strong> is what he <em>could make</em> in a year: 1,000 a day × 300 days. <strong>1,000</strong> is the most he could <em>sell</em> locally in a year, and Smith says even that would be impossible. It is an upper bound in an illustration, not a record of sales."
+ },
+ {
+  "id": "w964",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-10-3",
+  "w": 1300,
+  "h": 660,
+  "cap": "Figure 10.3 · Smith’s own numbers. A summary that says “he sold 1,000 nails” has invented a sales record."
+ },
+ {
+  "id": "w965",
+  "s": "Image Caption",
+  "t": "Figure 10.3 · Smith’s own numbers. A summary that says “he sold 1,000 nails” has invented a sales record."
+ },
+ {
+  "id": "w966",
+  "s": "Body Text",
+  "t": "This slip is easy to make. When we checked the passage for this book, the summarising tool we used reported that the nail maker’s sales “would be about 1,000 nails a year”. Smith says the opposite: not even that many. Smith’s point is that when the market is small, it can’t keep a full-time specialist busy, so in remote places one person has to do several kinds of work.",
+  "html": "This slip is easy to make. When we checked the passage for this book, the summarising tool we used reported that the nail maker’s sales “would be about 1,000 nails a year”. Smith says the opposite: not even that many. Smith’s point is that <strong>when the market is small, it can’t keep a full-time specialist busy</strong>, so in remote places one person has to do several kinds of work."
+ },
+ {
+  "id": "w967",
+  "s": "Heading 3",
+  "t": "Mark what is yours"
+ },
+ {
+  "id": "w968",
+  "s": "First Paragraph",
+  "t": "Analogies help ideas stick, and assistants are good at producing them. Try this one: why might a large engineering organisation employ a full-time specialist in one kind of SAP system migration, while a small consultancy asks one engineer to cover several systems?",
+  "html": "Analogies help ideas stick, and assistants are good at producing them. Try this one: <em>why might a large engineering organisation employ a full-time specialist in one kind of SAP system migration, while a small consultancy asks one engineer to cover several systems?</em>"
+ },
+ {
+  "id": "w969",
+  "s": "Body Text",
+  "t": "It is a fair modern echo of Smith. But Smith never mentioned software. When you explain an author’s idea with your own example, label which part is whose:",
+  "html": "It is a fair modern echo of Smith. But Smith never mentioned software. When you explain an author’s idea with your own example, <strong>label which part is whose</strong>:"
+ },
+ {
+  "id": "wt6",
+  "s": "table",
+  "t": "[[\"From Smith\", \"From the modern reader\"], [\"The size of the market limits how far work can be divided.\", \"The SAP migration example, and anything else we added.\"], [\"Book I, Chapter III: the nail maker in the Highlands.\", \"A large organisation can keep a specialist busy; a small consultancy can\\u2019t.\"]]",
+  "data": [
+   [
+    "From Smith",
+    "From the modern reader"
+   ],
+   [
+    "The size of the market limits how far work can be divided.",
+    "The SAP migration example, and anything else we added."
+   ],
+   [
+    "Book I, Chapter III: the nail maker in the Highlands.",
+    "A large organisation can keep a specialist busy; a small consultancy can’t."
+   ]
+  ]
+ },
+ {
+  "id": "w970",
+  "s": "Body Text",
+  "t": "Ask the assistant to do the same: “Label any modern analogy you add.” Then point to the sentence in the text that supports the connection.",
+  "html": "Ask the assistant to do the same: <em>“</em><em>Label any modern analogy you add.</em><em>”</em> Then point to the sentence in the text that supports the connection."
+ },
+ {
+  "id": "w971",
+  "s": "Heading 3",
+  "t": "A paper outside your field"
+ },
+ {
+  "id": "w972",
+  "s": "First Paragraph",
+  "t": "Karpathy’s habit of reading scientific papers outside his field with an assistant is worth keeping. A summary is a fine first step. A more useful second prompt is:"
+ },
+ {
+  "id": "w973",
+  "s": "Source Code",
+  "t": "Which result is measured directly? Point to the figure, read\nits axes and units, and identify one limitation the authors\nstate."
+ },
+ {
+  "id": "w974",
+  "s": "First Paragraph",
+  "t": "Then turn to that figure and its caption yourself before you accept the interpretation. This is the same check as Chapter 9’s “what did each source measure?”, applied to a single paper."
+ },
+ {
+  "id": "w975",
+  "s": "Heading 3",
+  "t": "Show me where it came from"
+ },
+ {
+  "id": "w976",
+  "s": "First Paragraph",
+  "t": "Part III ends where it began: each kind of question has its own method and its own evidence (Figure 10.4)."
+ },
+ {
+  "id": "w977",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-10-4",
+  "w": 1300,
+  "h": 640,
+  "cap": "Figure 10.4 · Before you accept the answer, ask where it came from. Each method has its own kind of evidence."
+ },
+ {
+  "id": "w978",
+  "s": "Image Caption",
+  "t": "Figure 10.4 · Before you accept the answer, ask where it came from. Each method has its own kind of evidence."
+ },
+ {
+  "id": "w979",
+  "s": "Compact",
+  "t": "A current fact? Open the source (Chapter 8).",
+  "html": "<strong>A current fact?</strong> Open the source (Chapter 8)."
+ },
+ {
+  "id": "w980",
+  "s": "Compact",
+  "t": "A comparison? Show who was considered, and why (Chapter 9).",
+  "html": "<strong>A comparison?</strong> Show who was considered, and why (Chapter 9)."
+ },
+ {
+  "id": "w981",
+  "s": "Compact",
+  "t": "A document? Take me to the passage (this chapter).",
+  "html": "<strong>A document?</strong> Take me to the passage (this chapter)."
+ },
+ {
+  "id": "w982",
+  "s": "Heading 2",
+  "t": "Worked example: which days does the 18:20 sail?"
+ },
+ {
+  "id": "w983",
+  "s": "Panel Example",
+  "t": "The Batamfast timetable PDF has small circled numbers beside some departure times, and a legend elsewhere on the page explains them. Attach the PDF and send:"
+ },
+ {
+  "id": "w984",
+  "s": "Source Code",
+  "t": "Use only the attached PDF. On page 1, find the 18:20 sailing\nfrom Tanah Merah to Batam Center. Which days does this row\napply to? Give the column heading, the symbol beside the time,\nand the meaning of that symbol in the legend. If you cannot\nread the mark, say so. Can this PDF establish that the trip\nactually sailed on a particular date?"
+ },
+ {
+  "id": "w985",
+  "s": "Panel Example",
+  "t": "The prompt asks for three pieces of evidence, the heading, the symbol and the legend entry, and it gives the assistant permission to say it can’t read the mark. Here is the correct reading, as recorded in notes on 3 December 2026 (Figure 10.5):"
+ },
+ {
+  "id": "w986",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-10-5",
+  "w": 1300,
+  "h": 770,
+  "cap": "Figure 10.5 · Row, symbol, legend: three pieces of evidence, and the one thing the file can’t tell you."
+ },
+ {
+  "id": "w987",
+  "s": "Image Caption",
+  "t": "Figure 10.5 · Row, symbol, legend: three pieces of evidence, and the one thing the file can’t tell you."
+ },
+ {
+  "id": "w988",
+  "s": "Panel Example",
+  "t": "The column is Tanah Merah to Batam Center, in Singapore time. The 18:20 entry is marked ⑥ and tagged NEW. The legend gives ⑥ as “Every Sunday only”. So the PDF establishes a scheduled departure on Sundays only. It can’t establish that the boat sailed on any particular Sunday; that needs operational evidence, such as the operator’s records or a ticket.",
+  "html": "The column is <em>Tanah Merah to Batam Center</em>, in Singapore time. The 18:20 entry is marked ⑥ and tagged NEW. The legend gives ⑥ as “Every Sunday only”. So the PDF <strong>establishes a scheduled departure on Sundays only</strong>. It <strong>can’t establish</strong> that the boat sailed on any particular Sunday; that needs operational evidence, such as the operator’s records or a ticket."
+ },
+ {
+  "id": "w989",
+  "s": "Panel Example",
+  "t": "If the assistant misses the mark or reads the wrong one, don’t argue with it. Attach a clear crop of the row and another of the legend, and ask again. Then find both on the original page yourself. (The other marks in the same column: ① marks interlining trips operated by Sindo, and ④ means Thursday to Sunday only.)"
+ },
+ {
+  "id": "w990",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w991",
+  "s": "Panel Try",
+  "t": "How does your app read a PDF? Attach a PDF whose key content is in a figure or a table. Ask for one value that only the picture contains, then check it against the page. If the answer is wrong or vague, try again with a screenshot of the page.",
+  "html": "<strong>How does your app read a PDF?</strong> Attach a PDF whose key content is in a figure or a table. Ask for one value that only the picture contains, then check it against the page. If the answer is wrong or vague, try again with a screenshot of the page."
+ },
+ {
+  "id": "w992",
+  "s": "Panel Try",
+  "t": "Smith, closely. Open Book I, Chapter III of The Wealth of Nations (free online; it has been in the public domain for a long time) and give the assistant the chapter text. Then send:",
+  "html": "<strong>Smith, closely.</strong> Open Book I, Chapter III of <em>The Wealth of Nations</em> (free online; it has been in the public domain for a long time) and give the assistant the chapter text. Then send:"
+ },
+ {
+  "id": "w993",
+  "s": "Source Code",
+  "t": "Use only the supplied chapter. Find the passage about a\nworker who makes nails. How many nails could he make per\nyear, and how many does Smith think he could sell locally?\nShow the arithmetic and give me a short phrase I can locate\non the page. Then explain in plain English why a capable\nworker might still have to do several kinds of work. Label\nany modern analogy you add."
+ },
+ {
+  "id": "w994",
+  "s": "Panel Try",
+  "t": "Check the arithmetic, find the phrase, and see whether the answer treats 1,000 as a limit or as a sale."
+ },
+ {
+  "id": "w995",
+  "s": "Panel Try",
+  "t": "Explain it back. Restate Smith’s point using an example from your own work. Write it in two columns: what Smith says, and what you added.",
+  "html": "<strong>Explain it back.</strong> Restate Smith’s point using an example from your own work. Write it in two columns: what Smith says, and what you added."
+ },
+ {
+  "id": "w996",
+  "s": "Panel Try",
+  "t": "Choose a method. For each question, choose web search, deep research or document analysis, and name one check you would carry out:",
+  "html": "<strong>Choose a method.</strong> For each question, choose web search, deep research or document analysis, and name one check you would carry out:"
+ },
+ {
+  "id": "w997",
+  "s": "Compact",
+  "t": "“A vendor says a product limit changed this morning. What is it now?”",
+  "html": "<em>“</em><em>A vendor says a product limit changed this morning. What is it now?</em><em>”</em>"
+ },
+ {
+  "id": "w998",
+  "s": "Compact",
+  "t": "“Which of four vendors meets our portal’s requirements, and what evidence would change the recommendation?”",
+  "html": "<em>“</em><em>Which of four vendors meets our portal’s requirements, and what evidence would change the recommendation?</em><em>”</em>"
+ },
+ {
+  "id": "w999",
+  "s": "Compact",
+  "t": "“Did the author of this attached report actually say that?”",
+  "html": "<em>“</em><em>Did the author of this attached report actually say that?</em><em>”</em>"
+ },
+ {
+  "id": "w1000",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1001",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1002",
+  "s": "Compact",
+  "t": "Asking about a web page when a dated file exists. The page may have changed; the file is what everyone can point to.",
+  "html": "<strong>Asking about a web page when a dated file exists.</strong> The page may have changed; the file is what everyone can point to."
+ },
+ {
+  "id": "w1003",
+  "s": "Compact",
+  "t": "Assuming the app saw the picture. It may have read only the text layer, or only some passages.",
+  "html": "<strong>Assuming the app saw the picture.</strong> It may have read only the text layer, or only some passages."
+ },
+ {
+  "id": "w1004",
+  "s": "Compact",
+  "t": "Accepting a symbol’s meaning without the legend. Ask for the row, the symbol and the legend entry together.",
+  "html": "<strong>Accepting a symbol’s meaning without the legend.</strong> Ask for the row, the symbol and the legend entry together."
+ },
+ {
+  "id": "w1005",
+  "s": "Compact",
+  "t": "Turning an illustration into a fact. An upper bound, an example or a hypothetical isn’t a record.",
+  "html": "<strong>Turning an illustration into a fact.</strong> An upper bound, an example or a hypothetical isn’t a record."
+ },
+ {
+  "id": "w1006",
+  "s": "Compact",
+  "t": "Blending the author’s claim with the interpretation. Label what the author said, what the assistant added, and what you added.",
+  "html": "<strong>Blending the author’s claim with the interpretation.</strong> Label what the author said, what the assistant added, and what you added."
+ },
+ {
+  "id": "w1007",
+  "s": "Compact",
+  "t": "Accepting a paper’s summary without its figure. Read the axes, the units and the limitation yourself.",
+  "html": "<strong>Accepting a paper’s summary without its figure.</strong> Read the axes, the units and the limitation yourself."
+ },
+ {
+  "id": "w1009",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1010",
+  "s": "Panel Check",
+  "t": "Ask to be taken to the passage: the file, the page and the heading. Then read the words around it yourself.",
+  "html": "<strong>Ask to be taken to the passage: the file, the page and the heading. Then read the words around it yourself.</strong>"
+ },
+ {
+  "id": "w1011",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1012",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1013",
+  "s": "Panel Reflection",
+  "t": "1. Which documents in your work should everyone read from the same dated copy?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Which documents in your work should everyone read from the same dated copy?</strong>"
+ },
+ {
+  "id": "w1018",
+  "s": "Panel Reflection",
+  "t": "2. Where do your documents hide meaning in tables, footnotes or symbols that a text-only reading would lose?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Where do your documents hide meaning in tables, footnotes or symbols that a text-only reading would lose?</strong>"
+ },
+ {
+  "id": "w1023",
+  "s": "Panel Reflection",
+  "t": "3. When you explain someone else’s idea with your own example, how will you show which part is yours?",
+  "html": "<strong>3.</strong><strong> </strong><strong>When you explain someone else’s idea with your own example, how will you show which part is yours?</strong>"
+ },
+ {
+  "id": "w1028",
+  "s": "Panel Reflection",
+  "t": "4. Of the three checks in Part III (open the source, show who was considered, take me to the passage), which will you use most this month, and where?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Of the three checks in Part III (open the source, show who was considered, take me to the passage), which will you use most this month, and where?</strong>"
+ },
+ {
+  "id": "w1033",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1034",
+  "s": "Panel Change",
+  "t": "How each app reads files changes often: page limits, which plans read images inside PDFs, and how passages are retrieved. Gemini Notebook took its new name in July 2026, and features keep arriving. The ferry timetable PDF will be replaced by a newer schedule; keep the dated copy if you want to repeat the exercise. Smith’s numbers will not change."
+ },
+ {
+  "id": "w1035",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1036",
+  "s": "Compact",
+  "t": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776), Book I, Chapter III; Toronto Metropolitan University Pressbooks edition, checked 3 December 2026.",
+  "html": "Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em> (1776), Book I, Chapter III; Toronto Metropolitan University Pressbooks edition, checked 3 December 2026."
+ },
+ {
+  "id": "w1037",
+  "s": "Compact",
+  "t": "Batamfast, “Daily Ferry Schedule, with effect from 29 Nov 2026” (PDF), checked 12 December 2026."
+ },
+ {
+  "id": "w1038",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for reading books and papers with an assistant."
+ },
+ {
+  "id": "w1039",
+  "s": "Compact",
+  "t": "Claude Help Center, “Upload files to Claude”; OpenAI Help Center, “Visual Retrieval with PDFs FAQ”; Google, “NotebookLM is now Gemini Notebook” (16 July 2026), and Gemini Notebook Help, “Use chat in Gemini Notebook”; all checked 12 December 2026."
+ }
+]

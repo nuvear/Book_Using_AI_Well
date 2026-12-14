@@ -1,0 +1,480 @@
+[
+ {
+  "id": "w401",
+  "s": "Heading 1",
+  "t": "Chapter 5 · Asking well"
+ },
+ {
+  "id": "w402",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w403",
+  "s": "Compact",
+  "t": "Turn a vague request into a clear task, using a five-part pattern (CRAFT) as a checklist."
+ },
+ {
+  "id": "w404",
+  "s": "Compact",
+  "t": "Use three follow-up moves to improve an answer instead of starting again."
+ },
+ {
+  "id": "w405",
+  "s": "Compact",
+  "t": "Apply three rules about what never to paste, what to check, and who is responsible for the result."
+ },
+ {
+  "id": "w406",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w407",
+  "s": "Panel Idea",
+  "t": "Chapters 2 to 4 explain why the model only knows what is in front of it. This chapter is the practical side of that: a clear task, with the context the model can’t guess. A request such as “write an email about the meeting” forces the model to invent the audience, the purpose, the facts and the tone; it will fill each gap with the most typical choice, which is rarely yours. Spelling out the context, the role, the ask, the format and the tone takes a minute and usually saves several rounds of correction. Good prompting does not make the model know more; it makes it guess less. And however good the prompt, the result still needs checking by someone who will answer for it.",
+  "html": "Chapters 2 to 4 explain why the model only knows what is in front of it. This chapter is the practical side of that: <strong>a clear task, with the context the model can’t guess</strong>. A request such as “write an email about the meeting” forces the model to invent the audience, the purpose, the facts and the tone; it will fill each gap with the most typical choice, which is rarely yours. Spelling out the context, the role, the ask, the format and the tone takes a minute and usually saves several rounds of correction. Good prompting does not make the model know more; it makes it guess less. And however good the prompt, the result still needs checking by someone who will answer for it."
+ },
+ {
+  "id": "w408",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w409",
+  "s": "Heading 3",
+  "t": "Why vague requests get generic answers"
+ },
+ {
+  "id": "w410",
+  "s": "First Paragraph",
+  "t": "The model writes the most likely continuation of what is in the window (Chapter 2). If the window says only “Write an email about the meeting”, the most likely email is a bland, all-purpose one: a meeting happened, thanks for attending, next steps to follow. Every detail you didn’t give, the model supplies from what is typical. Some of those guesses will be wrong, and they will be written as confidently as the parts you did give."
+ },
+ {
+  "id": "w411",
+  "s": "Body Text",
+  "t": "So the useful question before you send a request is: what would a capable new colleague need to know to do this well on the first try? Whatever you would tell that person, tell the model.",
+  "html": "So the useful question before you send a request is: <strong>what would a capable new colleague need to know to do this well on the first try?</strong> Whatever you would tell that person, tell the model."
+ },
+ {
+  "id": "w412",
+  "s": "Heading 3",
+  "t": "A five-part checklist: CRAFT"
+ },
+ {
+  "id": "w413",
+  "s": "First Paragraph",
+  "t": "CRAFT is one easy-to-remember pattern (Figure 5.1). It isn’t the only one, and you don’t need every part every time; treat it as a checklist, not a form."
+ },
+ {
+  "id": "w414",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-5-1",
+  "w": 1300,
+  "h": 570,
+  "cap": "Figure 5.1 · CRAFT: Context, Role, Ask, Format, Tone. A checklist for a clear request."
+ },
+ {
+  "id": "w415",
+  "s": "Image Caption",
+  "t": "Figure 5.1 · CRAFT: Context, Role, Ask, Format, Tone. A checklist for a clear request."
+ },
+ {
+  "id": "w416",
+  "s": "Body Text",
+  "t": "Context and Ask do most of the work. Role is useful when a particular viewpoint changes what counts as a good answer (an auditor and a marketer read the same report differently). Format and Tone save editing time."
+ },
+ {
+  "id": "w417",
+  "s": "Body Text",
+  "t": "Two more parts are worth adding when the task matters:"
+ },
+ {
+  "id": "w418",
+  "s": "Compact",
+  "t": "What good looks like. Finish the sentence “A good answer to this must…”: include every action with an owner, fit on one screen, not promise a date we haven’t agreed. Chapter 6 uses the same sentence to choose a model.",
+  "html": "<strong>What good looks like.</strong> Finish the sentence “A good answer to this must…”: <em>include every action with an owner</em>, <em>fit on one screen</em>, <em>not promise a date we haven’t agreed</em>. Chapter 6 uses the same sentence to choose a model."
+ },
+ {
+  "id": "w419",
+  "s": "Compact",
+  "t": "An example. If you have a past email, report or template you liked, paste it and say “in this style”. One good example often does more than a paragraph of description (Chapter 16 builds on this).",
+  "html": "<strong>An example.</strong> If you have a past email, report or template you liked, paste it and say “in this style”. One good example often does more than a paragraph of description (Chapter 16 builds on this)."
+ },
+ {
+  "id": "w420",
+  "s": "Heading 3",
+  "t": "The same request, weak and strong"
+ },
+ {
+  "id": "w421",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-5-2",
+  "w": 1300,
+  "h": 830,
+  "cap": "Figure 5.2 · The same request, weak and strong. Each coloured part of the strong version answers one of the model’s guesses."
+ },
+ {
+  "id": "w422",
+  "s": "Image Caption",
+  "t": "Figure 5.2 · The same request, weak and strong. Each coloured part of the strong version answers one of the model’s guesses."
+ },
+ {
+  "id": "w423",
+  "s": "Body Text",
+  "t": "To copy the strong version:"
+ },
+ {
+  "id": "w424",
+  "s": "Block Text",
+  "t": "You are an experienced project coordinator. I lead a small team at an engineering firm. Yesterday we agreed to move our product launch from 15 January to 29 January because a supplier is late. Write an email to the wider team explaining the change and what it means for them. Keep it under 150 words, with a three-bullet “What this means for you” section. Calm and positive, no blame."
+ },
+ {
+  "id": "w425",
+  "s": "First Paragraph",
+  "t": "The strong version takes about 40 seconds longer to write. It removes every guess the model would otherwise make about the audience, the dates, the reason, the length and the tone. Run the same strong prompt in two different assistants and you will usually get different wording but similar quality: a good request often matters as much as the choice of tool."
+ },
+ {
+  "id": "w426",
+  "s": "Heading 3",
+  "t": "Keep the conversation going: three follow-up moves"
+ },
+ {
+  "id": "w427",
+  "s": "First Paragraph",
+  "t": "The first answer is a draft. Three follow-ups improve most drafts faster than rewriting the prompt from scratch (Figure 5.3). Refine makes small, specific changes. Interview me is the best move when you aren’t sure what context to give: let the model tell you what it is missing, then answer its questions. Show your assumptions surfaces the guesses so you can correct them, and it is a quick first step in checking.",
+  "html": "The first answer is a draft. Three follow-ups improve most drafts faster than rewriting the prompt from scratch (Figure 5.3). <strong>Refine</strong> makes small, specific changes. <strong>Interview me</strong> is the best move when you aren’t sure what context to give: let the model tell you what it is missing, then answer its questions. <strong>Show your assumptions</strong> surfaces the guesses so you can correct them, and it is a quick first step in checking."
+ },
+ {
+  "id": "w428",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-5-3",
+  "w": 1300,
+  "h": 580,
+  "cap": "Figure 5.3 · Three follow-up moves, and when to use each."
+ },
+ {
+  "id": "w429",
+  "s": "Image Caption",
+  "t": "Figure 5.3 · Three follow-up moves, and when to use each."
+ },
+ {
+  "id": "w430",
+  "s": "Body Text",
+  "t": "If a chat has gone badly wrong, don’t pile corrections on top. Edit your original request, or start a new chat with a better one (Chapter 4)."
+ },
+ {
+  "id": "w431",
+  "s": "Heading 3",
+  "t": "What prompting can’t fix"
+ },
+ {
+  "id": "w432",
+  "s": "First Paragraph",
+  "t": "A better prompt makes the model use what it has more effectively. It does not give the model facts it doesn’t have. If the answer depends on today’s price, a document you haven’t shared, or a calculation that must be exact, no wording will make recall reliable. You need to supply the source (Chapters 4 and 10), let the app search (Chapter 8), or let it run code (Chapter 11). Asking a model to “be accurate” or “double-check” does not, by itself, make it check anything (Chapter 7 looks at this closely)."
+ },
+ {
+  "id": "w433",
+  "s": "Heading 3",
+  "t": "Three rules for using AI safely"
+ },
+ {
+  "id": "w434",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-5-4",
+  "w": 1300,
+  "h": 630,
+  "cap": "Figure 5.4 · Three rules for using AI safely. The paragraphs that follow explain each."
+ },
+ {
+  "id": "w435",
+  "s": "Image Caption",
+  "t": "Figure 5.4 · Three rules for using AI safely. The paragraphs that follow explain each."
+ },
+ {
+  "id": "w436",
+  "s": "Body Text",
+  "t": "1. Don’t paste what you wouldn’t post. Treat anything you type, paste or upload into a chat as leaving your control. Never include:",
+  "html": "<strong>1. Don’t paste what you wouldn’t post.</strong> Treat anything you type, paste or upload into a chat as leaving your control. Never include:"
+ },
+ {
+  "id": "w437",
+  "s": "Compact",
+  "t": "national identity numbers (NRIC in Singapore), passport numbers, passwords or one-time codes;"
+ },
+ {
+  "id": "w438",
+  "s": "Compact",
+  "t": "bank, card or account details;"
+ },
+ {
+  "id": "w439",
+  "s": "Compact",
+  "t": "medical details about yourself or others;"
+ },
+ {
+  "id": "w440",
+  "s": "Compact",
+  "t": "client data, personal data about colleagues, or confidential company documents."
+ },
+ {
+  "id": "w441",
+  "s": "First Paragraph",
+  "t": "Follow your employer’s AI policy first: many organisations allow only an approved, company-managed version of an assistant, whose data terms differ from the free consumer version. When you need help with a sensitive situation, anonymise it: “Client X”, “Person A”, round numbers, no names."
+ },
+ {
+  "id": "w442",
+  "s": "Body Text",
+  "t": "Consumer apps also have privacy settings: whether your chats may be used to improve the provider’s models, and a temporary or incognito mode for chats that shouldn’t be saved to your history. Learn where these are in the app you use. Their names and defaults change, so Appendix A lists them as of mid-December 2026."
+ },
+ {
+  "id": "w443",
+  "s": "Body Text",
+  "t": "2. Check what matters. Facts, numbers, names, dates, quotations, legal or policy points, prices and references: verify each one that matters against a source you trust before you use it. A good first step is to ask the model: “What in your answer should I double-check, and how?” Then actually check at least one item yourself. The model’s list of what to check is useful; its assurance that it has checked is not.",
+  "html": "<strong>2. Check what matters.</strong> Facts, numbers, names, dates, quotations, legal or policy points, prices and references: verify each one that matters against a source you trust before you use it. A good first step is to ask the model: “What in your answer should I double-check, and how?” Then actually check at least one item yourself. The model’s list of what to check is useful; its assurance that it has checked is not."
+ },
+ {
+  "id": "w444",
+  "s": "Body Text",
+  "t": "3. Do it your way. AI drafts; you decide. Edit the output into your own voice, remove anything you can’t stand behind, and take responsibility for what you send. A message that goes out under your name is your message, whoever drafted it. This matters for trust, and it matters because an assistant’s typical phrasing is recognisable: readers notice when a message doesn’t sound like you.",
+  "html": "<strong>3. Do it your way.</strong> AI drafts; you decide. Edit the output into your own voice, remove anything you can’t stand behind, and take responsibility for what you send. A message that goes out under your name is your message, whoever drafted it. This matters for trust, and it matters because an assistant’s typical phrasing is recognisable: readers notice when a message doesn’t sound like you."
+ },
+ {
+  "id": "w445",
+  "s": "Heading 2",
+  "t": "Worked example: messy notes to a clear email"
+ },
+ {
+  "id": "w446",
+  "s": "Panel Example",
+  "t": "The secretary of a fictional alumni association’s dinner committee has these notes from a meeting:"
+ },
+ {
+  "id": "w447",
+  "s": "Block Text",
+  "t": "Alumni assoc annual dinner cttee mtg 20 Nov. present: Kumar, Priya, Wei Ling, Ahmed, Daniel (online). venue - 2 quotes, hotel A $95/pax, hotel B $82/pax but smaller hall (max 180). last yr 210 came. Priya to ask hotel B if can extend. budget from exco $15k?? to confirm. Wei Ling - sponsors, 2 confirmed (approx $3k), chasing 3 more. date - either 14 or 21 Mar, Ahmed prefers 21 bcos 14th clashes with a trade fair. need guest speaker - ideas: past president, a startup founder alumni? Kumar to shortlist. ticket price not decided, last yr $60 members. need volunteer list. next mtg early Dec"
+ },
+ {
+  "id": "w448",
+  "s": "Panel Example",
+  "t": "Prompt 1 (CRAFT):",
+  "html": "<strong>Prompt 1 (CRAFT):</strong>"
+ },
+ {
+  "id": "w449",
+  "s": "Block Text",
+  "t": "I’m the secretary of an alumni dinner committee (Context, Role). Turn these notes into (1) a short follow-up email to the committee and (2) a table of action items with columns for task, owner and due date, marking anything that has no owner or no date (Ask, Format). Friendly and concise (Tone). Notes: [paste the notes]",
+  "html": "I’m the secretary of an alumni dinner committee <em>(Context, Role)</em>. Turn these notes into (1) a short follow-up email to the committee and (2) a table of action items with columns for task, owner and due date, marking anything that has no owner or no date <em>(Ask, Format)</em>. Friendly and concise <em>(Tone)</em>. Notes: [paste the notes]"
+ },
+ {
+  "id": "w450",
+  "s": "Panel Example",
+  "t": "Prompt 2 (refine):",
+  "html": "<strong>Prompt 2 (refine):</strong>"
+ },
+ {
+  "id": "w451",
+  "s": "Block Text",
+  "t": "Make the email suitable for a WhatsApp group, under 80 words."
+ },
+ {
+  "id": "w452",
+  "s": "Panel Example",
+  "t": "Prompt 3 (show the gaps):",
+  "html": "<strong>Prompt 3 (show the gaps):</strong>"
+ },
+ {
+  "id": "w453",
+  "s": "Block Text",
+  "t": "Which items have no owner or no date? List them as questions I should raise at the next meeting."
+ },
+ {
+  "id": "w454",
+  "s": "Panel Example",
+  "t": "What to check before sending. The assistant will usually do this well. Still, read the action table against the notes line by line:",
+  "html": "<strong>What to check before sending.</strong> The assistant will usually do this well. Still, read the action table against the notes line by line:"
+ },
+ {
+  "id": "w455",
+  "s": "Compact",
+  "t": "Did it invent a due date or an owner the notes don’t contain? (The notes give no dates for any action.)"
+ },
+ {
+  "id": "w456",
+  "s": "Compact",
+  "t": "Did it keep the uncertainty in “budget $15k??” or turn it into a confirmed figure?"
+ },
+ {
+  "id": "w457",
+  "s": "Compact",
+  "t": "Did it carry over both hall capacities correctly (hotel B holds 180; 210 attended last year), which is the real reason Priya’s follow-up matters?"
+ },
+ {
+  "id": "w458",
+  "s": "Compact",
+  "t": "Are the hotel prices per person, as in the notes?"
+ },
+ {
+  "id": "w459",
+  "s": "Panel Example",
+  "t": "Three prompts and two minutes of checking can replace a much longer job. The checking is not optional; it is part of the two minutes."
+ },
+ {
+  "id": "w460",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w461",
+  "s": "Compact",
+  "t": "Prompt makeover. Pick one weak request and rewrite it with CRAFT. Run both versions and compare.",
+  "html": "<strong>Prompt makeover.</strong> Pick one weak request and rewrite it with CRAFT. Run both versions and compare."
+ },
+ {
+  "id": "w462",
+  "s": "Compact",
+  "t": "“Help me with my presentation.”"
+ },
+ {
+  "id": "w463",
+  "s": "Compact",
+  "t": "“Write a LinkedIn post.”"
+ },
+ {
+  "id": "w464",
+  "s": "Compact",
+  "t": "“Plan a trip to Japan.”"
+ },
+ {
+  "id": "w465",
+  "s": "Compact",
+  "t": "“Explain inflation.”"
+ },
+ {
+  "id": "w466",
+  "s": "Compact",
+  "t": "Interview me. Take a real task from your work (non-confidential). Ask the assistant to interview you with three questions first, then do the task. What did its questions reveal that you would have left out?",
+  "html": "<strong>Interview me.</strong> Take a real task from your work (non-confidential). Ask the assistant to interview you with three questions first, then do the task. What did its questions reveal that you would have left out?"
+ },
+ {
+  "id": "w467",
+  "s": "Compact",
+  "t": "Spot the invention. Ask an assistant, with web search switched off, for three published research papers on a narrow topic you know, with authors, year and DOI. Look up one DOI. Does the paper exist, and does it say what the assistant claimed?",
+  "html": "<strong>Spot the invention.</strong> Ask an assistant, with web search switched off, for three published research papers on a narrow topic you know, with authors, year and DOI. Look up one DOI. Does the paper exist, and does it say what the assistant claimed?"
+ },
+ {
+  "id": "w468",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w469",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w470",
+  "s": "Compact",
+  "t": "Leaving out the context you take for granted: your role, the audience, the constraint everyone at work knows about.",
+  "html": "<strong>Leaving out the context you take for granted:</strong> your role, the audience, the constraint everyone at work knows about."
+ },
+ {
+  "id": "w471",
+  "s": "Compact",
+  "t": "Asking for everything at once. Two or three focused requests usually beat one long one.",
+  "html": "<strong>Asking for everything at once.</strong> Two or three focused requests usually beat one long one."
+ },
+ {
+  "id": "w472",
+  "s": "Compact",
+  "t": "Accepting the first draft. Use the follow-up moves; they are quicker than editing by hand.",
+  "html": "<strong>Accepting the first draft.</strong> Use the follow-up moves; they are quicker than editing by hand."
+ },
+ {
+  "id": "w473",
+  "s": "Compact",
+  "t": "Thinking a good prompt makes facts reliable. It improves the writing, not the knowledge.",
+  "html": "<strong>Thinking a good prompt makes facts reliable.</strong> It improves the writing, not the knowledge."
+ },
+ {
+  "id": "w474",
+  "s": "Compact",
+  "t": "Pasting first, thinking later. Decide what may leave your control before you paste.",
+  "html": "<strong>Pasting first, thinking later.</strong> Decide what may leave your control before you paste."
+ },
+ {
+  "id": "w476",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w477",
+  "s": "Panel Check",
+  "t": "Before you send or use anything an assistant drafted, ask: what in this did I not tell it? Every such detail is a guess. Check it, or cut it.",
+  "html": "Before you send or use anything an assistant drafted, ask: <strong>what in this did I not tell it?</strong> Every such detail is a guess. Check it, or cut it."
+ },
+ {
+  "id": "w478",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w479",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w480",
+  "s": "Panel Reflection",
+  "t": "1. Rewrite one request you sent an assistant this week using CRAFT. What did you add that was missing?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Rewrite one request you sent an assistant this week using CRAFT. What did you add that was missing?</strong>"
+ },
+ {
+  "id": "w485",
+  "s": "Panel Reflection",
+  "t": "2. Which follow-up move will you try first (refine, interview me, or show your assumptions), and on which task?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Which follow-up move will you try first (refine, interview me, or show your assumptions), and on which task?</strong>"
+ },
+ {
+  "id": "w490",
+  "s": "Panel Reflection",
+  "t": "3. What information in your job must never go into a chat? Where is your employer’s AI policy?",
+  "html": "<strong>3.</strong><strong> </strong><strong>What information in your job must never go into a chat? Where is your employer’s AI policy?</strong>"
+ },
+ {
+  "id": "w495",
+  "s": "Panel Reflection",
+  "t": "4. What makes a message sound like you? Name two phrases you would remove from an AI draft.",
+  "html": "<strong>4.</strong><strong> </strong><strong>What makes a message sound like you? Name two phrases you would remove from an AI draft.</strong>"
+ },
+ {
+  "id": "w500",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w501",
+  "s": "Panel Change",
+  "t": "Prompt patterns change slowly; the advice in this chapter applied to the first chat assistants and still applies. Privacy settings, temporary-chat features and the data terms of consumer and company plans change more often: see Appendix A for the position as of mid-December 2026, and your employer’s policy for what applies to you."
+ },
+ {
+  "id": "w502",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w503",
+  "s": "Compact",
+  "t": "The author’s training material plan (unpublished), for the CRAFT pattern, follow-up moves, sample notes and safety rules."
+ },
+ {
+  "id": "w504",
+  "s": "Compact",
+  "t": "The major providers publish prompting guides (OpenAI, Anthropic, Google); Appendix F lists current links."
+ }
+]

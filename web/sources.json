@@ -1,0 +1,392 @@
+{
+ "f12-1": {
+  "locator": "Help Center, “What are tokens and how to count them?”",
+  "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-2": {
+  "locator": "OpenAI developer docs, “Models”; Help Center, “GPT-6 and other models in ChatGPT”",
+  "url": "https://developers.openai.com/api/docs/models",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-3": {
+  "locator": "ChatGPT pricing page",
+  "url": "https://chatgpt.com/pricing",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-4": {
+  "locator": "Help Center, “Why does ChatGPT say ‘Context window full’ or ‘Chat memory full’?”",
+  "url": "https://help.openai.com/en/articles/20001639-why-does-chatgpt-say-context-window-full-or-chat-memory-full",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-5": {
+  "locator": "Help Center, “Data controls in ChatGPT”; “Temporary chat FAQ”",
+  "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-6": {
+  "locator": "Help Center, “Choosing a model in ChatGPT” (formerly “GPT-6 and other models in ChatGPT”); ChatGPT release notes",
+  "url": "https://help.openai.com/en/articles/20001354",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-7": {
+  "locator": "Same pages",
+  "url": "https://help.openai.com/en/articles/20001354",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-8": {
+  "locator": "Help Center, “Searching the web with ChatGPT” and “ChatGPT search for Enterprise and Edu”; ChatGPT pricing page",
+  "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-9": {
+  "locator": "Help Center, “Deep research in ChatGPT”; ChatGPT pricing page",
+  "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-10": {
+  "locator": "Help Center, “Visual Retrieval with PDFs FAQ”",
+  "url": "https://help.openai.com/en/articles/10416312-visual-retrieval-with-pdfs-faq",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-11": {
+  "locator": "ChatGPT pricing page",
+  "url": "https://chatgpt.com/pricing",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-12": {
+  "locator": "Help Center, “What is the canvas feature in ChatGPT and how do I use it?”",
+  "url": "https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-13": {
+  "locator": "Help Center, “Using Codex with your ChatGPT plan”; ChatGPT pricing page",
+  "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-14": {
+  "locator": "Help Center, “Retiring Advanced and Standard Voice in ChatGPT”",
+  "url": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-15": {
+  "locator": "Help Center, “Images in ChatGPT”; “ChatGPT Image Inputs FAQ”; “What to know about the Sora discontinuation”",
+  "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-16": {
+  "locator": "Help Center, “Memory in ChatGPT”",
+  "url": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-17": {
+  "locator": "Help Center, “Temporary chat in ChatGPT”",
+  "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-18": {
+  "locator": "Help Center, “Projects in ChatGPT”",
+  "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-19": {
+  "locator": "Help Center, “Custom GPT retirement and migration FAQ”; “Plugins in ChatGPT”",
+  "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-20": {
+  "locator": "“ChatGPT for your most ambitious work”; Help Center, “ChatGPT Work and Codex” and “ChatGPT agent”",
+  "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-21": {
+  "locator": "Help Center, “Scheduled tasks in ChatGPT”; “ChatGPT Work and Codex”",
+  "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-22": {
+  "locator": "Help Center, “Using cloud browser in ChatGPT”",
+  "url": "https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f12-23": {
+  "locator": "“Introducing Lockdown Mode and Elevated Risk labels in ChatGPT”",
+  "url": "https://help.openai.com/en/articles/20001061-lockdown-mode",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-1": {
+  "locator": "Help Center, “How do usage and length limits work?”",
+  "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-2": {
+  "locator": "Claude developer docs, “Models overview”",
+  "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-3": {
+  "locator": "Help Center, “How large is the context window on paid Claude plans?”",
+  "url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-4": {
+  "locator": "Same page",
+  "url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-5": {
+  "locator": "Privacy Center, “How do I change my model improvement privacy settings?” (updated 3 Aug 2026); Help Center, on incognito chats",
+  "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-6": {
+  "locator": "claude.com/pricing; Help Center, “Claude Fable models on your plan”",
+  "url": "https://claude.com/pricing",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-7": {
+  "locator": "Help Center, “Change the model, effort, and thinking settings”",
+  "url": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-8": {
+  "locator": "Help Center, “Enable and use web search”; Anthropic, “Claude can now search the web”",
+  "url": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-9": {
+  "locator": "Help Center, “Use research on Claude”",
+  "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-10": {
+  "locator": "Help Center, “Upload files to Claude”",
+  "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-11": {
+  "locator": "Help Center, “Create and edit files with Claude”",
+  "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-12": {
+  "locator": "Help Center, “What are artifacts and how do I use them?”",
+  "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-13": {
+  "locator": "Claude pricing page; Help Center, “Use Claude Code with your Pro, Max, or Ultra plan” and “Use Claude Code with your Team or Enterprise plan”",
+  "url": "https://claude.com/pricing",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-14": {
+  "locator": "Help Center, “Use Claude’s chat search and memory to build on previous context”",
+  "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-15": {
+  "locator": "Same page",
+  "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-16": {
+  "locator": "“Claude Cowork and chat are now one Claude”; Help Center, “Claude Cowork and chat are one Claude”",
+  "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-17": {
+  "locator": "Help Center, “Schedule recurring tasks in Claude Cowork”",
+  "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-18": {
+  "locator": "Help Center, “Use connectors to extend Claude’s capabilities”; Claude Docs, connectors FAQ",
+  "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-19": {
+  "locator": "Help Center, “Claude in Chrome permissions guide”; “Use Claude in Chrome safely”",
+  "url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f13-20": {
+  "locator": "Help Center, “Claude Cowork and chat are one Claude”",
+  "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-1": {
+  "locator": "Gemini Apps Help; Gemini API docs, “Google AI Studio quickstart”",
+  "url": "https://aistudio.google.com/welcome",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-2": {
+  "locator": "Google DeepMind model cards, “Gemini 4 Argon”, “Gemini 4 Carbon”, “Gemini 4 Neon”, “Gemini 4 Hydrogen”",
+  "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-3": {
+  "locator": "Gemini Apps Help, “Gemini Apps limits & upgrades for Google AI subscribers”",
+  "url": "https://support.google.com/gemini/answer/16275805",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-4": {
+  "locator": "Gemini Apps Help",
+  "url": "https://support.google.com/gemini/",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-5": {
+  "locator": "Gemini Apps Help, on Gemini History and “Use Gemini Apps”; Gemini Apps Privacy Hub (last updated 2 Dec 2026)",
+  "url": "https://support.google.com/gemini/answer/13275745",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-6": {
+  "locator": "Gemini Apps Help, “About Gemini models”; Google AI plans page",
+  "url": "https://one.google.com/about/google-ai-plans",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-7": {
+  "locator": "Gemini Apps Help, “Use Deep Research in Gemini Apps”",
+  "url": "https://support.google.com/gemini/answer/15719111",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-8": {
+  "locator": "Google, “NotebookLM is now Gemini Notebook”; Gemini Notebook Help, “Use chat in Gemini Notebook”",
+  "url": "https://workspace.google.com/intl/en_sg/products/gemini-notebook/",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-9": {
+  "locator": "Gemini Apps Help, “Upload & analyze files in Gemini Apps”",
+  "url": "https://support.google.com/gemini/answer/14903178",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-10": {
+  "locator": "Gemini Apps Help, “Create docs, apps & more with Canvas” and “Canvas safety & security in Gemini Apps”",
+  "url": "https://support.google.com/gemini/answer/16047321",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-11": {
+  "locator": "Gemini Notebook Help, “Generate Audio Overview in Gemini Notebook”",
+  "url": "https://support.google.com/gemininotebook/answer/16212820",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-12": {
+  "locator": "Gemini Apps Help, “Upload & analyze files in Gemini Apps” and “Generate videos with Gemini Apps”; Gemini’s video-generation overview",
+  "url": "https://support.google.com/gemini/answer/14903178",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-13": {
+  "locator": "Gemini Apps Help, “Use Gems in Gemini Apps”",
+  "url": "https://support.google.com/gemini/answer/15146780",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-14": {
+  "locator": "Gemini Apps Help, “Manage your tasks & workflows in Gemini Apps”",
+  "url": "https://support.google.com/gemini/answer/17094196",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f14-15": {
+  "locator": "Gemini Apps Help, “Manage your tasks & workflows in Gemini Apps”; “Schedule actions in Gemini Apps”",
+  "url": "https://support.google.com/gemini/answer/17094196",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f15-1": {
+  "locator": "Grok pricing page (x.ai/pricing now redirects there)",
+  "url": "https://grok.com/pricing",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f15-2": {
+  "locator": "Grok, “Cursor is now Grok Build”; Grok pricing page",
+  "url": "https://grok.com/pricing",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f16-1": {
+  "locator": "OpenAI tiktoken; Help Center, “What are tokens and how to count them?”",
+  "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f16-2": {
+  "locator": "Vercel docs, “Postgres on Vercel”",
+  "url": "https://vercel.com/docs/postgres",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f16-3": {
+  "locator": "VS Code docs, “Review and revert agent changes”",
+  "url": "https://code.visualstudio.com/docs/agents/run/review-code-edits",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f16-4": {
+  "locator": "Microsoft Support; Apple Support, “Dictate messages and documents on Mac”",
+  "url": "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ },
+ "f16-5": {
+  "locator": "Zapier, “AI by Zapier” guide; Make Help, “Make AI Agents”; Microsoft Learn, “Use your prompt in Power Automate”",
+  "url": "https://help.zapier.com/hc/en-us/articles/8496342944013-Use-AI-by-Zapier-to-analyze-and-return-data",
+  "verified": null,
+  "linkChecked": "2026-12-14"
+ }
+}

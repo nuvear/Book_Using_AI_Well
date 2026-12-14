@@ -1,0 +1,386 @@
+[
+ {
+  "id": "w133",
+  "s": "Heading 1",
+  "t": "Chapter 2 · Inside a language model: tokens and prediction"
+ },
+ {
+  "id": "w134",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w135",
+  "s": "Compact",
+  "t": "Explain what a token is, and why it matters for limits, cost and some odd mistakes."
+ },
+ {
+  "id": "w136",
+  "s": "Compact",
+  "t": "Describe what a language model does at every step: predict the next token."
+ },
+ {
+  "id": "w137",
+  "s": "Compact",
+  "t": "Say why a fluent answer is not the same as a looked-up or calculated answer, and why asking the same question twice can give two different replies."
+ },
+ {
+  "id": "w138",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w139",
+  "s": "Panel Idea",
+  "t": "A language model does not read words or letters. It reads tokens: small chunks of text, often a whole common word, sometimes part of an unusual one. At every step it looks at all the tokens so far and gives each possible next token a likelihood; one is chosen, added to the text, and the step repeats. A long, well-organised answer is that single step repeated hundreds of times. The model is very good at it because it was trained to predict text across a vast amount of writing, and to predict well it had to absorb a great deal about language and the world. But predicting what fits is not the same as looking something up or working it out, and that difference explains most of the mistakes you will see.",
+  "html": "A language model does not read words or letters. It reads <strong>tokens</strong>: small chunks of text, often a whole common word, sometimes part of an unusual one. At every step it looks at all the tokens so far and gives each possible next token a likelihood; one is chosen, added to the text, and the step repeats. A long, well-organised answer is that single step repeated hundreds of times. The model is very good at it because it was trained to predict text across a vast amount of writing, and to predict well it had to absorb a great deal about language and the world. But predicting what fits is not the same as looking something up or working it out, and that difference explains most of the mistakes you will see."
+ },
+ {
+  "id": "w140",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w141",
+  "s": "Heading 3",
+  "t": "Text becomes tokens"
+ },
+ {
+  "id": "w142",
+  "s": "First Paragraph",
+  "t": "Before a model sees anything you type, the app cuts the text into tokens using a fixed vocabulary called a tokenizer. Here is one sentence, split by OpenAI’s published o200k_base tokenizer (the one its open-source tiktoken library lists for GPT-4o and the GPT-5 family):",
+  "html": "Before a model sees anything you type, the app cuts the text into tokens using a fixed vocabulary called a <strong>tokenizer</strong>. Here is one sentence, split by OpenAI’s published o200k_base tokenizer (the one its open-source tiktoken library lists for GPT-4o and the GPT-5 family):"
+ },
+ {
+  "id": "w143",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-2-1",
+  "w": 1300,
+  "h": 510,
+  "cap": "Figure 2.1 · One sentence, as the model sees it. Each box is one token; ␣ marks a space that belongs to the token."
+ },
+ {
+  "id": "w144",
+  "s": "Image Caption",
+  "t": "Figure 2.1 · One sentence, as the model sees it. Each box is one token; ␣ marks a space that belongs to the token."
+ },
+ {
+  "id": "w145",
+  "s": "Body Text",
+  "t": "Ten words become fifteen tokens. Everyday words such as alumni, dinner and Friday are one token each, usually including the space in front of them. A place name the tokenizer saw less often, Toa Payoh, is broken into four pieces. Even the space before 7 and the full stop are tokens of their own.",
+  "html": "Ten words become fifteen tokens. Everyday words such as <em>alumni</em>, <em>dinner</em> and <em>Friday</em> are one token each, usually including the space in front of them. A place name the tokenizer saw less often, <em>Toa Payoh</em>, is broken into four pieces. Even the space before <em>7</em> and the full stop are tokens of their own."
+ },
+ {
+  "id": "w146",
+  "s": "Body Text",
+  "t": "Three practical points follow."
+ },
+ {
+  "id": "w147",
+  "s": "Compact",
+  "t": "Limits and prices are counted in tokens, not words. A rough rule from OpenAI for English: 100 tokens is about 75 words. Other languages, and other companies’ tokenizers, split text differently, so treat it as a ballpark. Text in Tamil, Chinese or Korean usually takes more tokens per word than English.",
+  "html": "<strong>Limits and prices are counted in tokens, not words.</strong> A rough rule from OpenAI for English: 100 tokens is about 75 words. Other languages, and other companies’ tokenizers, split text differently, so treat it as a ballpark. Text in Tamil, Chinese or Korean usually takes more tokens per word than English."
+ },
+ {
+  "id": "w148",
+  "s": "Compact",
+  "t": "The model sees chunks, not letters. Ask how many times the letter r appears in strawberry and the model is working from a token that, in this tokenizer, is the whole word ” strawberry”. It has no direct view of the letters inside. Newer models often get such questions right, especially with a thinking mode or a code tool (Chapters 7 and 11), but the cause is worth knowing: tasks about spelling, counting characters or rhyming can trip a model up in ways that look strange to us.",
+  "html": "<strong>The model sees chunks, not letters.</strong> Ask how many times the letter <em>r</em> appears in <em>strawberry</em> and the model is working from a token that, in this tokenizer, is the whole word ” strawberry”. It has no direct view of the letters inside. Newer models often get such questions right, especially with a thinking mode or a code tool (Chapters 7 and 11), but the cause is worth knowing: tasks about spelling, counting characters or rhyming can trip a model up in ways that look strange to us."
+ },
+ {
+  "id": "w149",
+  "s": "Compact",
+  "t": "You can see it for yourself. Free tokenizer viewers, such as tiktokenizer.vercel.app, let you paste text and watch it split.",
+  "html": "<strong>You can see it for yourself.</strong> Free tokenizer viewers, such as tiktokenizer.vercel.app, let you paste text and watch it split."
+ },
+ {
+  "id": "w150",
+  "s": "Heading 3",
+  "t": "The model predicts the next token"
+ },
+ {
+  "id": "w151",
+  "s": "First Paragraph",
+  "t": "Inside the model is a neural network: a very large mathematical function with billions of adjustable numbers called parameters. Its job is narrow. Given the tokens so far, it produces a likelihood for every token in its vocabulary.",
+  "html": "Inside the model is a <strong>neural network</strong>: a very large mathematical function with billions of adjustable numbers called <strong>parameters</strong>. Its job is narrow. Given the tokens so far, it produces a likelihood for every token in its vocabulary."
+ },
+ {
+  "id": "w152",
+  "s": "Body Text",
+  "t": "Continue the example. Given the tokens for “The Toa Payoh alumni dinner is on”, the network gives every possible next token a likelihood (Figure 2.2)."
+ },
+ {
+  "id": "w153",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-2-2",
+  "w": 1300,
+  "h": 520,
+  "cap": "Figure 2.2 · Predicting the next token. The model reads every token so far and scores each possible next one. The numbers are illustrative."
+ },
+ {
+  "id": "w154",
+  "s": "Image Caption",
+  "t": "Figure 2.2 · Predicting the next token. The model reads every token so far and scores each possible next one. The numbers are illustrative."
+ },
+ {
+  "id": "w155",
+  "s": "Body Text",
+  "t": "One token is chosen, added to the sequence, and the whole calculation runs again with one more token in front of it. A 300-word answer is roughly 400 such steps (Figure 2.3)."
+ },
+ {
+  "id": "w156",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-2-3",
+  "w": 1300,
+  "h": 550,
+  "cap": "Figure 2.3 · How every answer is written: the same four steps, repeated until the model picks its “I’m done” token."
+ },
+ {
+  "id": "w157",
+  "s": "Image Caption",
+  "t": "Figure 2.3 · How every answer is written: the same four steps, repeated until the model picks its “I’m done” token."
+ },
+ {
+  "id": "w158",
+  "s": "Body Text",
+  "t": "That is all the model itself does. Answering questions, writing code, summarising a contract: every one of these is next-token prediction, repeated."
+ },
+ {
+  "id": "w159",
+  "s": "Heading 3",
+  "t": "Knowledge as a side effect"
+ },
+ {
+  "id": "w160",
+  "s": "First Paragraph",
+  "t": "Why does such a narrow job produce something that seems to know so much? Because predicting text well across billions of documents is hard. To predict the next token in a sentence about chemistry, the network has to capture something about chemistry; to continue a legal argument, something about how legal arguments go. That knowledge ends up stored, compressed and blurred, in the parameters. Chapter 3 explains how, and why the blurring matters."
+ },
+ {
+  "id": "w161",
+  "s": "Heading 3",
+  "t": "How big is “very large”?"
+ },
+ {
+  "id": "w162",
+  "s": "First Paragraph",
+  "t": "Providers of the best-known assistants rarely publish how many parameters their models have. Open models give a sense of scale. Kimi K2, released by Moonshot AI in July 2025 with its weights published, has about one trillion parameters in total, of which about 32 billion are used for any one token. (It is built as a mixture of experts: many specialised sub-networks, of which only a few are switched on for each token. Several large models now work this way.)",
+  "html": "Providers of the best-known assistants rarely publish how many parameters their models have. Open models give a sense of scale. Kimi K2, released by Moonshot AI in July 2025 with its weights published, has about one trillion parameters in total, of which about 32 billion are used for any one token. (It is built as a <strong>mixture of experts</strong>: many specialised sub-networks, of which only a few are switched on for each token. Several large models now work this way.)"
+ },
+ {
+  "id": "w163",
+  "s": "Body Text",
+  "t": "A popular rule of thumb says a one-terabyte file holds about a trillion parameters. That is true if each parameter is stored in one byte. Many models store parameters in two bytes, so a trillion parameters would take about two terabytes. Either way, the point stands: the whole of what the model learned fits in a file you could, in principle, copy onto a large hard drive."
+ },
+ {
+  "id": "w164",
+  "s": "Heading 3",
+  "t": "Why the same question can get two different answers"
+ },
+ {
+  "id": "w165",
+  "s": "First Paragraph",
+  "t": "The model gives likelihoods, and the app then samples from them rather than always taking the top choice. Taking the top token every time tends to produce flat, repetitive text; sampling with a little randomness reads more naturally. The amount of randomness is controlled by a setting usually called temperature, which most chat apps fix for you.",
+  "html": "The model gives likelihoods, and the app then <strong>samples</strong> from them rather than always taking the top choice. Taking the top token every time tends to produce flat, repetitive text; sampling with a little randomness reads more naturally. The amount of randomness is controlled by a setting usually called <strong>temperature</strong>, which most chat apps fix for you."
+ },
+ {
+  "id": "w166",
+  "s": "Body Text",
+  "t": "The consequence: press “regenerate”, or ask the same question in a new chat, and you may get a different wording, a different list, or occasionally a different answer. For a birthday message that’s a feature. For a figure you plan to rely on, it’s a warning sign: if two runs disagree, at least one is wrong, and you need a way to check that doesn’t depend on the model’s say-so."
+ },
+ {
+  "id": "w167",
+  "s": "Heading 3",
+  "t": "Fluent is not the same as looked up"
+ },
+ {
+  "id": "w168",
+  "s": "First Paragraph",
+  "t": "Ask a bare model “What’s 17 × 23?” and it will probably write “391”, which is correct. But it did not multiply. It produced the tokens most likely to follow the question, and for small, common sums the likely answer and the right answer coincide. For longer calculations, rare facts or precise quotations they drift apart, and the model writes something that looks right with the same fluency it uses when it is right.",
+  "html": "Ask a bare model “What’s 17 × 23?” and it will probably write “391”, which is correct. But it did not multiply. It produced the tokens most likely to follow the question, and for small, common sums the likely answer and the right answer coincide. For longer calculations, rare facts or precise quotations they drift apart, and the model writes something that <em>looks</em> right with the same fluency it uses when it <em>is</em> right."
+ },
+ {
+  "id": "w169",
+  "s": "Body Text",
+  "t": "This is the root of what people call hallucination: confident, plausible text that is wrong. It is not a fault that appears now and then; it is the same mechanism that produces the correct answers, applied where the training data didn’t pin the answer down. The remedies come in later chapters: give the model the source (Chapters 4 and 10), let it search (Chapter 8), or let it run code (Chapter 11). Figure 2.4 sums up the three ways an answer can be produced, and the check that fits each.",
+  "html": "This is the root of what people call <strong>hallucination</strong>: confident, plausible text that is wrong. It is not a fault that appears now and then; it is the same mechanism that produces the correct answers, applied where the training data didn’t pin the answer down. The remedies come in later chapters: give the model the source (Chapters 4 and 10), let it search (Chapter 8), or let it run code (Chapter 11). Figure 2.4 sums up the three ways an answer can be produced, and the check that fits each."
+ },
+ {
+  "id": "w170",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-2-4",
+  "w": 1300,
+  "h": 590,
+  "cap": "Figure 2.4 · Predicted, looked up or calculated: three ways an answer can be produced, and the check for each."
+ },
+ {
+  "id": "w171",
+  "s": "Image Caption",
+  "t": "Figure 2.4 · Predicted, looked up or calculated: three ways an answer can be produced, and the check for each."
+ },
+ {
+  "id": "w172",
+  "s": "Heading 2",
+  "t": "Worked example: two numbers, two kinds of answer"
+ },
+ {
+  "id": "w173",
+  "s": "Panel Example",
+  "t": "A team lead asks an assistant two questions in a chat with no tools switched on."
+ },
+ {
+  "id": "w174",
+  "s": "Compact",
+  "t": "“Roughly how many working days are there in a year in Singapore?” The assistant replies with a figure around 250, explaining weekends and public holidays (illustrative). That is a reasonable estimate written from patterns in its training data, and good enough for a rough plan.",
+  "html": "<em>“</em><em>Roughly how many working days are there in a year in Singapore?</em><em>”</em> The assistant replies with a figure around 250, explaining weekends and public holidays (illustrative). That is a reasonable estimate written from patterns in its training data, and good enough for a rough plan."
+ },
+ {
+  "id": "w175",
+  "s": "Compact",
+  "t": "“Multiply 4,817 by 2,963.” The assistant replies at once with an eight-digit number (illustrative). It may be right. But nothing in the reply shows that a calculation happened, and the same fluent style would appear if it were wrong.",
+  "html": "<em>“</em><em>Multiply 4,817 by 2,963.</em><em>”</em> The assistant replies at once with an eight-digit number (illustrative). It may be right. But nothing in the reply shows that a calculation happened, and the same fluent style would appear if it were wrong."
+ },
+ {
+  "id": "w176",
+  "s": "Panel Example",
+  "t": "The right move is different for each. The first is an estimate: use it, and check the exact public holidays for the year if it matters. The second is arithmetic: either switch on a code tool and ask to see the calculation that ran (Chapter 11), or use a calculator. (The correct product is 14,272,771.)"
+ },
+ {
+  "id": "w177",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w178",
+  "s": "Compact",
+  "t": "Open a free tokenizer viewer and paste the name of your company, your street and a sentence in a second language you know. Which words split into the most pieces? Why might that matter for a long document in that language?"
+ },
+ {
+  "id": "w179",
+  "s": "Compact",
+  "t": "Ask an assistant the same open question three times in three new chats (for example, “Suggest a name for a team newsletter”). Then ask a factual one three times (“What year did Singapore become independent?”). Which kind of question gave you different answers, and which kind should never?"
+ },
+ {
+  "id": "w180",
+  "s": "Compact",
+  "t": "Ask an assistant with no tools switched on to multiply two four-digit numbers. Check the answer with a calculator. Then ask it how it got the answer, and consider whether its explanation proves anything."
+ },
+ {
+  "id": "w181",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w182",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w183",
+  "s": "Compact",
+  "t": "Thinking in words when the limits are in tokens. A document that “should fit” may not, especially in languages other than English.",
+  "html": "<strong>Thinking in words when the limits are in tokens.</strong> A document that “should fit” may not, especially in languages other than English."
+ },
+ {
+  "id": "w184",
+  "s": "Compact",
+  "t": "Treating one answer as the answer. A single run is one sample. For anything that matters, a second run in a fresh chat is a cheap test.",
+  "html": "<strong>Treating one answer as the answer.</strong> A single run is one sample. For anything that matters, a second run in a fresh chat is a cheap test."
+ },
+ {
+  "id": "w185",
+  "s": "Compact",
+  "t": "Reading confidence as accuracy. The model’s tone is the same whether it is right or wrong.",
+  "html": "<strong>Reading confidence as accuracy.</strong> The model’s tone is the same whether it is right or wrong."
+ },
+ {
+  "id": "w186",
+  "s": "Compact",
+  "t": "Trusting the explanation of a calculation. A model can write a convincing working for a wrong answer. The check is an independent calculation, not a longer explanation.",
+  "html": "<strong>Trusting the explanation of a calculation.</strong> A model can write a convincing working for a wrong answer. The check is an independent calculation, not a longer explanation."
+ },
+ {
+  "id": "w188",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w189",
+  "s": "Panel Check",
+  "t": "When an answer contains a number, a name, a date or a quotation, ask: was this predicted, looked up, or calculated? If you can’t tell, treat it as predicted and check it.",
+  "html": "When an answer contains a <strong>number, a name, a date or a quotation</strong>, ask: <strong>was this predicted, looked up, or calculated?</strong> If you can’t tell, treat it as predicted and check it."
+ },
+ {
+  "id": "w190",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w191",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w192",
+  "s": "Panel Reflection",
+  "t": "1. Look back at a recent AI answer that contained a number, name or date. Was it predicted, looked up or calculated? How do you know?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Look back at a recent AI answer that contained a number, name or date. Was it predicted, looked up or calculated? How do you know?</strong>"
+ },
+ {
+  "id": "w197",
+  "s": "Panel Reflection",
+  "t": "2. When has the same question given you two different answers? Which answer did you trust, and why?",
+  "html": "<strong>2.</strong><strong> </strong><strong>When has the same question given you two different answers? Which answer did you trust, and why?</strong>"
+ },
+ {
+  "id": "w202",
+  "s": "Panel Reflection",
+  "t": "3. Which words, names or languages in your work are likely to split into many tokens? Where might that matter?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Which words, names or languages in your work are likely to split into many tokens? Where might that matter?</strong>"
+ },
+ {
+  "id": "w207",
+  "s": "Panel Reflection",
+  "t": "4. What will you ask for next time an assistant gives you a figure you plan to rely on?",
+  "html": "<strong>4.</strong><strong> </strong><strong>What will you ask for next time an assistant gives you a figure you plan to rely on?</strong>"
+ },
+ {
+  "id": "w212",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w213",
+  "s": "Panel Change",
+  "t": "Tokenizers, model sizes and sampling settings change with each model release. The way models work (tokens in, next-token prediction, tokens out) has been stable since the first chat assistants and is unlikely to change soon. Appendix A notes which apps show token counts or let you adjust settings, as of mid-December 2026."
+ },
+ {
+  "id": "w214",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w215",
+  "s": "Compact",
+  "t": "OpenAI, tiktoken library (o200k_base encoding), used on 3 December 2026 for the token split in this chapter."
+ },
+ {
+  "id": "w216",
+  "s": "Compact",
+  "t": "OpenAI Help Center, “What are tokens and how to count them?”, for the 100 tokens ≈ 75 words rule of thumb."
+ },
+ {
+  "id": "w217",
+  "s": "Compact",
+  "t": "Kimi Team, “Kimi K2: Open Agentic Intelligence”, technical report (arXiv 2507.20534, July 2025): https://arxiv.org/abs/2507.20534"
+ },
+ {
+  "id": "w218",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), as a reference for the picture of a model as a compressed file of parameters."
+ }
+]

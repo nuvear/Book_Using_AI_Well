@@ -1,0 +1,362 @@
+{
+ "rights": {
+  "title": "Rights and notices",
+  "page": 1,
+  "part": 0,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "about": {
+  "title": "Preface · About this book",
+  "page": 5,
+  "part": 0,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "p1": {
+  "title": "Part I · How AI assistants work",
+  "page": 7,
+  "part": 1,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c1": {
+  "title": "Chapter 1 · What AI is, and where today’s assistants fit",
+  "page": 8,
+  "part": 1,
+  "summary": "Definitions, a short history, and where today's assistants fit",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "foundational"
+ },
+ "c2": {
+  "title": "Chapter 2 · Inside a language model: tokens and prediction",
+  "page": 16,
+  "part": 1,
+  "summary": "Tokens, next-token prediction, and why fluent isn't the same as checked",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "foundational"
+ },
+ "c3": {
+  "title": "Chapter 3 · How a model is made, and what it knows",
+  "page": 23,
+  "part": 1,
+  "summary": "Pre-training, post-training, the knowledge cutoff, common versus rare",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "foundational"
+ },
+ "c4": {
+  "title": "Chapter 4 · The context window: what the model can see",
+  "page": 31,
+  "part": 1,
+  "summary": "What the model can see, two kinds of memory, habits for long chats",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "foundational"
+ },
+ "c5": {
+  "title": "Chapter 5 · Asking well",
+  "page": 38,
+  "part": 1,
+  "summary": "A clear task with context, follow-up moves, three safety rules",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "n1": {
+  "title": "My notes on Part I",
+  "page": 46,
+  "part": 1,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "p2": {
+  "title": "Part II · Choosing and directing the assistant",
+  "page": 47,
+  "part": 2,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c6": {
+  "title": "Chapter 6 · Choosing a provider, plan and model",
+  "page": 48,
+  "part": 2,
+  "summary": "Four checks, start from the task, compare fairly, pay only for a measurable gain",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c7": {
+  "title": "Chapter 7 · Thinking models: when more reasoning helps",
+  "page": 58,
+  "part": 2,
+  "summary": "Training versus thinking time, displayed reasoning, testing a fix, choosing the remedy",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "n2": {
+  "title": "My notes on Part II",
+  "page": 67,
+  "part": 2,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "p3": {
+  "title": "Part III · Getting the facts right",
+  "page": 68,
+  "part": 3,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c8": {
+  "title": "Chapter 8 · Web search: when the answer can go stale",
+  "page": 69,
+  "part": 3,
+  "summary": "Questions that go stale, what search adds, opening the source, four traps",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c9": {
+  "title": "Chapter 9 · Deep research: from a lookup to a decision",
+  "page": 78,
+  "part": 3,
+  "summary": "A brief tied to a decision, reviewing the plan, auditing rows, what citations can't show",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c10": {
+  "title": "Chapter 10 · Reading documents",
+  "page": 88,
+  "part": 3,
+  "summary": "The same dated file, how apps read it, footnotes, an author's own numbers",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "n3": {
+  "title": "My notes on Part III",
+  "page": 97,
+  "part": 3,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "p4": {
+  "title": "Part IV · Making things with AI",
+  "page": 98,
+  "part": 4,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c11": {
+  "title": "Chapter 11 · Calculations and data: ask for the run",
+  "page": 99,
+  "part": 4,
+  "summary": "Ask for the run, check a chart's rows, linear versus log, projections are not forecasts",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c12": {
+  "title": "Chapter 12 · Interactive outputs: small apps and diagrams",
+  "page": 110,
+  "part": 4,
+  "summary": "Repair the content first, build in two steps, test the clicks, storage and arrows",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c13": {
+  "title": "Chapter 13 · Coding agents: accept a change on evidence",
+  "page": 119,
+  "part": 4,
+  "summary": "What agents do, acceptance conditions, the awkward test case, save, commit, deploy",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "n4": {
+  "title": "My notes on Part IV",
+  "page": 128,
+  "part": 4,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "p5": {
+  "title": "Part V · Beyond text",
+  "page": 129,
+  "part": 5,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c14": {
+  "title": "Chapter 14 · Voice: checking what it heard",
+  "page": 130,
+  "part": 5,
+  "summary": "Three ways to use voice, the interruption test, how voice is built, briefings and their sources",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c15": {
+  "title": "Chapter 15 · Images and video: read before you interpret",
+  "page": 138,
+  "part": 5,
+  "summary": "Read a picture field by field, allow unreadable, find the change in a clip, grade generated media",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c16": {
+  "title": "Chapter 16 · Memory, instructions and reusable assistants",
+  "page": 146,
+  "part": 5,
+  "summary": "Where an instruction belongs, the fresh-chat test, a reusable tutor, the held-back case",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "n5": {
+  "title": "My notes on Part V",
+  "page": 155,
+  "part": 5,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "p6": {
+  "title": "Part VI · Putting it together",
+  "page": 156,
+  "part": 6,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c17": {
+  "title": "Chapter 17 · Workflows and agents: delegate with a stopping point",
+  "page": 157,
+  "part": 6,
+  "summary": "Ask or delegate, the six-part brief, where a person approves, instructions in content, the record",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "c18": {
+  "title": "Chapter 18 · Checking AI output: one checklist for the whole book",
+  "page": 169,
+  "part": 6,
+  "summary": "Seventeen checks and four questions, match the check to the claim, how much is enough",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "n6": {
+  "title": "My notes on Part VI",
+  "page": 178,
+  "part": 6,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "reference": {
+  "title": "Appendices",
+  "page": 179,
+  "part": 7,
+  "summary": "",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "A": {
+  "title": "Appendix A · Platform facts, mid-December 2026",
+  "page": 180,
+  "part": 7,
+  "summary": "Model, plan and feature details as of mid-December 2026, with dates and sources",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "dynamic"
+ },
+ "B": {
+  "title": "Appendix B · Under the hood: how machine learning trains",
+  "page": 192,
+  "part": 7,
+  "summary": "Data, models, loss, gradient descent and neural networks, for the curious",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "foundational"
+ },
+ "C": {
+  "title": "Appendix C · Glossary",
+  "page": 202,
+  "part": 7,
+  "summary": "The terms the book defines, in its own words, with the chapter that explains each",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "D": {
+  "title": "Appendix D · Prompt library",
+  "page": 209,
+  "part": 7,
+  "summary": "Every prompt the book prints, with what it is for and the check that goes with it",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "E": {
+  "title": "Appendix E · Exercises and answers",
+  "page": 217,
+  "part": 7,
+  "summary": "Answers to every chapter's exercises, and the scripts behind Chapters 7 and 11",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "F": {
+  "title": "Appendix F · Sources and further reading",
+  "page": 227,
+  "part": 7,
+  "summary": "Every source, grouped, with the chapters that use it, and further reading",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ },
+ "H": {
+  "title": "Appendix H · Mind maps",
+  "page": 233,
+  "part": 7,
+  "summary": "Each Part on one page: the ideas, how they connect, and the checks",
+  "updated": "2026-12-15",
+  "verified": null,
+  "category": "applied"
+ }
+}

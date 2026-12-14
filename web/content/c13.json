@@ -1,0 +1,624 @@
+[
+ {
+  "id": "w1276",
+  "s": "Heading 1",
+  "t": "Chapter 13 · Coding agents: accept a change on evidence"
+ },
+ {
+  "id": "w1277",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w1278",
+  "s": "Compact",
+  "t": "Describe what a coding agent does that a chat assistant doesn’t, and the three questions to ask it before accepting its work."
+ },
+ {
+  "id": "w1279",
+  "s": "Compact",
+  "t": "Write acceptance conditions for a change: what must be true when it’s finished, including what must still work."
+ },
+ {
+  "id": "w1280",
+  "s": "Compact",
+  "t": "Choose test cases that separate a working change from a good-looking one, and treat saving, committing and deploying as separate decisions."
+ },
+ {
+  "id": "w1281",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w1282",
+  "s": "Panel Idea",
+  "t": "A coding agent is an assistant that works inside an existing project. It can search the files, edit several of them for one request, and run commands to check its work, within the permissions you give it. That makes it far more capable than a chat that pastes code, and it moves the hard part of the job to you: deciding what counts as done, and whether to accept it. You don’t need to read code to do that well. You need the skills you’d use to sign off any contractor’s work: say what done looks like, choose the awkward case that would expose a mistake, look at exactly what changed, and approve each step (preview, commit, release) separately. A demonstration shows the case the presenter chose. A test list shows the case that matters.",
+  "html": "A <strong>coding agent</strong> is an assistant that works inside an existing project. It can search the files, edit several of them for one request, and run commands to check its work, within the permissions you give it. That makes it far more capable than a chat that pastes code, and it moves the hard part of the job to you: <strong>deciding what counts as done, and whether to accept it</strong>. You don’t need to read code to do that well. You need the skills you’d use to sign off any contractor’s work: say what done looks like, choose the awkward case that would expose a mistake, look at exactly what changed, and approve each step (preview, commit, release) separately. A demonstration shows the case the presenter chose. A test list shows the case that matters."
+ },
+ {
+  "id": "w1283",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w1284",
+  "s": "Heading 3",
+  "t": "What a coding agent does"
+ },
+ {
+  "id": "w1285",
+  "s": "First Paragraph",
+  "t": "In his February 2025 video, Karpathy asked a coding agent to add a celebration (confetti) when someone wins a game of noughts and crosses (tic-tac-toe). The agent didn’t build a new game. It found the existing game’s files and edited them. That is the difference from Chapter 12: the assistant isn’t making a fresh toy, it’s changing something that already exists and that other things may depend on."
+ },
+ {
+  "id": "w1286",
+  "s": "Body Text",
+  "t": "A coding agent can do three things a chat usually can’t (Figure 13.1):"
+ },
+ {
+  "id": "w1287",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-13-1",
+  "w": 1300,
+  "h": 700,
+  "cap": "Figure 13.1 · What a coding agent can do, and the three questions to ask before you accept its work."
+ },
+ {
+  "id": "w1288",
+  "s": "Image Caption",
+  "t": "Figure 13.1 · What a coding agent can do, and the three questions to ask before you accept its work."
+ },
+ {
+  "id": "w1289",
+  "s": "Compact",
+  "t": "Search the project: find the files that decide win, draw and reset.",
+  "html": "<strong>Search the project:</strong> find the files that decide win, draw and reset."
+ },
+ {
+  "id": "w1290",
+  "s": "Compact",
+  "t": "Edit related files: change several files for one request.",
+  "html": "<strong>Edit related files:</strong> change several files for one request."
+ },
+ {
+  "id": "w1291",
+  "s": "Compact",
+  "t": "Run commands: run checks, install packages or download files, within the permissions you grant.",
+  "html": "<strong>Run commands:</strong> run checks, install packages or download files, within the permissions you grant."
+ },
+ {
+  "id": "w1292",
+  "s": "First Paragraph",
+  "t": "Before accepting anything, ask it three questions, every time:"
+ },
+ {
+  "id": "w1293",
+  "s": "Compact",
+  "t": "Which files did you inspect? Don’t assume it read every file.",
+  "html": "<strong>Which files did you inspect?</strong> Don’t assume it read every file."
+ },
+ {
+  "id": "w1294",
+  "s": "Compact",
+  "t": "Which check did you run, and what did it print? The same “show me the run” as Chapter 11.",
+  "html": "<strong>Which check did you run, and what did it print?</strong> The same “show me the run” as Chapter 11."
+ },
+ {
+  "id": "w1295",
+  "s": "Compact",
+  "t": "What did you change that I didn’t ask for?",
+  "html": "<strong>What did you change that I didn’t ask for?</strong>"
+ },
+ {
+  "id": "w1296",
+  "s": "First Paragraph",
+  "t": "The third question matters because scope creep is a common failure. Suppose a request for confetti also adds a sound effect and downloads an audio file to play it. It may look like helpful initiative, but it adds a file nobody asked for and a noise nobody approved, and the downloaded file is now part of your project.",
+  "html": "The third question matters because <strong>scope creep</strong> is a common failure. Suppose a request for confetti also adds a sound effect and downloads an audio file to play it. It may look like helpful initiative, but it adds a file nobody asked for and a noise nobody approved, and the downloaded file is now part of your project."
+ },
+ {
+  "id": "w1297",
+  "s": "Body Text",
+  "t": "The tools change quickly. As of mid-December 2026, coding agents run inside code editors such as Visual Studio Code, in OpenAI’s Codex and Anthropic’s Claude Code, and in Grok Build. Grok Build is the new name, from 30 November 2026, for the Cursor editor Karpathy used in his video. Appendix A keeps the list current."
+ },
+ {
+  "id": "w1298",
+  "s": "Heading 3",
+  "t": "Give the agent an acceptance condition"
+ },
+ {
+  "id": "w1299",
+  "s": "First Paragraph",
+  "t": "A request says what you want. An acceptance condition says what must be true when it’s finished, and asks for the evidence that it is. Here is a request written that way:",
+  "html": "A request says what you want. An <strong>acceptance condition</strong> says what must be true when it’s finished, and asks for the evidence that it is. Here is a request written that way:"
+ },
+ {
+  "id": "w1300",
+  "s": "Source Code",
+  "t": "Inspect the existing game. Tell me where it decides win, draw\nand reset. Use the existing styling to show one brief, silent\ncelebration when X or O wins. A draw should show the draw\nmessage. Reset should clear the celebration. Keep the change\nwithin the existing dependencies. Run the relevant checks and\nshow the changed lines."
+ },
+ {
+  "id": "w1301",
+  "s": "First Paragraph",
+  "t": "Each part does a job (Figure 13.2):"
+ },
+ {
+  "id": "w1302",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-13-2",
+  "w": 1300,
+  "h": 780,
+  "cap": "Figure 13.2 · An acceptance condition, part by part. The line that is easiest to forget says what must still work afterwards."
+ },
+ {
+  "id": "w1303",
+  "s": "Image Caption",
+  "t": "Figure 13.2 · An acceptance condition, part by part. The line that is easiest to forget says what must still work afterwards."
+ },
+ {
+  "id": "w1304",
+  "s": "Compact",
+  "t": "“Tell me where it decides win, draw and reset” makes it read before it edits, and gives you a map you can check.",
+  "html": "<em>“</em><em>Tell me where it decides win, draw and reset</em><em>”</em> makes it read before it edits, and gives you a map you can check."
+ },
+ {
+  "id": "w1305",
+  "s": "Compact",
+  "t": "“One brief, silent celebration” keeps the change small: no sound.",
+  "html": "<em>“</em><em>One brief, silent celebration</em><em>”</em> keeps the change small: no sound."
+ },
+ {
+  "id": "w1306",
+  "s": "Compact",
+  "t": "“A draw should show the draw message. Reset should clear the celebration” lists what must still work afterwards. This is the part that is easiest to leave out.",
+  "html": "<em>“</em><em>A draw should show the draw message. Reset should clear the celebration</em><em>”</em> lists what must <strong>still work afterwards</strong>. This is the part that is easiest to leave out."
+ },
+ {
+  "id": "w1307",
+  "s": "Compact",
+  "t": "“Within the existing dependencies” means no new packages.",
+  "html": "<em>“</em><em>Within the existing dependencies</em><em>”</em> means no new packages."
+ },
+ {
+  "id": "w1308",
+  "s": "Compact",
+  "t": "“Run the relevant checks and show the changed lines” asks for evidence, not a summary.",
+  "html": "<em>“</em><em>Run the relevant checks and show the changed lines</em><em>”</em> asks for evidence, not a summary."
+ },
+ {
+  "id": "w1309",
+  "s": "First Paragraph",
+  "t": "Anyone who has signed off a change request on an SAP or other IT project will recognise this: it is the acceptance-criteria section. A change isn’t done because the developer says so; it’s done when the agreed test cases pass."
+ },
+ {
+  "id": "w1310",
+  "s": "Heading 3",
+  "t": "What if the winning move also fills the board?"
+ },
+ {
+  "id": "w1311",
+  "s": "First Paragraph",
+  "t": "Here is a rule an agent might write to decide the result. It sounds sensible:"
+ },
+ {
+  "id": "w1312",
+  "s": "Block Text",
+  "t": "If the board is full, display Draw. Otherwise, check for a winner.",
+  "html": "<em>If the board is full, display Draw. Otherwise, check for a winner.</em>"
+ },
+ {
+  "id": "w1313",
+  "s": "First Paragraph",
+  "t": "Before anyone plays, look for a game that breaks it. Number the squares 1 to 9, left to right and top to bottom; X always moves first. Hint: the board is only full after the ninth move, and X makes the ninth move. Could that move also win?"
+ },
+ {
+  "id": "w1314",
+  "s": "Body Text",
+  "t": "It can. Play the squares in this order: 1, 2, 3, 4, 5, 6, 8, 7, 9 (note 8 before 7). X ends with squares 1, 3, 5, 8 and 9; O with 2, 4, 6 and 7. X’s last move, square 9, completes the diagonal 1–5–9 and fills the board at the same moment (Figure 13.3).",
+  "html": "It can. Play the squares in this order: <strong>1, 2, 3, 4, 5, 6, 8, 7, 9</strong> (note 8 before 7). X ends with squares 1, 3, 5, 8 and 9; O with 2, 4, 6 and 7. X’s last move, square 9, completes the diagonal 1–5–9 <em>and</em> fills the board at the same moment (Figure 13.3)."
+ },
+ {
+  "id": "w1315",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-13-3",
+  "w": 1300,
+  "h": 670,
+  "cap": "Figure 13.3 · A win on the ninth move. Checking “full” before “won” shows Draw; checking for a winner first shows the win."
+ },
+ {
+  "id": "w1316",
+  "s": "Image Caption",
+  "t": "Figure 13.3 · A win on the ninth move. Checking “full” before “won” shows Draw; checking for a winner first shows the win."
+ },
+ {
+  "id": "w1317",
+  "s": "Body Text",
+  "t": "The proposed rule sees a full board and shows Draw; it never checks the winning line. The fix is to reverse the order: check for a winner first, and show Draw only when the board is full and nobody has won.",
+  "html": "The proposed rule sees a full board and shows Draw; it never checks the winning line. The fix is to reverse the order: <strong>check for a winner first</strong>, and show Draw only when the board is full <em>and</em> nobody has won."
+ },
+ {
+  "id": "w1318",
+  "s": "Heading 3",
+  "t": "The same trap at work"
+ },
+ {
+  "id": "w1319",
+  "s": "First Paragraph",
+  "t": "You don’t need a game to meet this bug. Picture a spreadsheet that sets the status of each expense claim. The policy: any claim over S$500 needs approval, even if every field is filled in. Someone writes this formula, where columns B to F hold the claim’s details and F is the amount:"
+ },
+ {
+  "id": "w1320",
+  "s": "Source Code",
+  "t": "=IF(COUNTBLANK(B2:F2)=0, \"Ready for payment\",\n   IF(F2>500, \"Needs approval\", \"Incomplete\"))"
+ },
+ {
+  "id": "w1321",
+  "s": "First Paragraph",
+  "t": "It looks right and works on most rows. But a complete claim for S$800 shows “Ready for payment”: the formula decides “complete” first and never reaches the approval check. Put the approval check first and the S$800 claim shows “Needs approval”:",
+  "html": "It looks right and works on most rows. But a complete claim for S$800 shows <strong>“</strong><strong>Ready for payment</strong><strong>”</strong>: the formula decides “complete” first and never reaches the approval check. Put the approval check first and the S$800 claim shows “Needs approval”:"
+ },
+ {
+  "id": "w1322",
+  "s": "Source Code",
+  "t": "=IF(F2>500, \"Needs approval\",\n   IF(COUNTBLANK(B2:F2)=0, \"Ready for payment\", \"Incomplete\"))"
+ },
+ {
+  "id": "w1323",
+  "s": "First Paragraph",
+  "t": "As with the game, the order of the checks changes the answer, and only one kind of row (complete and over the limit) shows the difference. That row is the one to test.",
+  "html": "As with the game, the order of the checks changes the answer, and only one kind of row (complete <em>and</em> over the limit) shows the difference. That row is the one to test."
+ },
+ {
+  "id": "w1324",
+  "s": "Heading 3",
+  "t": "Four games that separate a working change from a pretty one"
+ },
+ {
+  "id": "w1325",
+  "s": "First Paragraph",
+  "t": "Choose the tests before you watch the demonstration. These four games, played on the game or on paper, cover the cases that matter (Figure 13.4). Predict the result before each last move."
+ },
+ {
+  "id": "w1326",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-13-4",
+  "w": 1300,
+  "h": 640,
+  "cap": "Figure 13.4 · Four test games. A perfect-looking celebration passes game 1; only game 3 checks the order of the rules."
+ },
+ {
+  "id": "w1327",
+  "s": "Image Caption",
+  "t": "Figure 13.4 · Four test games. A perfect-looking celebration passes game 1; only game 3 checks the order of the rules."
+ },
+ {
+  "id": "wt9",
+  "s": "table",
+  "t": "[[\"Moves (square numbers)\", \"What should happen\", \"What it tests\"], [\"1, 4, 2, 5, 3\", \"X completes the top row. One celebration.\", \"A basic win\"], [\"1, 4, 2, 5, 9, 6\", \"O completes the middle row. One celebration.\", \"The other player can win\"], [\"1, 2, 3, 4, 5, 6, 8, 7, 9\", \"X wins on move nine along 1\\u20135\\u20139. A \\u201cfull first\\u201d rule wrongly shows Draw.\", \"The order of the checks\"], [\"1, 2, 3, 5, 4, 6, 8, 7, 9\", \"Draw, no celebration. Reset gives an empty board.\", \"Draw and reset\"]]",
+  "data": [
+   [
+    "Moves (square numbers)",
+    "What should happen",
+    "What it tests"
+   ],
+   [
+    "1, 4, 2, 5, 3",
+    "X completes the top row. One celebration.",
+    "A basic win"
+   ],
+   [
+    "1, 4, 2, 5, 9, 6",
+    "O completes the middle row. One celebration.",
+    "The other player can win"
+   ],
+   [
+    "1, 2, 3, 4, 5, 6, 8, 7, 9",
+    "X wins on move nine along 1–5–9. A “full first” rule wrongly shows Draw.",
+    "The order of the checks"
+   ],
+   [
+    "1, 2, 3, 5, 4, 6, 8, 7, 9",
+    "Draw, no celebration. Reset gives an empty board.",
+    "Draw and reset"
+   ]
+  ]
+ },
+ {
+  "id": "w1328",
+  "s": "Body Text",
+  "t": "A beautiful confetti animation passes game 1 and impresses everyone in a demo. Only game 3 checks the logic. Should you also ask the agent to test its work? Yes, and look at what it ran. But it is your list of cases that decides whether the important one was included; an agent’s own tests may only cover the cases it thought of.",
+  "html": "A beautiful confetti animation passes game 1 and impresses everyone in a demo. Only game 3 checks the logic. Should you also ask the agent to test its work? Yes, and look at what it ran. But it is <em>your</em> list of cases that decides whether the important one was included; an agent’s own tests may only cover the cases it thought of."
+ },
+ {
+  "id": "w1329",
+  "s": "Heading 3",
+  "t": "Decide whether to accept the change"
+ },
+ {
+  "id": "w1330",
+  "s": "First Paragraph",
+  "t": "Look at three things before you say yes (Figure 13.5):"
+ },
+ {
+  "id": "w1331",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-13-5",
+  "w": 1300,
+  "h": 700,
+  "cap": "Figure 13.5 · Three things to look at, then three separate decisions. Each step reaches further, and undo has limits."
+ },
+ {
+  "id": "w1332",
+  "s": "Image Caption",
+  "t": "Figure 13.5 · Three things to look at, then three separate decisions. Each step reaches further, and undo has limits."
+ },
+ {
+  "id": "w1333",
+  "s": "Compact",
+  "t": "The diff: the lines that changed, shown before and after. Do they match the request?",
+  "html": "<strong>The diff:</strong> the lines that changed, shown before and after. Do they match the request?"
+ },
+ {
+  "id": "w1334",
+  "s": "Compact",
+  "t": "The file list: anything you didn’t ask for? If a sound file or a new package appeared, ask the agent to remove it from this change.",
+  "html": "<strong>The file list:</strong> anything you didn’t ask for? If a sound file or a new package appeared, ask the agent to remove it from this change."
+ },
+ {
+  "id": "w1335",
+  "s": "Compact",
+  "t": "The check results: what ran and what it printed. Then play the four games yourself.",
+  "html": "<strong>The check results:</strong> what ran and what it printed. Then play the four games yourself."
+ },
+ {
+  "id": "w1336",
+  "s": "First Paragraph",
+  "t": "Then treat the next three steps as separate decisions, because each one reaches further:"
+ },
+ {
+  "id": "w1337",
+  "s": "Compact",
+  "t": "Save to a local preview. Only you see it.",
+  "html": "<strong>Save to a local preview.</strong> Only you see it."
+ },
+ {
+  "id": "w1338",
+  "s": "Compact",
+  "t": "Commit. The change enters the project’s history, where colleagues will build on it.",
+  "html": "<strong>Commit.</strong> The change enters the project’s history, where colleagues will build on it."
+ },
+ {
+  "id": "w1339",
+  "s": "Compact",
+  "t": "Deploy. Users see it.",
+  "html": "<strong>Deploy.</strong> Users see it."
+ },
+ {
+  "id": "w1340",
+  "s": "First Paragraph",
+  "t": "Approving the preview isn’t approval to deploy. And undo has limits. Editors can usually roll back the edits an agent made through its own editing tools. VS Code’s documentation is explicit that changes made through terminal commands or scripts may not appear in its list of tracked changes, and it advises reviewing the resulting files before you commit. Anything the agent ran, downloaded, sent over the network or published stays done.",
+  "html": "Approving the preview isn’t approval to deploy. And <strong>undo has limits</strong>. Editors can usually roll back the edits an agent made through its own editing tools. VS Code’s documentation is explicit that changes made through terminal commands or scripts may not appear in its list of tracked changes, and it advises reviewing the resulting files before you commit. Anything the agent ran, downloaded, sent over the network or published stays done."
+ },
+ {
+  "id": "w1341",
+  "s": "Heading 2",
+  "t": "Worked example: “I added the celebration. It works.”"
+ },
+ {
+  "id": "w1342",
+  "s": "Panel Example",
+  "t": "You give an agent the acceptance-condition prompt. It replies:"
+ },
+ {
+  "id": "w1343",
+  "s": "Block Text",
+  "t": "“I added a confetti celebration on a win. All checks pass.”",
+  "html": "<em>“</em><em>I added a confetti celebration on a win. All checks pass.</em><em>”</em>"
+ },
+ {
+  "id": "w1344",
+  "s": "Panel Example",
+  "t": "Here is how the review might go. (The details are illustrative.)"
+ },
+ {
+  "id": "w1345",
+  "s": "Compact",
+  "t": "Which files did you inspect? It names the game-logic file and the styles file. Good: those are where win, draw and reset are decided and drawn.",
+  "html": "<strong>Which files did you inspect?</strong> It names the game-logic file and the styles file. Good: those are where win, draw and reset are decided and drawn."
+ },
+ {
+  "id": "w1346",
+  "s": "Compact",
+  "t": "The diff: changes in both files, as expected. But the file list also shows a new file, cheer.mp3, and a line that plays it. Out of scope: the request said “silent”. You ask it to remove both from this change.",
+  "html": "<strong>The diff:</strong> changes in both files, as expected. But the file list also shows a new file, cheer.mp3, and a line that plays it. <strong>Out of scope:</strong> the request said “silent”. You ask it to remove both from this change."
+ },
+ {
+  "id": "w1347",
+  "s": "Compact",
+  "t": "The check results: it ran the project’s existing tests, which all pass. You notice none of them is a full-board win.",
+  "html": "<strong>The check results:</strong> it ran the project’s existing tests, which all pass. You notice none of them is a full-board win."
+ },
+ {
+  "id": "w1348",
+  "s": "Compact",
+  "t": "Your four games: games 1, 2 and 4 behave correctly. Game 3 shows Draw. The new code checks for a full board before checking for a winner.",
+  "html": "<strong>Your four games:</strong> games 1, 2 and 4 behave correctly. <strong>Game 3 shows Draw.</strong> The new code checks for a full board before checking for a winner."
+ },
+ {
+  "id": "w1349",
+  "s": "Panel Example",
+  "t": "You report the failing case precisely: “Moves 1, 2, 3, 4, 5, 6, 8, 7, 9 show Draw; X has completed 1–5–9 and should win. Check for a winner before checking for a full board. Add this game as a test.” After the fix you replay all four games, read the new diff, and only then save the preview. Committing and deploying are separate decisions, for later.",
+  "html": "You report the failing case precisely: <em>“</em><em>Moves 1, 2, 3, 4, 5, 6, 8, 7, 9 show Draw; X has completed 1–5–9 and should win. Check for a winner before checking for a full board. Add this game as a test.</em><em>”</em> After the fix you replay all four games, read the new diff, and only then save the preview. Committing and deploying are separate decisions, for later."
+ },
+ {
+  "id": "w1350",
+  "s": "Panel Example",
+  "t": "The confetti looked perfect throughout. It was never the problem."
+ },
+ {
+  "id": "w1351",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w1352",
+  "s": "Compact",
+  "t": "Find the breaking game. On paper, without looking back, find a sequence of nine moves where X wins on the last move. Check it against the “full first” rule.",
+  "html": "<strong>Find the breaking game.</strong> On paper, without looking back, find a sequence of nine moves where X wins on the last move. Check it against the “full first” rule."
+ },
+ {
+  "id": "w1353",
+  "s": "Compact",
+  "t": "Write acceptance conditions. Pick a small change you’d like in a tool or spreadsheet at work. Write what must be true when it’s finished, including what must still work.",
+  "html": "<strong>Write acceptance conditions.</strong> Pick a small change you’d like in a tool or spreadsheet at work. Write what must be true when it’s finished, including what must <em>still</em> work."
+ },
+ {
+  "id": "w1354",
+  "s": "Compact",
+  "t": "The spreadsheet trap. Make a four-row test table for the expense formula: complete and under S$500; complete and over; incomplete and under; incomplete and over. Predict each status under both formulas, then try them.",
+  "html": "<strong>The spreadsheet trap.</strong> Make a four-row test table for the expense formula: complete and under S$500; complete and over; incomplete and under; incomplete and over. Predict each status under both formulas, then try them."
+ },
+ {
+  "id": "w1355",
+  "s": "Compact",
+  "t": "Last question. If the celebration looked perfect in a demonstration, which of the four games could still fail, and why wouldn’t the demonstration catch it?",
+  "html": "<strong>Last question.</strong> If the celebration looked perfect in a demonstration, which of the four games could still fail, and why wouldn’t the demonstration catch it?"
+ },
+ {
+  "id": "w1356",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1357",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1358",
+  "s": "Compact",
+  "t": "Accepting “it works” as evidence. Ask what ran and what it printed.",
+  "html": "<strong>Accepting</strong><strong> </strong><strong>“</strong><strong>it works</strong><strong>”</strong><strong> </strong><strong>as evidence.</strong> Ask what ran and what it printed."
+ },
+ {
+  "id": "w1359",
+  "s": "Compact",
+  "t": "Forgetting what must still work. List the behaviour that has to survive the change.",
+  "html": "<strong>Forgetting what must still work.</strong> List the behaviour that has to survive the change."
+ },
+ {
+  "id": "w1360",
+  "s": "Compact",
+  "t": "Letting the agent choose all the tests. Its tests cover the cases it thought of; yours must include the awkward one.",
+  "html": "<strong>Letting the agent choose all the tests.</strong> Its tests cover the cases it thought of; yours must include the awkward one."
+ },
+ {
+  "id": "w1361",
+  "s": "Compact",
+  "t": "Judging by the demonstration. The demo shows the presenter’s case, usually the easy one.",
+  "html": "<strong>Judging by the demonstration.</strong> The demo shows the presenter’s case, usually the easy one."
+ },
+ {
+  "id": "w1362",
+  "s": "Compact",
+  "t": "Not reading the file list. Unrequested files and packages arrive quietly.",
+  "html": "<strong>Not reading the file list.</strong> Unrequested files and packages arrive quietly."
+ },
+ {
+  "id": "w1363",
+  "s": "Compact",
+  "t": "Treating a preview as approval to release. Save, commit and deploy are three decisions.",
+  "html": "<strong>Treating a preview as approval to release.</strong> Save, commit and deploy are three decisions."
+ },
+ {
+  "id": "w1364",
+  "s": "Compact",
+  "t": "Assuming undo covers everything. Commands run, downloads and deployments may not roll back.",
+  "html": "<strong>Assuming undo covers everything.</strong> Commands run, downloads and deployments may not roll back."
+ },
+ {
+  "id": "w1366",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1367",
+  "s": "Panel Check",
+  "t": "Before you accept a change: the diff, the file list, and the results of the tests you chose, including the awkward case. Then approve save, commit and deploy one at a time.",
+  "html": "Before you accept a change: <strong>the diff, the file list, and the results of the tests you chose, including the awkward case.</strong> Then approve save, commit and deploy one at a time."
+ },
+ {
+  "id": "w1368",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1369",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1370",
+  "s": "Panel Reflection",
+  "t": "1. Think of a change you’ve signed off at work. What were the acceptance conditions, and were they written down?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Think of a change you’ve signed off at work. What were the acceptance conditions, and were they written down?</strong>"
+ },
+ {
+  "id": "w1375",
+  "s": "Panel Reflection",
+  "t": "2. Where in your work could the order of two rules change an answer, as in the game and the expense formula?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Where in your work could the order of two rules change an answer, as in the game and the expense formula?</strong>"
+ },
+ {
+  "id": "w1380",
+  "s": "Panel Reflection",
+  "t": "3. Which awkward case would you always test in your own field, even when the demo looks perfect?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Which awkward case would you always test in your own field, even when the demo looks perfect?</strong>"
+ },
+ {
+  "id": "w1385",
+  "s": "Panel Reflection",
+  "t": "4. Who in your team should approve a commit, and who a release? Are those the same person today?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Who in your team should approve a commit, and who a release? Are those the same person today?</strong>"
+ },
+ {
+  "id": "w1390",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1391",
+  "s": "Panel Change",
+  "t": "Coding-agent products are renamed, merged and repriced often; Cursor became Grok Build on 30 November 2026. How much an agent may do without asking, and what an editor can undo, varies by tool and setting. Appendix A records the position in mid-December 2026. Acceptance conditions, awkward test cases and separate approvals are older than any of these tools and will outlast them."
+ },
+ {
+  "id": "w1392",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1393",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for the confetti request to a coding agent."
+ },
+ {
+  "id": "w1394",
+  "s": "Compact",
+  "t": "Grok, “Cursor is now Grok Build” (30 November 2026), and press coverage of it, checked 12 December 2026."
+ },
+ {
+  "id": "w1395",
+  "s": "Compact",
+  "t": "Visual Studio Code documentation, “Review and revert agent changes” (code.visualstudio.com), checked 12 December 2026."
+ },
+ {
+  "id": "w1396",
+  "s": "Compact",
+  "t": "Test games replayed in Python on 3 December 2026; the expense formula checked by hand."
+ }
+]

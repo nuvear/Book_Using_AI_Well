@@ -1,0 +1,615 @@
+[
+ {
+  "id": "w1045",
+  "s": "Heading 1",
+  "t": "Chapter 11 · Calculations and data: ask for the run"
+ },
+ {
+  "id": "w1046",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w1047",
+  "s": "Compact",
+  "t": "Tell an answer the model wrote from memory from one a tool calculated, and ask for the evidence that a tool ran."
+ },
+ {
+  "id": "w1048",
+  "s": "Compact",
+  "t": "Check a chart’s inputs before its picture: the rows that went in, the missing values, the units and the dates."
+ },
+ {
+  "id": "w1049",
+  "s": "Compact",
+  "t": "Read the same numbers on linear and logarithmic scales, and treat a projection as “if this rule held, then this value”, not as a forecast."
+ },
+ {
+  "id": "w1050",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w1051",
+  "s": "Panel Idea",
+  "t": "Many assistants can now run code. That changes what they can do: instead of writing a number that looks right, the model writes a small program, the app runs it, and an exact result comes back. It doesn’t change what you need to check. A correct program can answer the wrong question, plot the wrong rows or quietly fill a gap with a made-up value, and the model’s explanation afterwards can still misreport a correct result. So for a number, ask for the run: the expression that ran and what it printed. For a chart, ask for the rows and the rule: what went in, what was missing, and what any projection assumes. A polished result is not yet a checked result.",
+  "html": "Many assistants can now run code. That changes what they can do: instead of writing a number that <em>looks</em> right, the model writes a small program, the app runs it, and an exact result comes back. It doesn’t change what you need to check. A correct program can answer the wrong question, plot the wrong rows or quietly fill a gap with a made-up value, and the model’s explanation afterwards can still misreport a correct result. So for a number, <strong>ask for the run</strong>: the expression that ran and what it printed. For a chart, <strong>ask for the rows and the rule</strong>: what went in, what was missing, and what any projection assumes. A polished result is not yet a checked result."
+ },
+ {
+  "id": "w1052",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w1053",
+  "s": "Heading 3",
+  "t": "Three things an assistant can make, three kinds of evidence"
+ },
+ {
+  "id": "w1054",
+  "s": "First Paragraph",
+  "t": "Part III was about bringing facts into an answer. Part IV is about what an assistant makes with them: a number, a chart, a small app, a change to an existing project. Each one looks finished when it arrives. Each needs its own kind of evidence before you rely on it (Figure 11.1).",
+  "html": "Part III was about bringing facts into an answer. Part IV is about what an assistant <em>makes</em> with them: a number, a chart, a small app, a change to an existing project. Each one looks finished when it arrives. Each needs its own kind of evidence before you rely on it (Figure 11.1)."
+ },
+ {
+  "id": "w1055",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-11-1",
+  "w": 1300,
+  "h": 650,
+  "cap": "Figure 11.1 · Each output in this Part has its own evidence. A tool can make work exact or interactive; it doesn’t make it right."
+ },
+ {
+  "id": "w1056",
+  "s": "Image Caption",
+  "t": "Figure 11.1 · Each output in this Part has its own evidence. A tool can make work exact or interactive; it doesn’t make it right."
+ },
+ {
+  "id": "w1057",
+  "s": "Heading 3",
+  "t": "Two multiplications"
+ },
+ {
+  "id": "w1058",
+  "s": "First Paragraph",
+  "t": "Chapter 2 showed a model writing the digits of a product by prediction, not by calculation. This chapter is about telling which one happened. Start with something easy: 30 × 9. If an assistant says 270, it is right. But what have you learned about how it got there? Very little. Short sums like this appear countless times in training text (Chapter 3); the model may simply have predicted the familiar answer. One correct answer shows it was right on this problem, not that a calculator was involved.",
+  "html": "Chapter 2 showed a model writing the digits of a product by prediction, not by calculation. This chapter is about telling which one happened. Start with something easy: 30 × 9. If an assistant says 270, it is right. But what have you learned about <em>how</em> it got there? Very little. Short sums like this appear countless times in training text (Chapter 3); the model may simply have predicted the familiar answer. One correct answer shows it was right on this problem, not that a calculator was involved."
+ },
+ {
+  "id": "w1059",
+  "s": "Body Text",
+  "t": "Now try 987,654,321 × 123,456,789. Before asking anyone, predict the last digit. Only the last digits of the two numbers matter: 1 × 9 = 9, so the answer must end in 9. That is a cheap partial check. It catches some errors and leaves the other 17 digits unchecked."
+ },
+ {
+  "id": "w1060",
+  "s": "Heading 3",
+  "t": "Ask for the run, not only the answer"
+ },
+ {
+  "id": "w1061",
+  "s": "First Paragraph",
+  "t": "Here is a prompt that asks for evidence as well as an answer:"
+ },
+ {
+  "id": "w1062",
+  "s": "Source Code",
+  "t": "Use a code-execution tool to multiply 987654321 by 123456789\nusing exact integers. Show the expression you ran and its\noutput."
+ },
+ {
+  "id": "w1063",
+  "s": "First Paragraph",
+  "t": "When we ran print(987654321 * 123456789) in Python on 3 December 2026, it printed 121932631112635269, or 121,932,631,112,635,269. It ends in 9.",
+  "html": "When we ran print(987654321 * 123456789) in Python on 3 December 2026, it printed <strong>121932631112635269</strong>, or 121,932,631,112,635,269. It ends in 9."
+ },
+ {
+  "id": "w1064",
+  "s": "Body Text",
+  "t": "Look carefully at what the assistant shows you. Code displayed in the chat is a program someone could run. It isn’t evidence that anyone did. An execution record is: an output panel, or a “ran code” step you can expand, showing what the tool printed. If you can’t see a record, say that execution is unconfirmed, and run the expression yourself or in a second assistant.",
+  "html": "Look carefully at what the assistant shows you. <strong>Code displayed in the chat</strong> is a program someone <em>could</em> run. It isn’t evidence that anyone did. An <strong>execution record</strong> is: an output panel, or a “ran code” step you can expand, showing what the tool printed. If you can’t see a record, say that execution is unconfirmed, and run the expression yourself or in a second assistant."
+ },
+ {
+  "id": "w1065",
+  "s": "Body Text",
+  "t": "Most apps offer a code tool, though not always on every plan or by default. As of mid-December 2026, ChatGPT lists data analysis as limited on its Free plan, with more on paid plans. Claude runs code on every plan once “Code execution and file creation” (called “Create and edit files” in its newer settings) is switched on. Gemini can chart an attached spreadsheet, but its help pages don’t say how the chart was computed. Appendix A keeps these details current."
+ },
+ {
+  "id": "w1066",
+  "s": "Heading 3",
+  "t": "What happens when the assistant uses a code tool"
+ },
+ {
+  "id": "w1067",
+  "s": "First Paragraph",
+  "t": "When the assistant needs exact work, five things happen in turn (Figure 11.2). You ask. The model writes the program it thinks answers you. The app runs it in an interpreter, a separate program that does the calculation; the model itself does no arithmetic here. The output comes back: a result, a chart or an error. Then the model explains what happened, in its own words."
+ },
+ {
+  "id": "w1068",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-11-2",
+  "w": 1300,
+  "h": 810,
+  "cap": "Figure 11.2 · The model asks for a calculation, the app runs it, the model explains it. Two places to check, and neither needs you to read code."
+ },
+ {
+  "id": "w1069",
+  "s": "Image Caption",
+  "t": "Figure 11.2 · The model asks for a calculation, the app runs it, the model explains it. Two places to check, and neither needs you to read code."
+ },
+ {
+  "id": "w1070",
+  "s": "Body Text",
+  "t": "That gives two places to check, and neither requires reading code line by line:"
+ },
+ {
+  "id": "w1071",
+  "s": "Compact",
+  "t": "The program. A correct program can answer the wrong question. Did it use the rows, the units and the rule you meant? Compare the counts and dates it printed with what you expected.",
+  "html": "<strong>The program.</strong> A correct program can answer the wrong question. Did it use the rows, the units and the rule you meant? Compare the counts and dates it printed with what you expected."
+ },
+ {
+  "id": "w1072",
+  "s": "Compact",
+  "t": "The explanation. The words can misreport a correct result: a rounding slip, a wrong unit, billions read as millions. Do the final sentence and the chart labels match the printed output?",
+  "html": "<strong>The explanation.</strong> The words can misreport a correct result: a rounding slip, a wrong unit, billions read as millions. Do the final sentence and the chart labels match the printed output?"
+ },
+ {
+  "id": "w1073",
+  "s": "Heading 3",
+  "t": "A missing value becomes money"
+ },
+ {
+  "id": "w1074",
+  "s": "First Paragraph",
+  "t": "In his February 2025 video, Andrej Karpathy asked an assistant to plot OpenAI’s valuation over time. One year had no reported figure. The assistant filled it with 0.1, on an axis measured in US dollars, billions (Figure 11.3)."
+ },
+ {
+  "id": "w1075",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-11-3",
+  "w": 1300,
+  "h": 610,
+  "cap": "Figure 11.3 · A plotting convenience became a factual claim. Sketch for illustration, not the original chart."
+ },
+ {
+  "id": "w1076",
+  "s": "Image Caption",
+  "t": "Figure 11.3 · A plotting convenience became a factual claim. Sketch for illustration, not the original chart."
+ },
+ {
+  "id": "w1077",
+  "s": "Body Text",
+  "t": "How much money just appeared? 0.1 × US$1 billion = US$100 million, drawn exactly like a reported value. The program didn’t crash and the chart looked fine. Filling gaps is sometimes legitimate in analysis, but only when it is done on purpose, labelled as an estimate, with the method stated. Done silently, it invents a fact.",
+  "html": "How much money just appeared? 0.1 × US$1 billion = <strong>US$100 million</strong>, drawn exactly like a reported value. The program didn’t crash and the chart looked fine. Filling gaps is sometimes legitimate in analysis, but only when it is done on purpose, labelled as an estimate, with the method stated. Done silently, it invents a fact."
+ },
+ {
+  "id": "w1078",
+  "s": "Heading 3",
+  "t": "The data: four rows, three valuations"
+ },
+ {
+  "id": "w1079",
+  "s": "First Paragraph",
+  "t": "Here is a small table to practise on: four OpenAI announcements, checked against the company’s own pages on 3 December 2026. Post-money valuation is the value given to the company after a funding round; the amount raised is a different number.",
+  "html": "Here is a small table to practise on: four OpenAI announcements, checked against the company’s own pages on 3 December 2026. <strong>Post-money valuation</strong> is the value given to the company after a funding round; the amount raised is a different number."
+ },
+ {
+  "id": "wt7",
+  "s": "table",
+  "t": "[[\"Announcement\", \"Valuation (US$ billions)\", \"What the source provides\"], [\"11 Dec 2015\", \"missing\", \"Founding announcement. Funders \\u201ccommitted $1 billion\\u201d: a pledge, not a valuation.\"], [\"2 Oct 2024\", \"157\", \"US$6.6 billion raised at a US$157 billion post-money valuation.\"], [\"31 Mar 2025\", \"300\", \"US$40 billion raised at a US$300 billion post-money valuation.\"], [\"31 Mar 2026\", \"852\", \"US$122 billion committed at a US$852 billion post-money valuation.\"]]",
+  "data": [
+   [
+    "Announcement",
+    "Valuation (US$ billions)",
+    "What the source provides"
+   ],
+   [
+    "11 Dec 2015",
+    "missing",
+    "Founding announcement. Funders “committed $1 billion”: a pledge, not a valuation."
+   ],
+   [
+    "2 Oct 2024",
+    "157",
+    "US$6.6 billion raised at a US$157 billion post-money valuation."
+   ],
+   [
+    "31 Mar 2025",
+    "300",
+    "US$40 billion raised at a US$300 billion post-money valuation."
+   ],
+   [
+    "31 Mar 2026",
+    "852",
+    "US$122 billion committed at a US$852 billion post-money valuation."
+   ]
+  ]
+ },
+ {
+  "id": "w1080",
+  "s": "Body Text",
+  "t": "Two things to notice before any chart is drawn. The 2015 row stays in the table but has no comparable figure; plotting its US$1 billion pledge as a valuation would repeat Karpathy’s 0.1 mistake in a different form. And these are selected financing events, not a daily market price and not a complete history."
+ },
+ {
+  "id": "w1081",
+  "s": "Body Text",
+  "t": "Saved as a file, the table looks like this (the empty value after the first date is the missing figure):"
+ },
+ {
+  "id": "w1082",
+  "s": "Source Code",
+  "t": "event_date,post_money_usd_bn\n2015-12-11,\n2024-10-02,157\n2025-03-31,300\n2026-03-31,852"
+ },
+ {
+  "id": "w1083",
+  "s": "Heading 3",
+  "t": "Ask for a chart you can check"
+ },
+ {
+  "id": "w1084",
+  "s": "First Paragraph",
+  "t": "Attach the file and ask for the counts before you look at the picture:"
+ },
+ {
+  "id": "w1085",
+  "s": "Source Code",
+  "t": "Use the attached CSV. Run Python and show the input row count,\nthe count of reported valuations, and the dates you plotted.\nPlot the reported values as individual dots on their actual\ndates. Label the currency and unit. Preserve the missing value\nand explain how you handled it. Show the same observations on\nlinear and logarithmic vertical scales."
+ },
+ {
+  "id": "w1086",
+  "s": "First Paragraph",
+  "t": "Then inspect four things. Four rows in, three dots out: the 2015 row stays in the table, not on the plot. Currency and unit on the axis: US dollars, billions. Dots on their real dates: October 2024 and March 2025 are about six months apart, not a year. Two scales, the same three amounts: only the picture should change.",
+  "html": "Then inspect four things. <strong>Four rows in, three dots out:</strong> the 2015 row stays in the table, not on the plot. <strong>Currency and unit on the axis:</strong> US dollars, billions. <strong>Dots on their real dates:</strong> October 2024 and March 2025 are about six months apart, not a year. <strong>Two scales, the same three amounts:</strong> only the picture should change."
+ },
+ {
+  "id": "w1087",
+  "s": "Body Text",
+  "t": "If the chart shows four points, or draws 2015 at zero or at US$1 billion, you have found the same problem as the 0.1."
+ },
+ {
+  "id": "w1088",
+  "s": "Heading 3",
+  "t": "Same three amounts, two scales"
+ },
+ {
+  "id": "w1089",
+  "s": "First Paragraph",
+  "t": "On a linear scale, equal steps up the axis are equal dollar amounts. On a logarithmic (log) scale, equal steps are equal ratios: from 100 to 1,000 takes the same space as from 1,000 to 10,000 (Figure 11.4).",
+  "html": "On a <strong>linear</strong> scale, equal steps up the axis are equal dollar amounts. On a <strong>logarithmic</strong> (log) scale, equal steps are equal <em>ratios</em>: from 100 to 1,000 takes the same space as from 1,000 to 10,000 (Figure 11.4)."
+ },
+ {
+  "id": "w1090",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-11-4",
+  "w": 1300,
+  "h": 660,
+  "cap": "Figure 11.4 · The same three observations. Linear shows the dollar change; log shows the growth ratio. Neither is wrong."
+ },
+ {
+  "id": "w1091",
+  "s": "Image Caption",
+  "t": "Figure 11.4 · The same three observations. Linear shows the dollar change; log shows the growth ratio. Neither is wrong."
+ },
+ {
+  "id": "w1092",
+  "s": "Body Text",
+  "t": "On the linear chart, the last step (US$552 billion in a year) dwarfs the earlier one (US$143 billion). On the log chart the two steps look much more alike, because in ratio terms they are: ×1.9, then ×2.8. Which picture would someone choose to make the growth look dramatic? Which to make it look steady? Both are honest; they answer different questions. A log scale suits values that span a wide range or questions about percentage change, but label it clearly: many readers assume every axis is linear."
+ },
+ {
+  "id": "w1093",
+  "s": "Heading 3",
+  "t": "“Assume that growth continues”"
+ },
+ {
+  "id": "w1094",
+  "s": "First Paragraph",
+  "t": "Now someone asks: “The valuation went from US$300 billion to US$852 billion in exactly one year. Assume that growth continues, and give me the value on 31 March 2030.”",
+  "html": "Now someone asks: <em>“</em><em>The valuation went from US$300 billion to US$852 billion in exactly one year. Assume that growth continues, and give me the value on 31 March 2030.</em><em>”</em>"
+ },
+ {
+  "id": "w1095",
+  "s": "Body Text",
+  "t": "What does “that growth” mean? There are at least two readings, and both fit the two March figures exactly:"
+ },
+ {
+  "id": "w1096",
+  "s": "Compact",
+  "t": "Add the same amount each year: +US$552 billion a year. 852 + 4 × 552 = 3,060 billion, or US$3.06 trillion.",
+  "html": "<strong>Add the same amount each year:</strong> +US$552 billion a year. 852 + 4 × 552 = <strong>3,060 billion</strong>, or US$3.06 trillion."
+ },
+ {
+  "id": "w1097",
+  "s": "Compact",
+  "t": "Multiply by the same factor each year: ×2.84 a year (852 ÷ 300), which is growth of 184% a year. 852 × 2.84⁴ = 55,425.9 billion, or US$55.43 trillion.",
+  "html": "<strong>Multiply by the same factor each year:</strong> ×2.84 a year (852 ÷ 300), which is growth of 184% a year. 852 × 2.84⁴ = <strong>55,425.9 billion</strong>, or US$55.43 trillion."
+ },
+ {
+  "id": "w1098",
+  "s": "First Paragraph",
+  "t": "That is an eighteen-fold gap, and it comes entirely from the rule you assumed, not from the data (Figure 11.5). One annual interval gives no basis for choosing between them. Both results are conditional arithmetic: if this rule held for four more years, then this value. Neither is a forecast.",
+  "html": "That is an eighteen-fold gap, and it comes entirely from the rule you assumed, not from the data (Figure 11.5). One annual interval gives no basis for choosing between them. Both results are <strong>conditional arithmetic</strong>: <em>if</em> this rule held for four more years, <em>then</em> this value. Neither is a forecast."
+ },
+ {
+  "id": "w1099",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-11-5",
+  "w": 1300,
+  "h": 710,
+  "cap": "Figure 11.5 · One year of data, two 2030 answers. On a log scale the multiply rule is a straight line and the add rule flattens."
+ },
+ {
+  "id": "w1100",
+  "s": "Image Caption",
+  "t": "Figure 11.5 · One year of data, two 2030 answers. On a log scale the multiply rule is a straight line and the add rule flattens."
+ },
+ {
+  "id": "w1101",
+  "s": "Body Text",
+  "t": "Ask for both, and ask for the printed values first:"
+ },
+ {
+  "id": "w1102",
+  "s": "Source Code",
+  "t": "Starting on 31 March 2026, extend each rule for four annual\nsteps to 31 March 2030. Use the March 2025 and March 2026 rows\nfor calibration. Print each result in USD billions and\ntrillions. Draw the observations as dots and give each\nscenario a distinct line style. Use the calculated values for\nthe chart labels and final sentence. State the assumption\nbehind each."
+ },
+ {
+  "id": "w1103",
+  "s": "First Paragraph",
+  "t": "If the assistant calls either number “the expected valuation”, ask it to name the evidence for that expectation. The arithmetic can’t supply it: that would need evidence from outside these two numbers, such as revenue, markets or comparable companies."
+ },
+ {
+  "id": "w1104",
+  "s": "Heading 3",
+  "t": "What’s still open to challenge"
+ },
+ {
+  "id": "w1105",
+  "s": "First Paragraph",
+  "t": "Suppose the printed output and the chart both say US$55.43 trillion. The arithmetic is right. Three things are still open, and you can raise every one without reading any Python:"
+ },
+ {
+  "id": "w1106",
+  "s": "Compact",
+  "t": "The growth rule. Add the same amount, or multiply by the same factor? The data didn’t choose.",
+  "html": "<strong>The growth rule.</strong> Add the same amount, or multiply by the same factor? The data didn’t choose."
+ },
+ {
+  "id": "w1107",
+  "s": "Compact",
+  "t": "The calibration period. One annual interval, stretched across four years.",
+  "html": "<strong>The calibration period.</strong> One annual interval, stretched across four years."
+ },
+ {
+  "id": "w1108",
+  "s": "Compact",
+  "t": "What the inputs mean. Selected financing events: no daily price, no complete history.",
+  "html": "<strong>What the inputs mean.</strong> Selected financing events: no daily price, no complete history."
+ },
+ {
+  "id": "w1109",
+  "s": "Heading 2",
+  "t": "Worked example: “It will be worth US$55 billion”"
+ },
+ {
+  "id": "w1110",
+  "s": "Panel Example",
+  "t": "You ask for the 2030 scenarios and get back a tidy chart and this closing sentence:"
+ },
+ {
+  "id": "w1111",
+  "s": "Block Text",
+  "t": "“If growth continues, OpenAI will be worth about US$55 billion by 2030.” (illustrative)",
+  "html": "<em>“</em><em>If growth continues, OpenAI will be worth about US$55 billion by 2030.</em><em>”</em> (illustrative)"
+ },
+ {
+  "id": "w1112",
+  "s": "Panel Example",
+  "t": "Reconcile three numbers before you repeat it: the printed output, the unit in the table, and the sentence."
+ },
+ {
+  "id": "w1113",
+  "s": "Compact",
+  "t": "Printed output: 55,425.93 (US$ billions) for the multiply rule; 3,060 for the add rule.",
+  "html": "<strong>Printed output:</strong> 55,425.93 (US$ billions) for the multiply rule; 3,060 for the add rule."
+ },
+ {
+  "id": "w1114",
+  "s": "Compact",
+  "t": "Unit: the table and axis are in billions, so 55,425.93 billion is US$55.43 trillion. There are 1,000 billions in a trillion. The sentence is out by a factor of a thousand, an easy slip to make out loud.",
+  "html": "<strong>Unit:</strong> the table and axis are in billions, so 55,425.93 billion is <strong>US$55.43 trillion</strong>. There are 1,000 billions in a trillion. The sentence is out by a factor of a thousand, an easy slip to make out loud."
+ },
+ {
+  "id": "w1115",
+  "s": "Compact",
+  "t": "“If growth continues”: which growth? The sentence quietly picked the multiply rule and dropped the add rule.",
+  "html": "<strong>“</strong><strong>If growth continues</strong><strong>”</strong><strong>:</strong> which growth? The sentence quietly picked the multiply rule and dropped the add rule."
+ },
+ {
+  "id": "w1116",
+  "s": "Compact",
+  "t": "“Will be worth”: a forecast word on a piece of conditional arithmetic.",
+  "html": "<strong>“</strong><strong>Will be worth</strong><strong>”</strong><strong>:</strong> a forecast word on a piece of conditional arithmetic."
+ },
+ {
+  "id": "w1117",
+  "s": "Panel Example",
+  "t": "A sentence the evidence supports:"
+ },
+ {
+  "id": "w1118",
+  "s": "Block Text",
+  "t": "“If the valuation kept multiplying by 2.84 each year, as it did between March 2025 and March 2026, it would reach about US$55.4 trillion on 31 March 2030. If it kept adding US$552 billion a year, it would reach about US$3.06 trillion. One year of data can’t tell us which rule, if either, will hold.”",
+  "html": "<em>“</em><em>If the valuation kept multiplying by 2.84 each year, as it did between March 2025 and March 2026, it would reach about US$55.4 trillion on 31 March 2030. If it kept adding US$552 billion a year, it would reach about US$3.06 trillion. One year of data can’t tell us which rule, if either, will hold.</em><em>”</em>"
+ },
+ {
+  "id": "w1119",
+  "s": "Panel Example",
+  "t": "Notice that the program was never wrong. The mistakes were in the explanation and in the question nobody asked."
+ },
+ {
+  "id": "w1120",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w1121",
+  "s": "Compact",
+  "t": "Ask for the run. Paste the multiplication prompt into an assistant with a code tool. Find the execution record. Does the output end in 9, and does it match 121,932,631,112,635,269? If there is no record, what does the assistant say when you ask whether it actually ran the code?",
+  "html": "<strong>Ask for the run.</strong> Paste the multiplication prompt into an assistant with a code tool. Find the execution record. Does the output end in 9, and does it match 121,932,631,112,635,269? If there is no record, what does the assistant say when you ask whether it actually ran the code?"
+ },
+ {
+  "id": "w1122",
+  "s": "Compact",
+  "t": "Chart with a gap. Save the four-row CSV as a file, attach it, and send the chart prompt. Read the counts aloud before you look at the chart. How did it handle 2015?",
+  "html": "<strong>Chart with a gap.</strong> Save the four-row CSV as a file, attach it, and send the chart prompt. Read the counts aloud before you look at the chart. How did it handle 2015?"
+ },
+ {
+  "id": "w1123",
+  "s": "Compact",
+  "t": "Two rules. Send the scenario prompt. Do the printed values, the chart labels and the final sentence all agree, in the same unit?",
+  "html": "<strong>Two rules.</strong> Send the scenario prompt. Do the printed values, the chart labels and the final sentence all agree, in the same unit?"
+ },
+ {
+  "id": "w1124",
+  "s": "Compact",
+  "t": "Your own data. Take a small table from your work with one missing value: monthly sales with a gap, survey results with a blank. Ask for a chart, and ask how the gap was handled.",
+  "html": "<strong>Your own data.</strong> Take a small table from your work with one missing value: monthly sales with a gap, survey results with a blank. Ask for a chart, and ask how the gap was handled."
+ },
+ {
+  "id": "w1125",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1126",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1127",
+  "s": "Compact",
+  "t": "Trusting a number because it looks precise. Eighteen digits written from memory are still written from memory. Look for the run.",
+  "html": "<strong>Trusting a number because it looks precise.</strong> Eighteen digits written from memory are still written from memory. Look for the run."
+ },
+ {
+  "id": "w1128",
+  "s": "Compact",
+  "t": "Taking code in the chat as proof it ran. Code shown is a program; an execution record is evidence.",
+  "html": "<strong>Taking code in the chat as proof it ran.</strong> Code shown is a program; an execution record is evidence."
+ },
+ {
+  "id": "w1129",
+  "s": "Compact",
+  "t": "Looking at the chart before the counts. Check rows in, points out, units and dates first.",
+  "html": "<strong>Looking at the chart before the counts.</strong> Check rows in, points out, units and dates first."
+ },
+ {
+  "id": "w1130",
+  "s": "Compact",
+  "t": "Letting a gap be filled silently. Ask for missing values to be preserved, or labelled as estimates with the method stated.",
+  "html": "<strong>Letting a gap be filled silently.</strong> Ask for missing values to be preserved, or labelled as estimates with the method stated."
+ },
+ {
+  "id": "w1131",
+  "s": "Compact",
+  "t": "Reading a log chart as if it were linear. Equal steps are equal ratios, not equal amounts.",
+  "html": "<strong>Reading a log chart as if it were linear.</strong> Equal steps are equal ratios, not equal amounts."
+ },
+ {
+  "id": "w1132",
+  "s": "Compact",
+  "t": "Calling conditional arithmetic a forecast. “If this rule held” is not “it will”.",
+  "html": "<strong>Calling conditional arithmetic a forecast.</strong> “If this rule held” is not “it will”."
+ },
+ {
+  "id": "w1133",
+  "s": "Compact",
+  "t": "Saying the number without its unit. 55,426 billion is 55 trillion, not 55 billion.",
+  "html": "<strong>Saying the number without its unit.</strong> 55,426 billion is 55 trillion, not 55 billion."
+ },
+ {
+  "id": "w1135",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1136",
+  "s": "Panel Check",
+  "t": "For a number, ask for the run. For a chart, ask for the rows and the rule. Then check that the sentence matches what was printed.",
+  "html": "For a number, <strong>ask for the run</strong>. For a chart, <strong>ask for the rows and the rule</strong>. Then check that the sentence matches what was printed."
+ },
+ {
+  "id": "w1137",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1138",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1139",
+  "s": "Panel Reflection",
+  "t": "1. Which numbers in your work could look exact while having been written from memory? How would you tell?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Which numbers in your work could look exact while having been written from memory? How would you tell?</strong>"
+ },
+ {
+  "id": "w1144",
+  "s": "Panel Reflection",
+  "t": "2. Where do gaps or placeholders appear in the data you use, and who decides how they are filled?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Where do gaps or placeholders appear in the data you use, and who decides how they are filled?</strong>"
+ },
+ {
+  "id": "w1149",
+  "s": "Panel Reflection",
+  "t": "3. Recall a projection or target you’ve seen at work. Which rule did it assume, and was that rule stated?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Recall a projection or target you’ve seen at work. Which rule did it assume, and was that rule stated?</strong>"
+ },
+ {
+  "id": "w1154",
+  "s": "Panel Reflection",
+  "t": "4. Which unit slips (thousands, millions, billions; per cent and percentage points) are easiest to make in your field?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Which unit slips (thousands, millions, billions; per cent and percentage points) are easiest to make in your field?</strong>"
+ },
+ {
+  "id": "w1159",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1160",
+  "s": "Panel Change",
+  "t": "Code tools change name, plan and default settings often, and some apps now decide by themselves when to run code. Appendix A records which plans include them as of mid-December 2026. The valuation figures are a snapshot from four dated announcements; newer rounds will add rows. The checks in this chapter (the run, the rows, the rule) don’t depend on any of that."
+ },
+ {
+  "id": "w1161",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1162",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for the code-tool and valuation-chart examples."
+ },
+ {
+  "id": "w1163",
+  "s": "Compact",
+  "t": "OpenAI announcements of 11 December 2015, 2 October 2024, 31 March 2025 and 31 March 2026 (“OpenAI raises $122 billion to accelerate the next phase of AI”), checked 3 December 2026."
+ },
+ {
+  "id": "w1164",
+  "s": "Compact",
+  "t": "ChatGPT pricing page (chatgpt.com/pricing); Claude Help Center, “Create and edit files with Claude”; Gemini Apps Help, “Upload & analyze files in Gemini Apps”; all checked 12 December 2026."
+ },
+ {
+  "id": "w1165",
+  "s": "Compact",
+  "t": "Calculations rerun in Python 3 on 3 December 2026."
+ }
+]

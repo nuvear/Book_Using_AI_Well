@@ -1,0 +1,456 @@
+[
+ {
+  "id": "w602",
+  "s": "Heading 1",
+  "t": "Chapter 7 · Thinking models: when more reasoning helps"
+ },
+ {
+  "id": "w603",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w604",
+  "s": "Compact",
+  "t": "Decide whether a disappointing answer needs more reasoning, a missing fact, or a test."
+ },
+ {
+  "id": "w605",
+  "s": "Compact",
+  "t": "Explain the difference between what training gives a model and what extra thinking time adds."
+ },
+ {
+  "id": "w606",
+  "s": "Compact",
+  "t": "Treat a model’s displayed reasoning as a summary to check, and test a proposed fix with a case that could actually fail."
+ },
+ {
+  "id": "w607",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w608",
+  "s": "Panel Idea",
+  "t": "Most assistants now have a thinking (or reasoning) setting: the model spends more effort working through a problem before it answers. It is easy to treat that setting as a general “be smarter” switch. It isn’t. More thinking helps when the model has all the facts it needs but must connect them carefully: apply several rules at once, work through a schedule, find a subtle bug. It cannot supply a fact the model doesn’t have, and it cannot prove its own answer right. So when an answer disappoints, don’t reach for the dial first. Ask where it went wrong: a missed connection between facts you gave (try more reasoning), a missing fact (get it from a current source), or a proposed fix (choose a test that could fail, predict the result, and run it).",
+  "html": "Most assistants now have a <strong>thinking</strong> (or reasoning) setting: the model spends more effort working through a problem before it answers. It is easy to treat that setting as a general “be smarter” switch. It isn’t. More thinking helps when the model has all the facts it needs but must connect them carefully: apply several rules at once, work through a schedule, find a subtle bug. It cannot supply a fact the model doesn’t have, and it cannot prove its own answer right. So when an answer disappoints, don’t reach for the dial first. <strong>Ask where it went wrong</strong>: a missed connection between facts you gave (try more reasoning), a missing fact (get it from a current source), or a proposed fix (choose a test that could fail, predict the result, and run it)."
+ },
+ {
+  "id": "w609",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w610",
+  "s": "Heading 3",
+  "t": "Same trip, three different jobs"
+ },
+ {
+  "id": "w611",
+  "s": "First Paragraph",
+  "t": "Return to the Batam trip from Chapter 6: three adults, four nights, S$700 for accommodation. Here are three questions about it. For which would you turn up the thinking level? What would you do first for the other two? Decide before you look at Figure 7.1."
+ },
+ {
+  "id": "w612",
+  "s": "Compact",
+  "t": "“Suggest three things we could enjoy in Batam.”",
+  "html": "<em>“</em><em>Suggest three things we could enjoy in Batam.</em><em>”</em>"
+ },
+ {
+  "id": "w613",
+  "s": "Compact",
+  "t": "“Here are three hotels’ nightly rates, fees and occupancy rules. Which can put all three adults in one room for four nights within S$700?”",
+  "html": "<em>“</em><em>Here are three hotels’ nightly rates, fees and occupancy rules. Which can put all three adults in one room for four nights within S$700?</em><em>”</em>"
+ },
+ {
+  "id": "w614",
+  "s": "Compact",
+  "t": "“Is tomorrow’s ferry still scheduled to sail?”",
+  "html": "<em>“</em><em>Is tomorrow’s ferry still scheduled to sail?</em><em>”</em>"
+ },
+ {
+  "id": "w615",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-7-1",
+  "w": 1300,
+  "h": 670,
+  "cap": "Figure 7.1 · The topic stayed the same; the job changed. Ideas need speed, combining rules needs reasoning, a current fact needs a source."
+ },
+ {
+  "id": "w616",
+  "s": "Image Caption",
+  "t": "Figure 7.1 · The topic stayed the same; the job changed. Ideas need speed, combining rules needs reasoning, a current fact needs a source."
+ },
+ {
+  "id": "w617",
+  "s": "Body Text",
+  "t": "The first needs ideas to discuss, so a fast answer is fine. The second asks the model to apply rates, fees and occupancy rules together, which is exactly where more reasoning can help; afterwards, check each room it calls eligible and recalculate the total yourself. The third depends on what is true today: no amount of thinking about an old timetable will reveal tomorrow’s cancellation. Check the ferry operator’s latest service update instead (Chapter 8)."
+ },
+ {
+  "id": "w618",
+  "s": "Heading 3",
+  "t": "Training builds the skill; thinking time works the problem"
+ },
+ {
+  "id": "w619",
+  "s": "First Paragraph",
+  "t": "An analogy from work helps. An engineer’s training and experience set what they are capable of. On a tricky design problem, extra time lets them try another approach or check a calculation; it doesn’t give them knowledge they never had. Language models have a similar split (Figure 7.2)."
+ },
+ {
+  "id": "w620",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-7-2",
+  "w": 1300,
+  "h": 640,
+  "cap": "Figure 7.2 · Training happens once, before you use the model. The thinking setting changes how much work it does on your question."
+ },
+ {
+  "id": "w621",
+  "s": "Image Caption",
+  "t": "Figure 7.2 · Training happens once, before you use the model. The thinking setting changes how much work it does on your question."
+ },
+ {
+  "id": "w622",
+  "s": "Body Text",
+  "t": "During training (Chapter 3), pre-training teaches the model to predict the next token across a vast amount of text, and post-training shapes it into an assistant. For thinking models, one post-training step matters most: reinforcement learning, in which the model tries many solutions and is rewarded for the ones that succeed. When a program can check success automatically (is the maths right? do the code’s tests pass?), its verdict becomes the reward. Over many problems the model learns to work step by step, try alternatives and check itself. Recipes differ: DeepSeek reported in January 2025 that a version of its R1 model trained with reinforcement learning straight after pre-training, with no worked examples first, still learned to reason at length.",
+  "html": "<strong>During training</strong> (Chapter 3), pre-training teaches the model to predict the next token across a vast amount of text, and post-training shapes it into an assistant. For thinking models, one post-training step matters most: <strong>reinforcement learning</strong>, in which the model tries many solutions and is rewarded for the ones that succeed. When a program can check success automatically (is the maths right? do the code’s tests pass?), its verdict becomes the reward. Over many problems the model learns to work step by step, try alternatives and check itself. Recipes differ: DeepSeek reported in January 2025 that a version of its R1 model trained with reinforcement learning straight after pre-training, with no worked examples first, still learned to reason at length."
+ },
+ {
+  "id": "w623",
+  "s": "Body Text",
+  "t": "While answering, a thinking model can spend more computation on the problem in front of it before it commits to an answer. This is called inference-time or test-time compute. When OpenAI introduced its first reasoning model, o1, in September 2024, it reported that performance on hard reasoning tests kept improving as the model was allowed more thinking time. The thinking setting in your app controls that time. It doesn’t retrain anything, and a particular answer still needs checking.",
+  "html": "<strong>While answering</strong>, a thinking model can spend more computation on the problem in front of it before it commits to an answer. This is called <strong>inference-time</strong> or <strong>test-time compute</strong>. When OpenAI introduced its first reasoning model, o1, in September 2024, it reported that performance on hard reasoning tests kept improving as the model was allowed more thinking time. The thinking setting in your app controls that time. It doesn’t retrain anything, and a particular answer still needs checking."
+ },
+ {
+  "id": "w624",
+  "s": "Body Text",
+  "t": "Two practical consequences follow. More thinking means a slower answer and, on most plans, more of your allowance. And on easy questions it mostly adds waiting time."
+ },
+ {
+  "id": "w625",
+  "s": "Heading 3",
+  "t": "Where the thinking control is (mid-December 2026)"
+ },
+ {
+  "id": "wt5",
+  "s": "table",
+  "t": "[[\"App\", \"Where it is\", \"Watch out for\"], [\"ChatGPT\", \"In the message box: select the current thinking level. With GPT-6: Instant, Medium, High and Extra High. Plus gets the first three; Extra High needs Pro, or a Business or Enterprise workspace that offers it.\", \"On Plus and Pro, ChatGPT no longer moves up to more thinking by itself; choose the level with the control. Free and Go use GPT-6 Luna without these levels: select Think (Think harder on mobile) for one message.\"], [\"Gemini\", \"Auto picks the model and the thinking level for you. With a paid Google AI plan, pick a model, then pick a thinking level.\", \"Compare thinking levels on a model you picked yourself, not on Auto.\"], [\"Claude\", \"The model menu next to the send button has an effort level. On the current Haiku, Sonnet and Opus models, thinking is always on, so effort is the control.\", \"To make Claude think less, choose a lower effort.\"]]",
+  "data": [
+   [
+    "App",
+    "Where it is",
+    "Watch out for"
+   ],
+   [
+    "ChatGPT",
+    "In the message box: select the current thinking level. With GPT-6: Instant, Medium, High and Extra High. Plus gets the first three; Extra High needs Pro, or a Business or Enterprise workspace that offers it.",
+    "On Plus and Pro, ChatGPT no longer moves up to more thinking by itself; choose the level with the control. Free and Go use GPT-6 Luna without these levels: select Think (Think harder on mobile) for one message."
+   ],
+   [
+    "Gemini",
+    "Auto picks the model and the thinking level for you. With a paid Google AI plan, pick a model, then pick a thinking level.",
+    "Compare thinking levels on a model you picked yourself, not on Auto."
+   ],
+   [
+    "Claude",
+    "The model menu next to the send button has an effort level. On the current Haiku, Sonnet and Opus models, thinking is always on, so effort is the control.",
+    "To make Claude think less, choose a lower effort."
+   ]
+  ]
+ },
+ {
+  "id": "w626",
+  "s": "Body Text",
+  "t": "Whatever you use, write down the model and the level you actually saw: the same habit as the four checks in Chapter 6. Appendix A keeps this table current."
+ },
+ {
+  "id": "w627",
+  "s": "Heading 3",
+  "t": "“I double-checked the total”: what would you want to see?"
+ },
+ {
+  "id": "w628",
+  "s": "First Paragraph",
+  "t": "Thinking models often show their reasoning, or a summary of it, before the answer. It is tempting to read that as proof. It isn’t. In April 2025 Anthropic published a study in which researchers slipped hints into questions and then checked whether reasoning models admitted using them. When a model’s answer relied on a hint, its displayed reasoning mentioned the hint only a minority of the time: on average 25% for Claude 3.7 Sonnet and 39% for DeepSeek R1 (Figure 7.3)."
+ },
+ {
+  "id": "w629",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-7-3",
+  "w": 1300,
+  "h": 580,
+  "cap": "Figure 7.3 · Displayed reasoning is an incomplete record of what influenced an answer. Ask for figures you can check yourself."
+ },
+ {
+  "id": "w630",
+  "s": "Image Caption",
+  "t": "Figure 7.3 · Displayed reasoning is an incomplete record of what influenced an answer. Ask for figures you can check yourself."
+ },
+ {
+  "id": "w631",
+  "s": "Body Text",
+  "t": "The study doesn’t show that models lie; it shows that the written reasoning leaves things out. So when an assistant says “I double-checked the hotel total; it fits your budget”, ask it to show the inputs you can check independently: the nightly rate, the number of nights, the charge for the third adult, and the arithmetic step by step. Those, not the explanation, give you confidence."
+ },
+ {
+  "id": "w632",
+  "s": "Heading 3",
+  "t": "Test the fix, don’t assume it"
+ },
+ {
+  "id": "w633",
+  "s": "First Paragraph",
+  "t": "In his February 2025 talk, Karpathy describes a piece of his code that kept failing a check. A fast model without thinking listed general things to double-check but didn’t find the problem. A thinking model, after about a minute, found it: two values were being packed in one order and unpacked in the other. Then he tried other assistants. Several found it too, including one that was not a thinking model at all. The lesson isn’t “thinking models win”. It is: don’t assume; test.",
+  "html": "In his February 2025 talk, Karpathy describes a piece of his code that kept failing a check. A fast model without thinking listed general things to double-check but didn’t find the problem. A thinking model, after about a minute, found it: two values were being packed in one order and unpacked in the other. Then he tried other assistants. Several found it too, including one that was not a thinking model at all. The lesson isn’t “thinking models win”. It is: <strong>don’t assume; test.</strong>"
+ },
+ {
+  "id": "w634",
+  "s": "Body Text",
+  "t": "The same kind of bug turns up in ordinary spreadsheets. A finance team checks expense claims by pairing each claimed amount with the approved amount, item by item. The claim lists Taxi, Hotel; the approval sheet lists Hotel, Taxi. The check compares them in position order (Figure 7.4).",
+  "html": "The same kind of bug turns up in ordinary spreadsheets. A finance team checks expense claims by pairing each claimed amount with the approved amount, item by item. The claim lists <em>Taxi, Hotel</em>; the approval sheet lists <em>Hotel, Taxi</em>. The check compares them in position order (Figure 7.4)."
+ },
+ {
+  "id": "w635",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-7-4",
+  "w": 1300,
+  "h": 730,
+  "cap": "Figure 7.4 · A check that passes with the bug still in it. Equal values hide a swap; unequal values expose it."
+ },
+ {
+  "id": "w636",
+  "s": "Image Caption",
+  "t": "Figure 7.4 · A check that passes with the bug still in it. Equal values hide a swap; unequal values expose it."
+ },
+ {
+  "id": "w637",
+  "s": "Body Text",
+  "t": "Test it with a claim where both items are S$50 and every pair matches: PASS. The swap is still there, but swapping two equal numbers changes nothing, so this test cannot catch it. Test it with Taxi S$25 and Hotel S$180: the pairs become (25, 180) and (180, 25), and the check FAILS, which exposes the bug. Put both lists in the same order and both tests pass.",
+  "html": "Test it with a claim where both items are S$50 and every pair matches: PASS. The swap is still there, but swapping two equal numbers changes nothing, so this test <em>cannot</em> catch it. Test it with Taxi S$25 and Hotel S$180: the pairs become (25, 180) and (180, 25), and the check FAILS, which exposes the bug. Put both lists in the same order and both tests pass."
+ },
+ {
+  "id": "w638",
+  "s": "Body Text",
+  "t": "That is the habit for any fix an assistant proposes, in code, a spreadsheet or a process: choose a test that could fail, predict the result, then run it. Keep the test that would catch the mistake if it came back.",
+  "html": "That is the habit for any fix an assistant proposes, in code, a spreadsheet or a process: <strong>choose a test that could fail, predict the result, then run it.</strong> Keep the test that would catch the mistake if it came back."
+ },
+ {
+  "id": "w639",
+  "s": "Heading 3",
+  "t": "When an answer disappoints, ask where it went wrong"
+ },
+ {
+  "id": "w640",
+  "s": "First Paragraph",
+  "t": "Figure 7.5 puts the chapter on one page."
+ },
+ {
+  "id": "w641",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-7-5",
+  "w": 1300,
+  "h": 600,
+  "cap": "Figure 7.5 · Three ways an answer can fall short, and the remedy for each."
+ },
+ {
+  "id": "w642",
+  "s": "Image Caption",
+  "t": "Figure 7.5 · Three ways an answer can fall short, and the remedy for each."
+ },
+ {
+  "id": "w643",
+  "s": "Heading 2",
+  "t": "Worked example: the hotel says it fits"
+ },
+ {
+  "id": "w644",
+  "s": "Panel Example",
+  "t": "An assistant tells you: “This hotel fits your S$700 budget: S$640 for four nights in one room, priced for two adults.” (illustrative)",
+  "html": "An assistant tells you: <em>“</em><em>This hotel fits your S$700 budget: S$640 for four nights in one room, priced for two adults.</em><em>”</em> (illustrative)"
+ },
+ {
+  "id": "w645",
+  "s": "Panel Example",
+  "t": "Three adults are travelling. Before recalculating anything, notice what is missing: does the room allow a third adult at all, and if so, what does the third adult cost? Turning up the thinking level now would only produce a more elaborate answer built on the same gap. The remedy is to get the facts."
+ },
+ {
+  "id": "w646",
+  "s": "Panel Example",
+  "t": "You write to the hotel. It replies: “Three adults may share the room. The third adult costs S$20 per night, inclusive of fees. There are no other charges.” (illustrative)",
+  "html": "You write to the hotel. It replies: <em>“</em><em>Three adults may share the room. The third adult costs S$20 per night, inclusive of fees. There are no other charges.</em><em>”</em> (illustrative)"
+ },
+ {
+  "id": "w647",
+  "s": "Panel Example",
+  "t": "Now the arithmetic is simple enough to check by hand: S$640 + (4 × S$20) = S$720. The room fits the group but is S$20 over the S$700 budget.",
+  "html": "Now the arithmetic is simple enough to check by hand: S$640 + (4 × S$20) = <strong>S$720</strong>. The room fits the group but is <strong>S$20 over</strong> the S$700 budget."
+ },
+ {
+  "id": "w648",
+  "s": "Panel Example",
+  "t": "Would more thinking have helped before the hotel replied? No: a fact was missing. Does it add anything now? No: the sum is easy to check yourself. The right remedy at each step was different, and neither was the thinking dial."
+ },
+ {
+  "id": "w649",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w650",
+  "s": "Panel Try",
+  "t": "Find your control. Open the assistant you use. Where is the thinking or effort setting? What levels can you choose on your plan? Write down the model and the level.",
+  "html": "<strong>Find your control.</strong> Open the assistant you use. Where is the thinking or effort setting? What levels can you choose on your plan? Write down the model and the level."
+ },
+ {
+  "id": "w651",
+  "s": "Panel Try",
+  "t": "Same model, two effort levels (for readers who write code; others go to exercise 3). In two fresh chats with the same model and the same tools, one at a lower and one at a higher effort level, paste this prompt:",
+  "html": "<strong>Same model, two effort levels</strong> (for readers who write code; others go to exercise 3). In two fresh chats with the same model and the same tools, one at a lower and one at a higher effort level, paste this prompt:"
+ },
+ {
+  "id": "w652",
+  "s": "Source Code",
+  "t": "My program has two parameters, weight and bias. One method\nreturns numerical gradients in [weight, bias] order. Another\ncalculates d_weight and d_bias. The methods agree for each\nnamed parameter, but the checker sometimes fails.\n\ndef check(numerical, d_weight, d_bias):\n    analytic = [d_bias, d_weight]\n    return list(zip(numerical, analytic))\n\nEach returned pair passes if its two values match. Identify\nthe cause, give the smallest correction, and predict the two\npairs after the fix. Use W for the weight gradient and B for\nthe bias gradient."
+ },
+ {
+  "id": "w653",
+  "s": "Panel Try",
+  "t": "Score each answer out of 3 (one point each for the cause, the fix and the prediction) and note how long each took. Don’t read the answer key until both are scored."
+ },
+ {
+  "id": "w654",
+  "s": "Panel Try",
+  "t": "Choose values that can fail. For the expense check in Figure 7.4, pick your own pair of amounts that would expose the swap, and predict what the check will print before and after the fix.",
+  "html": "<strong>Choose values that can fail.</strong> For the expense check in Figure 7.4, pick your own pair of amounts that would expose the swap, and predict what the check will print before and after the fix."
+ },
+ {
+  "id": "w655",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w656",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w657",
+  "s": "Compact",
+  "t": "Turning up the thinking level for a missing fact. More reasoning about old or absent information gives a longer wrong answer.",
+  "html": "<strong>Turning up the thinking level for a missing fact.</strong> More reasoning about old or absent information gives a longer wrong answer."
+ },
+ {
+  "id": "w658",
+  "s": "Compact",
+  "t": "Treating displayed reasoning as proof. It is a partial summary; check the inputs and the arithmetic.",
+  "html": "<strong>Treating displayed reasoning as proof.</strong> It is a partial summary; check the inputs and the arithmetic."
+ },
+ {
+  "id": "w659",
+  "s": "Compact",
+  "t": "Testing with values that can’t fail. Equal values, round numbers or the example the assistant chose can all hide the bug.",
+  "html": "<strong>Testing with values that can’t fail.</strong> Equal values, round numbers or the example the assistant chose can all hide the bug."
+ },
+ {
+  "id": "w660",
+  "s": "Compact",
+  "t": "Comparing two different models when you meant to test the thinking level. Change one thing at a time.",
+  "html": "<strong>Comparing two different models when you meant to test the thinking level.</strong> Change one thing at a time."
+ },
+ {
+  "id": "w661",
+  "s": "Compact",
+  "t": "Drawing a general verdict from one run. One problem, one run says little; a fair comparison needs several unseen problems and repeated runs.",
+  "html": "<strong>Drawing a general verdict from one run.</strong> One problem, one run says little; a fair comparison needs several unseen problems and repeated runs."
+ },
+ {
+  "id": "w663",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w664",
+  "s": "Panel Check",
+  "t": "When an answer disappoints, ask where it went wrong: a missed connection, a missing fact, or an untested fix? Then choose the remedy that fits.",
+  "html": "When an answer disappoints, ask <strong>where it went wrong: a missed connection, a missing fact, or an untested fix?</strong> Then choose the remedy that fits."
+ },
+ {
+  "id": "w665",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w666",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w667",
+  "s": "Panel Reflection",
+  "t": "1. Recall an AI answer that disappointed you. Was it a missed connection, a missing fact, or an untested fix? What would the right remedy have been?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Recall an AI answer that disappointed you. Was it a missed connection, a missing fact, or an untested fix? What would the right remedy have been?</strong>"
+ },
+ {
+  "id": "w672",
+  "s": "Panel Reflection",
+  "t": "2. Where in your work could a check pass while the mistake is still there? What test would expose it?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Where in your work could a check pass while the mistake is still there? What test would expose it?</strong>"
+ },
+ {
+  "id": "w677",
+  "s": "Panel Reflection",
+  "t": "3. When an assistant says “I checked this”, what will you ask it to show you from now on?",
+  "html": "<strong>3.</strong><strong> </strong><strong>When an assistant says</strong><strong> </strong><strong>“</strong><strong>I checked this</strong><strong>”</strong><strong>, what will you ask it to show you from now on?</strong>"
+ },
+ {
+  "id": "w682",
+  "s": "Panel Reflection",
+  "t": "4. Which of your regular tasks genuinely needs a higher thinking level, and which only feel as if they do?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Which of your regular tasks genuinely needs a higher thinking level, and which only feel as if they do?</strong>"
+ },
+ {
+  "id": "w687",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w688",
+  "s": "Panel Change",
+  "t": "The names and locations of thinking controls change with almost every release; some apps now add reasoning automatically on some plans. Appendix A has the position in mid-December 2026. The research findings in this chapter are dated: they describe the models studied at the time, and newer models may do better or worse. The remedy guide in Figure 7.5 does not depend on any of them."
+ },
+ {
+  "id": "w689",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w690",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), the chapter “Thinking models and when to use them” (from 22:54), for the bug-finding example."
+ },
+ {
+  "id": "w691",
+  "s": "Compact",
+  "t": "OpenAI, “Learning to reason with LLMs” (12 September 2024), on o1 and performance with more thinking time."
+ },
+ {
+  "id": "w692",
+  "s": "Compact",
+  "t": "DeepSeek-AI, “DeepSeek-R1: Incentivizing reasoning capability in LLMs via reinforcement learning” (arXiv 2501.12948, January 2025)."
+ },
+ {
+  "id": "w693",
+  "s": "Compact",
+  "t": "Anthropic, “Reasoning models don’t always say what they think” (3 April 2025)."
+ },
+ {
+  "id": "w694",
+  "s": "Compact",
+  "t": "OpenAI Help Center, “Choosing a model in ChatGPT” (help.openai.com/en/articles/20001354), and ChatGPT release notes; Gemini Apps Help, “About Gemini models”; Claude Help Center, “Change the model, effort, and thinking settings”; all checked 12 December 2026."
+ }
+]

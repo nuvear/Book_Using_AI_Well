@@ -1,0 +1,262 @@
+{
+ "f12-1": {
+  "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-2": {
+  "url": "https://developers.openai.com/api/docs/models",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-3": {
+  "url": "https://chatgpt.com/pricing",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-4": {
+  "url": "https://help.openai.com/en/articles/20001639-why-does-chatgpt-say-context-window-full-or-chat-memory-full",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-5": {
+  "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-6": {
+  "url": "https://help.openai.com/en/articles/20001354",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-7": {
+  "url": "https://help.openai.com/en/articles/20001354",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-8": {
+  "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-9": {
+  "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-10": {
+  "url": "https://help.openai.com/en/articles/10416312-visual-retrieval-with-pdfs-faq",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-11": {
+  "url": "https://chatgpt.com/pricing",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-12": {
+  "url": "https://help.openai.com/en/articles/20001246-working-with-writing-blocks-and-code-blocks",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-13": {
+  "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-14": {
+  "url": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-15": {
+  "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-16": {
+  "url": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-17": {
+  "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-18": {
+  "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-19": {
+  "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-20": {
+  "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-21": {
+  "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-22": {
+  "url": "https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt",
+  "linkChecked": "2026-12-14"
+ },
+ "f12-23": {
+  "url": "https://help.openai.com/en/articles/20001061-lockdown-mode",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-1": {
+  "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-2": {
+  "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-3": {
+  "url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-4": {
+  "url": "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-5": {
+  "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-6": {
+  "url": "https://claude.com/pricing",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-7": {
+  "url": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-8": {
+  "url": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-9": {
+  "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-10": {
+  "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-11": {
+  "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-12": {
+  "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-13": {
+  "url": "https://claude.com/pricing",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-14": {
+  "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-15": {
+  "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-16": {
+  "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-17": {
+  "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-18": {
+  "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-19": {
+  "url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
+  "linkChecked": "2026-12-14"
+ },
+ "f13-20": {
+  "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-1": {
+  "url": "https://aistudio.google.com/welcome",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-2": {
+  "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-3": {
+  "url": "https://support.google.com/gemini/answer/16275805",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-4": {
+  "url": "https://support.google.com/gemini/",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-5": {
+  "url": "https://support.google.com/gemini/answer/13275745",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-6": {
+  "url": "https://one.google.com/about/google-ai-plans",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-7": {
+  "url": "https://support.google.com/gemini/answer/15719111",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-8": {
+  "url": "https://workspace.google.com/intl/en_sg/products/gemini-notebook/",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-9": {
+  "url": "https://support.google.com/gemini/answer/14903178",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-10": {
+  "url": "https://support.google.com/gemini/answer/16047321",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-11": {
+  "url": "https://support.google.com/gemininotebook/answer/16212820",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-12": {
+  "url": "https://support.google.com/gemini/answer/14903178",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-13": {
+  "url": "https://support.google.com/gemini/answer/15146780",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-14": {
+  "url": "https://support.google.com/gemini/answer/17094196",
+  "linkChecked": "2026-12-14"
+ },
+ "f14-15": {
+  "url": "https://support.google.com/gemini/answer/17094196",
+  "linkChecked": "2026-12-14"
+ },
+ "f15-1": {
+  "url": "https://grok.com/pricing",
+  "linkChecked": "2026-12-14"
+ },
+ "f15-2": {
+  "url": "https://grok.com/pricing",
+  "linkChecked": "2026-12-14"
+ },
+ "f16-1": {
+  "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens",
+  "linkChecked": "2026-12-14"
+ },
+ "f16-2": {
+  "url": "https://vercel.com/docs/postgres",
+  "linkChecked": "2026-12-14"
+ },
+ "f16-3": {
+  "url": "https://code.visualstudio.com/docs/agents/run/review-code-edits",
+  "linkChecked": "2026-12-14"
+ },
+ "f16-4": {
+  "url": "https://support.apple.com/en-gb/guide/mac-help/mh40584/mac",
+  "linkChecked": "2026-12-14"
+ },
+ "f16-5": {
+  "url": "https://help.zapier.com/hc/en-us/articles/8496342944013-Use-AI-by-Zapier-to-analyze-and-return-data",
+  "linkChecked": "2026-12-14"
+ }
+}

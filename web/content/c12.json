@@ -1,0 +1,552 @@
+[
+ {
+  "id": "w1166",
+  "s": "Heading 1",
+  "t": "Chapter 12 · Interactive outputs: small apps and diagrams"
+ },
+ {
+  "id": "w1167",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w1168",
+  "s": "Compact",
+  "t": "Check the content of an app or diagram against its source before anything is built."
+ },
+ {
+  "id": "w1169",
+  "s": "Compact",
+  "t": "Build a small practice app in two steps, and test its behaviour with predictions made before each click."
+ },
+ {
+  "id": "w1170",
+  "s": "Compact",
+  "t": "Decide where an app’s data is kept and who can see it, and audit a generated diagram for arrows that claim more than the source."
+ },
+ {
+  "id": "w1171",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w1172",
+  "s": "Panel Idea",
+  "t": "Assistants can now build things you can use: a quiz you click through, a calculator, a tracker, a diagram. That is genuinely useful, and it creates a new trap. An app can work perfectly and still teach the wrong thing; a diagram can render beautifully and still claim more than its source. So treat an interactive output as two separate checks. First, check the content against the source, before you build. Then, test the behaviour by predicting what each click should do and watching what it does. A passing click test can’t vouch for the content, and a correct source can’t vouch for the clicks. If the app will keep anyone’s data, decide where it is stored and who can see it before anyone types a thing.",
+  "html": "Assistants can now build things you can use: a quiz you click through, a calculator, a tracker, a diagram. That is genuinely useful, and it creates a new trap. An app can work perfectly and still teach the wrong thing; a diagram can render beautifully and still claim more than its source. So treat an interactive output as <strong>two separate checks</strong>. First, <strong>check the content</strong> against the source, before you build. Then, <strong>test the behaviour</strong> by predicting what each click should do and watching what it does. A passing click test can’t vouch for the content, and a correct source can’t vouch for the clicks. If the app will keep anyone’s data, decide <strong>where it is stored and who can see it</strong> before anyone types a thing."
+ },
+ {
+  "id": "w1173",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w1174",
+  "s": "Heading 3",
+  "t": "What an interactive artifact is"
+ },
+ {
+  "id": "w1175",
+  "s": "First Paragraph",
+  "t": "In this chapter, an interactive artifact is something an assistant builds from your instructions that you can use, not just read: it shows a question, waits for a click, updates a score. Its behaviour can be tested. Most assistants can now make one, usually as a single web page that runs in a panel beside the chat. As of mid-December 2026, Claude calls them artifacts; Gemini builds them in Canvas; ChatGPT can render HTML and React code in its canvas. Appendix A has the details for each.",
+  "html": "In this chapter, an <strong>interactive artifact</strong> is something an assistant builds from your instructions that you can <em>use</em>, not just read: it shows a question, waits for a click, updates a score. Its behaviour can be tested. Most assistants can now make one, usually as a single web page that runs in a panel beside the chat. As of mid-December 2026, Claude calls them artifacts; Gemini builds them in Canvas; ChatGPT can render HTML and React code in its canvas. Appendix A has the details for each."
+ },
+ {
+  "id": "w1176",
+  "s": "Body Text",
+  "t": "At work, the same pattern fits a refresher quiz on a new policy, onboarding checks for a procedure, a small calculator for a recurring estimate, or a diagram of how a process hangs together."
+ },
+ {
+  "id": "w1177",
+  "s": "Heading 3",
+  "t": "Repair the card before you build the app"
+ },
+ {
+  "id": "w1178",
+  "s": "First Paragraph",
+  "t": "Return to Adam Smith’s nail maker from Chapter 10. Suppose an assistant drafts this flashcard for a practice quiz:"
+ },
+ {
+  "id": "w1179",
+  "s": "Block Text",
+  "t": "Q: How many nails did Smith’s nail maker sell in a year? A: 300,000.",
+  "html": "<strong>Q:</strong> How many nails did Smith’s nail maker sell in a year? <strong>A:</strong> 300,000."
+ },
+ {
+  "id": "w1180",
+  "s": "First Paragraph",
+  "t": "Would a beautifully working flashcard app help anyone learn the passage? No: it would teach the wrong thing, efficiently. Before any app exists, repair the card. Three questions separate the numbers (Figure 12.1):"
+ },
+ {
+  "id": "w1181",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-12-1",
+  "w": 1300,
+  "h": 820,
+  "cap": "Figure 12.1 · One passage, three different numbers. A working app built on the wrong card teaches the mistake faster."
+ },
+ {
+  "id": "w1182",
+  "s": "Image Caption",
+  "t": "Figure 12.1 · One passage, three different numbers. A working app built on the wrong card teaches the mistake faster."
+ },
+ {
+  "id": "w1183",
+  "s": "Compact",
+  "t": "What could he make? 300,000 a year: his capacity (1,000 a day × 300 working days).",
+  "html": "<strong>What could he make?</strong> 300,000 a year: his <strong>capacity</strong> (1,000 a day × 300 working days)."
+ },
+ {
+  "id": "w1184",
+  "s": "Compact",
+  "t": "What could he sell there? Fewer than 1,000 a year: Smith’s judgement about possible demand in a remote market.",
+  "html": "<strong>What could he sell there?</strong> Fewer than 1,000 a year: Smith’s judgement about <strong>possible demand</strong> in a remote market."
+ },
+ {
+  "id": "w1185",
+  "s": "Compact",
+  "t": "What does Smith record as sold? Nothing. There is no sales figure; the nail maker is hypothetical. Smith’s point is that such a trade couldn’t survive there.",
+  "html": "<strong>What does Smith record as sold?</strong> <strong>Nothing.</strong> There is no sales figure; the nail maker is hypothetical. Smith’s point is that such a trade couldn’t survive there."
+ },
+ {
+  "id": "w1186",
+  "s": "First Paragraph",
+  "t": "A repaired card:"
+ },
+ {
+  "id": "w1187",
+  "s": "Block Text",
+  "t": "Q: Does Smith say the nail maker sold 1,000 nails that year? A: No. Even 1,000 would be more than that remote market could take, and Smith gives no sales total.",
+  "html": "<strong>Q:</strong> Does Smith say the nail maker sold 1,000 nails that year? <strong>A:</strong> No. Even 1,000 would be more than that remote market could take, and Smith gives no sales total."
+ },
+ {
+  "id": "w1188",
+  "s": "First Paragraph",
+  "t": "This isn’t nit-picking. At work it is the difference between “the plant can produce 300,000” and “we sold 300,000”. Mixing up capacity, demand and sales is a common reporting error, and an app will repeat it as confidently as any other card.",
+  "html": "This isn’t nit-picking. At work it is the difference between “the plant <em>can</em> produce 300,000” and “we <em>sold</em> 300,000”. Mixing up capacity, demand and sales is a common reporting error, and an app will repeat it as confidently as any other card."
+ },
+ {
+  "id": "w1189",
+  "s": "Heading 3",
+  "t": "Build in two steps"
+ },
+ {
+  "id": "w1190",
+  "s": "First Paragraph",
+  "t": "Separate the content from the build, with your review in between (Figure 12.2)."
+ },
+ {
+  "id": "w1191",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-12-2",
+  "w": 1300,
+  "h": 650,
+  "cap": "Figure 12.2 · Draft the content, review it, then build. The review in the middle is where the correctness comes from."
+ },
+ {
+  "id": "w1192",
+  "s": "Image Caption",
+  "t": "Figure 12.2 · Draft the content, review it, then build. The review in the middle is where the correctness comes from."
+ },
+ {
+  "id": "w1193",
+  "s": "Body Text",
+  "t": "Step 1: draft the content. Supply the chapter text and send:",
+  "html": "<strong>Step 1: draft the content.</strong> Supply the chapter text and send:"
+ },
+ {
+  "id": "w1194",
+  "s": "Source Code",
+  "t": "From the supplied chapter, draft six question-and-answer cards\ntesting Smith's argument. Cover the extent of the market, the\nporter, the nail maker's capacity and possible sales, the\ncountry carpenter, and water transport. Give each card a cue\nthat helps the reader find the supporting passage. Show me the\ncards for review."
+ },
+ {
+  "id": "w1195",
+  "s": "First Paragraph",
+  "t": "Check every card against the passage its cue points to, as we just did for the nail maker. Fix or drop any card you can’t support."
+ },
+ {
+  "id": "w1196",
+  "s": "Body Text",
+  "t": "Step 2: build the app, only after the cards are right:",
+  "html": "<strong>Step 2: build the app</strong>, only after the cards are right:"
+ },
+ {
+  "id": "w1197",
+  "s": "Source Code",
+  "t": "Turn the six approved cards into a single, self-contained HTML\npractice app. Show one question at a time. Reveal the answer\nand its source cue on request. Allow one grade per card: \"Got\nit\" or \"Review again.\" Shuffle the remaining cards, show a\nfinal score and the questions to revisit, and provide Reset.\nKeep progress for the current page session. The downloaded app\nmust work offline."
+ },
+ {
+  "id": "w1198",
+  "s": "First Paragraph",
+  "t": "Notice how specific the second prompt is about behaviour: one grade per card, shuffle, a final score, a review list, Reset, progress for this session only, works offline. Each of those is something you can now test."
+ },
+ {
+  "id": "w1199",
+  "s": "Heading 3",
+  "t": "Three tests: predict, then click"
+ },
+ {
+  "id": "w1200",
+  "s": "First Paragraph",
+  "t": "Before each click, write down what should happen (Figure 12.3).",
+  "html": "Before each click, write down what <em>should</em> happen (Figure 12.3)."
+ },
+ {
+  "id": "w1201",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-12-3",
+  "w": 1300,
+  "h": 690,
+  "cap": "Figure 12.3 · Three interaction tests. Predict the result before each click; a surprise is a finding."
+ },
+ {
+  "id": "w1202",
+  "s": "Image Caption",
+  "t": "Figure 12.3 · Three interaction tests. Predict the result before each click; a surprise is a finding."
+ },
+ {
+  "id": "w1203",
+  "s": "Compact",
+  "t": "Reveal and grade. Start the first card, reveal it, then mark Review again. The answer and cue should be hidden at first. Revealing should change no score. Grading should move on one card and add exactly one to the review count.",
+  "html": "<strong>Reveal and grade.</strong> Start the first card, reveal it, then mark <em>Review again</em>. The answer and cue should be hidden at first. Revealing should change no score. Grading should move on one card and add exactly one to the review count."
+ },
+ {
+  "id": "w1204",
+  "s": "Compact",
+  "t": "Shuffle and finish. Shuffle the remaining cards, then mark the other five Got it. Five different, ungraded questions should appear, and the round should end at 5 of 6 with the first question on the review list.",
+  "html": "<strong>Shuffle and finish.</strong> Shuffle the remaining cards, then mark the other five <em>Got it</em>. Five different, ungraded questions should appear, and the round should end at 5 of 6 with the first question on the review list."
+ },
+ {
+  "id": "w1205",
+  "s": "Compact",
+  "t": "Reset and refresh. Select Reset, then refresh the downloaded app. A fresh round should start: six cards, no grades. Progress lasts only while the page stays open, as the prompt asked.",
+  "html": "<strong>Reset and refresh.</strong> Select <em>Reset</em>, then refresh the downloaded app. A fresh round should start: six cards, no grades. Progress lasts only while the page stays open, as the prompt asked."
+ },
+ {
+  "id": "w1206",
+  "s": "First Paragraph",
+  "t": "If a test fails, describe the step and what you expected, ask the assistant to fix that behaviour only, and run all three tests again: a fix to one behaviour can break another."
+ },
+ {
+  "id": "w1207",
+  "s": "Body Text",
+  "t": "These tests check behaviour. They can’t tell you whether a card is true. That was the job of the repair before the build."
+ },
+ {
+  "id": "w1208",
+  "s": "Heading 3",
+  "t": "Saving and sharing: where the data lives, and who sees it"
+ },
+ {
+  "id": "w1209",
+  "s": "First Paragraph",
+  "t": "Now suppose a team wants learners to resume tomorrow, or wants a trainer to see everyone’s scores. Two things would have to change (Figure 12.4)."
+ },
+ {
+  "id": "w1210",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-12-4",
+  "w": 1300,
+  "h": 690,
+  "cap": "Figure 12.4 · Before anyone types anything in: where will it be kept, and who will be able to see it?"
+ },
+ {
+  "id": "w1211",
+  "s": "Image Caption",
+  "t": "Figure 12.4 · Before anyone types anything in: where will it be kept, and who will be able to see it?"
+ },
+ {
+  "id": "w1212",
+  "s": "Compact",
+  "t": "Something has to store progress. A preview in a chat shows that the app is interactive; it doesn’t keep anything. Saved progress has to be kept by the app’s platform or by a proper system.",
+  "html": "<strong>Something has to store progress.</strong> A preview in a chat shows that the app is interactive; it doesn’t keep anything. Saved progress has to be kept by the app’s platform or by a proper system."
+ },
+ {
+  "id": "w1213",
+  "s": "Compact",
+  "t": "Someone decides who sees what. Each person’s own results only, or shared with a trainer? Training scores can be personal data, so settle this before anyone enters anything.",
+  "html": "<strong>Someone decides who sees what.</strong> Each person’s own results only, or shared with a trainer? Training scores can be personal data, so settle this before anyone enters anything."
+ },
+ {
+  "id": "w1214",
+  "s": "First Paragraph",
+  "t": "Platforms differ, and the details matter. As of mid-December 2026, Claude’s artifacts can store data on its paid plans, either personally (only you see your entries) or shared (everyone using the artifact sees the same data); whoever builds the artifact decides which data is shared. Gemini’s help page warns that anyone with a Canvas app’s public link can view and edit the data associated with it. A browser can also keep data for one person on one device, but it can be cleared, and nobody else can see it."
+ },
+ {
+  "id": "w1215",
+  "s": "Body Text",
+  "t": "For a practice quiz, the simplest safe choice is the one in the prompt above: progress for the current page session only, stated explicitly."
+ },
+ {
+  "id": "w1216",
+  "s": "Heading 3",
+  "t": "Diagram the argument, then audit an arrow"
+ },
+ {
+  "id": "w1217",
+  "s": "First Paragraph",
+  "t": "Diagrams are another thing assistants build well. Many apps can draw from Mermaid, a simple text format for flowcharts that the app turns into a picture. Ask for one:",
+  "html": "Diagrams are another thing assistants build well. Many apps can draw from <strong>Mermaid</strong>, a simple text format for flowcharts that the app turns into a picture. Ask for one:"
+ },
+ {
+  "id": "w1218",
+  "s": "Source Code",
+  "t": "Use the supplied chapter to create a small Mermaid diagram of\nSmith's argument. Connect transport, the number of buyers a\nworker can reach, and the ability to specialise. Include one\nexample from the chapter. Label the arrows so a reader can\ndistinguish a possible cause from an illustration."
+ },
+ {
+  "id": "w1219",
+  "s": "First Paragraph",
+  "t": "Suppose what comes back includes an arrow from “Water transport” straight to “Every worker becomes a specialist”, labelled leads to. It renders perfectly. Does Smith claim it?",
+  "html": "Suppose what comes back includes an arrow from <strong>“</strong><strong>Water transport</strong><strong>”</strong> straight to <strong>“</strong><strong>Every worker becomes a specialist</strong><strong>”</strong>, labelled <em>leads to</em>. It renders perfectly. Does Smith claim it?"
+ },
+ {
+  "id": "w1220",
+  "s": "Body Text",
+  "t": "Two problems (Figure 12.5). The word to challenge is “every”: Smith never says every worker specialises; a larger market can sustain specialists, it doesn’t guarantee them. And the arrow skips a step: cheaper transport widens the market only by bringing more buyers within reach. Smith’s argument runs through the number of buyers, which is exactly what the remote Highlands lacked.",
+  "html": "Two problems (Figure 12.5). The word to challenge is <strong>“</strong><strong>every</strong><strong>”</strong>: Smith never says every worker specialises; a larger market <em>can sustain</em> specialists, it doesn’t guarantee them. And the arrow <strong>skips a step</strong>: cheaper transport widens the market only by bringing more buyers within reach. Smith’s argument runs through the number of buyers, which is exactly what the remote Highlands lacked."
+ },
+ {
+  "id": "w1221",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-12-5",
+  "w": 1300,
+  "h": 750,
+  "cap": "Figure 12.5 · A diagram can claim more than its source. Each arrow should say no more than the text does."
+ },
+ {
+  "id": "w1222",
+  "s": "Image Caption",
+  "t": "Figure 12.5 · A diagram can claim more than its source. Each arrow should say no more than the text does."
+ },
+ {
+  "id": "w1223",
+  "s": "Body Text",
+  "t": "A version that matches the source, in Mermaid’s text format:"
+ },
+ {
+  "id": "w1224",
+  "s": "Source Code",
+  "t": "flowchart TD\n    W[\"Lower cost of water transport\"] -->|can widen| M[\"Reachable market\"]\n    M -->|with enough buyers, can sustain| S[\"Specialised trades\"]\n    M -->|with few buyers, limits sales for| N[\"Highlands nail maker\"]"
+ },
+ {
+  "id": "w1225",
+  "s": "First Paragraph",
+  "t": "The arrow labels do the work: “can widen” and “can sustain” mark a possible cause; the nail maker is an illustration. Then find the passages that support each arrow: Smith’s discussion of water carriage, and the nail maker with too few buyers."
+ },
+ {
+  "id": "w1226",
+  "s": "Heading 2",
+  "t": "Worked example: the app scores perfectly"
+ },
+ {
+  "id": "w1227",
+  "s": "Panel Example",
+  "t": "A colleague sends you a practice app built from the Smith chapter. Every click works. Reviewing it, you find two problems: one card says the nail maker sold 1,000 nails, and the companion diagram has an arrow from “water transport” to “every worker becomes a specialist”. What evidence would you show the author?",
+  "html": "A colleague sends you a practice app built from the Smith chapter. Every click works. Reviewing it, you find two problems: one card says the nail maker <em>sold</em> 1,000 nails, and the companion diagram has an arrow from “water transport” to “every worker becomes a specialist”. What evidence would you show the author?"
+ },
+ {
+  "id": "w1228",
+  "s": "Panel Example",
+  "t": "Keep the three findings apart, because each needs a different kind of evidence:"
+ },
+ {
+  "id": "wt8",
+  "s": "table",
+  "t": "[[\"Finding\", \"Kind of evidence\", \"What to point to\"], [\"The card confuses capacity, demand and sales\", \"A passage that corrects it\", \"Smith\\u2019s nail maker: capacity of 300,000, too few buyers for even 1,000, no sales figure\"], [\"The arrow implies a guarantee\", \"A wording that weakens it\", \"Replace \\u201cevery worker becomes\\u201d with \\u201ccan sustain\\u201d, and add \\u201cwith enough buyers\\u201d\"], [\"The app behaves as specified\", \"An interaction test that passed\", \"Reveal, grade, shuffle and reset all behaved as specified; scoring works\"]]",
+  "data": [
+   [
+    "Finding",
+    "Kind of evidence",
+    "What to point to"
+   ],
+   [
+    "The card confuses capacity, demand and sales",
+    "A passage that corrects it",
+    "Smith’s nail maker: capacity of 300,000, too few buyers for even 1,000, no sales figure"
+   ],
+   [
+    "The arrow implies a guarantee",
+    "A wording that weakens it",
+    "Replace “every worker becomes” with “can sustain”, and add “with enough buyers”"
+   ],
+   [
+    "The app behaves as specified",
+    "An interaction test that passed",
+    "Reveal, grade, shuffle and reset all behaved as specified; scoring works"
+   ]
+  ]
+ },
+ {
+  "id": "w1229",
+  "s": "Panel Example",
+  "t": "The app’s behaviour is fine and its content isn’t. Saying “the app works” and “the app is right” are different claims, and you need both."
+ },
+ {
+  "id": "w1230",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w1231",
+  "s": "Compact",
+  "t": "Repair a card. Write the repaired nail-maker card in your own words. Then write one more card on the same passage that a careless summary would get wrong.",
+  "html": "<strong>Repair a card.</strong> Write the repaired nail-maker card in your own words. Then write one more card on the same passage that a careless summary would get wrong."
+ },
+ {
+  "id": "w1232",
+  "s": "Compact",
+  "t": "Build in two steps. Run Prompt 1 with the Smith chapter (it is in the public domain and free online). Review all six cards before running Prompt 2. How many did you change?",
+  "html": "<strong>Build in two steps.</strong> Run Prompt 1 with the Smith chapter (it is in the public domain and free online). Review all six cards before running Prompt 2. How many did you change?"
+ },
+ {
+  "id": "w1233",
+  "s": "Compact",
+  "t": "Test before you trust. Run the three interaction tests on whatever app comes back. Write your prediction before each click.",
+  "html": "<strong>Test before you trust.</strong> Run the three interaction tests on whatever app comes back. Write your prediction before each click."
+ },
+ {
+  "id": "w1234",
+  "s": "Compact",
+  "t": "Audit an arrow. Ask for a Mermaid diagram of a process you know well at work. Find one arrow that says more than you would, and rewrite its label.",
+  "html": "<strong>Audit an arrow.</strong> Ask for a Mermaid diagram of a process you know well at work. Find one arrow that says more than you would, and rewrite its label."
+ },
+ {
+  "id": "w1235",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1236",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1237",
+  "s": "Compact",
+  "t": "Building before checking. A polished app on a wrong card teaches the mistake faster.",
+  "html": "<strong>Building before checking.</strong> A polished app on a wrong card teaches the mistake faster."
+ },
+ {
+  "id": "w1238",
+  "s": "Compact",
+  "t": "Treating click tests as content checks. Passing tests show the app behaves as specified, not that it’s true.",
+  "html": "<strong>Treating click tests as content checks.</strong> Passing tests show the app behaves as specified, not that it’s true."
+ },
+ {
+  "id": "w1239",
+  "s": "Compact",
+  "t": "Vague behaviour in the prompt. If you don’t specify the behaviour, you can’t test it.",
+  "html": "<strong>Vague behaviour in the prompt.</strong> If you don’t specify the behaviour, you can’t test it."
+ },
+ {
+  "id": "w1240",
+  "s": "Compact",
+  "t": "Fixing one behaviour and not retesting the rest. Rerun every test after any fix.",
+  "html": "<strong>Fixing one behaviour and not retesting the rest.</strong> Rerun every test after any fix."
+ },
+ {
+  "id": "w1241",
+  "s": "Compact",
+  "t": "Assuming a preview saves anything. Storage and sharing depend on the platform and how the app is set up.",
+  "html": "<strong>Assuming a preview saves anything.</strong> Storage and sharing depend on the platform and how the app is set up."
+ },
+ {
+  "id": "w1242",
+  "s": "Compact",
+  "t": "Sharing a link without checking what it exposes. Some public links let anyone see and edit the app’s data.",
+  "html": "<strong>Sharing a link without checking what it exposes.</strong> Some public links let anyone see and edit the app’s data."
+ },
+ {
+  "id": "w1243",
+  "s": "Compact",
+  "t": "Accepting a diagram because it renders. Read every arrow as a claim.",
+  "html": "<strong>Accepting a diagram because it renders.</strong> Read every arrow as a claim."
+ },
+ {
+  "id": "w1245",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1246",
+  "s": "Panel Check",
+  "t": "Check the content against the source, then test the clicks. Before anyone types data in, settle where it’s stored and who can see it.",
+  "html": "<strong>Check the content against the source, then test the clicks.</strong> Before anyone types data in, settle where it’s stored and who can see it."
+ },
+ {
+  "id": "w1247",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1248",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1249",
+  "s": "Panel Reflection",
+  "t": "1. Which small tool or quiz would genuinely help your team? What content would you check before building it?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Which small tool or quiz would genuinely help your team? What content would you check before building it?</strong>"
+ },
+ {
+  "id": "w1254",
+  "s": "Panel Reflection",
+  "t": "2. Where in your work do capacity, demand and actual results get mixed up in reports?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Where in your work do capacity, demand and actual results get mixed up in reports?</strong>"
+ },
+ {
+  "id": "w1259",
+  "s": "Panel Reflection",
+  "t": "3. If a tool you built kept people’s data, who should be able to see it, and who decides?",
+  "html": "<strong>3.</strong><strong> </strong><strong>If a tool you built kept people’s data, who should be able to see it, and who decides?</strong>"
+ },
+ {
+  "id": "w1264",
+  "s": "Panel Reflection",
+  "t": "4. Think of a process diagram you use. Which arrow claims more than you could support?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Think of a process diagram you use. Which arrow claims more than you could support?</strong>"
+ },
+ {
+  "id": "w1269",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1270",
+  "s": "Panel Change",
+  "t": "Which assistants can build interactive outputs, on which plans, and whether they can store data or be shared publicly all change often; Appendix A records the position in mid-December 2026. Mermaid and similar diagram formats are widely supported, but not everywhere. The two checks (content, then behaviour) and the storage questions don’t change."
+ },
+ {
+  "id": "w1271",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1272",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for building apps and diagrams with an assistant."
+ },
+ {
+  "id": "w1273",
+  "s": "Compact",
+  "t": "Adam Smith, The Wealth of Nations (1776), Book I, Chapter III; Toronto Metropolitan University Pressbooks edition.",
+  "html": "Adam Smith, <em>The Wealth of Nations</em> (1776), Book I, Chapter III; Toronto Metropolitan University Pressbooks edition."
+ },
+ {
+  "id": "w1274",
+  "s": "Compact",
+  "t": "Claude Help Center, “What are artifacts and how do I use them?”; Gemini Apps Help, “Create docs, apps & more with Canvas”; OpenAI Help Center, “What is the canvas feature in ChatGPT and how do I use it?”; all checked 12 December 2026."
+ },
+ {
+  "id": "w1275",
+  "s": "Compact",
+  "t": "Mermaid, flowchart syntax (mermaid.js.org)."
+ }
+]

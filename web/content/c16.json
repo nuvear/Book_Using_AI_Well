@@ -1,0 +1,572 @@
+[
+ {
+  "id": "w1599",
+  "s": "Heading 1",
+  "t": "Chapter 16 · Memory, instructions and reusable assistants"
+ },
+ {
+  "id": "w1600",
+  "s": "Heading 2",
+  "t": "What you’ll be able to do"
+ },
+ {
+  "id": "w1601",
+  "s": "Compact",
+  "t": "Decide how long an instruction should last, and put it in the right place: the conversation, memory, custom instructions, a project, or a reusable prompt."
+ },
+ {
+  "id": "w1602",
+  "s": "Compact",
+  "t": "Run a fresh-chat comparison to find out which context actually shaped an answer."
+ },
+ {
+  "id": "w1603",
+  "s": "Compact",
+  "t": "Build a small reusable assistant from instructions, an output format and examples, and test it on a case it hasn’t seen."
+ },
+ {
+  "id": "w1604",
+  "s": "Heading 2",
+  "t": "The idea in brief"
+ },
+ {
+  "id": "w1605",
+  "s": "Panel Idea",
+  "t": "Assistants can now remember things about you, follow standing instructions, and be saved as reusable helpers. That saves typing, and it creates a new kind of mistake: an instruction that outlives its purpose, or a “memory” you didn’t know was shaping answers. Two habits help. First, decide how long each instruction should last before you save it: a one-off fact belongs in the conversation; a habit in memory; a rule in custom instructions; material for one piece of work in a project; a repeated task in a reusable prompt. Second, test a customisation on a case it hasn’t seen. Behaviour on familiar examples shows only that it can copy; a new case shows whether it learned what you meant.",
+  "html": "Assistants can now remember things about you, follow standing instructions, and be saved as reusable helpers. That saves typing, and it creates a new kind of mistake: an instruction that outlives its purpose, or a “memory” you didn’t know was shaping answers. Two habits help. First, <strong>decide how long each instruction should last</strong> before you save it: a one-off fact belongs in the conversation; a habit in memory; a rule in custom instructions; material for one piece of work in a project; a repeated task in a reusable prompt. Second, <strong>test a customisation on a case it hasn’t seen</strong>. Behaviour on familiar examples shows only that it can copy; a new case shows whether it learned what you meant."
+ },
+ {
+  "id": "w1606",
+  "s": "Heading 2",
+  "t": "How it works"
+ },
+ {
+  "id": "w1607",
+  "s": "Heading 3",
+  "t": "Where does each request belong?"
+ },
+ {
+  "id": "w1608",
+  "s": "First Paragraph",
+  "t": "Here are five requests and five places an assistant can keep them. Match each request to a place before reading on (Figure 16.1)."
+ },
+ {
+  "id": "w1609",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-16-1",
+  "w": 1300,
+  "h": 750,
+  "cap": "Figure 16.1 · Match how long an instruction should last to where it lives. A one-off fact saved as a preference is wrong tomorrow."
+ },
+ {
+  "id": "w1610",
+  "s": "Image Caption",
+  "t": "Figure 16.1 · Match how long an instruction should last to where it lives. A one-off fact saved as a preference is wrong tomorrow."
+ },
+ {
+  "id": "w1611",
+  "s": "Compact",
+  "t": "“Use B8 for this exercise.” → This conversation. A one-off fact. Saved as a lasting preference, it would quietly give next week’s trip, or any other ferry, gate B8. A stale fact applied with confidence is worse than none.",
+  "html": "<em>“</em><em>Use B8 for this exercise.</em><em>”</em> → <strong>This conversation.</strong> A one-off fact. Saved as a lasting preference, it would quietly give next week’s trip, or any other ferry, gate B8. A stale fact applied with confidence is worse than none."
+ },
+ {
+  "id": "w1612",
+  "s": "Compact",
+  "t": "“I usually prefer short examples.” → Memory, where it is switched on. It’s a habit, not a rule: review it and correct it when it goes stale.",
+  "html": "<em>“</em><em>I usually prefer short examples.</em><em>”</em> → <strong>Memory</strong>, where it is switched on. It’s a habit, not a rule: review it and correct it when it goes stale."
+ },
+ {
+  "id": "w1613",
+  "s": "Compact",
+  "t": "“Always write times in 24-hour format.” → Custom instructions. A rule across all tasks, so state it explicitly.",
+  "html": "<em>“</em><em>Always write times in 24-hour format.</em><em>”</em> → <strong>Custom instructions.</strong> A rule across all tasks, so state it explicitly."
+ },
+ {
+  "id": "w1614",
+  "s": "Compact",
+  "t": "“Use this glossary for our onboarding course.” → A project: the files and instructions apply to that piece of work, not to every chat. As of mid-December 2026, ChatGPT’s project instructions apply only inside the project and take precedence over your general custom instructions there.",
+  "html": "<em>“</em><em>Use this glossary for our onboarding course.</em><em>”</em> → <strong>A project</strong>: the files and instructions apply to that piece of work, not to every chat. As of mid-December 2026, ChatGPT’s project instructions apply only inside the project and take precedence over your general custom instructions there."
+ },
+ {
+  "id": "w1615",
+  "s": "Compact",
+  "t": "“Turn each sentence I give you into two vocabulary cards.” → A reusable prompt or skill. A repeated task with a precise output needs examples and a format. We build one below.",
+  "html": "<em>“</em><em>Turn each sentence I give you into two vocabulary cards.</em><em>”</em> → <strong>A reusable prompt or skill.</strong> A repeated task with a precise output needs examples and a format. We build one below."
+ },
+ {
+  "id": "w1616",
+  "s": "Heading 3",
+  "t": "Memory is helpful, and it isn’t a ledger"
+ },
+ {
+  "id": "w1617",
+  "s": "First Paragraph",
+  "t": "Memory now draws on more than you might expect. As of mid-December 2026, ChatGPT’s memory can use past chats, saved memories, custom instructions, files and connected apps. Claude builds memory from your chats, and keeps a separate memory for each project. Both let you view, edit and delete what’s remembered, and both let you have a conversation that doesn’t use memory at all. But neither is a record you control line by line unless you look at it. If an answer seems shaped by something you didn’t say in this chat, check the memory settings, and correct or delete what’s stale."
+ },
+ {
+  "id": "w1618",
+  "s": "Heading 3",
+  "t": "Run a fresh-chat comparison"
+ },
+ {
+  "id": "w1619",
+  "s": "First Paragraph",
+  "t": "How can you tell which context actually shaped an answer? The same way you’d run a fair test at work: change one thing and keep everything else the same (Figure 16.2)."
+ },
+ {
+  "id": "w1620",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-16-2",
+  "w": 1300,
+  "h": 710,
+  "cap": "Figure 16.2 · Same prompt, two fresh chats, one difference. Read the result against the three possible outcomes."
+ },
+ {
+  "id": "w1621",
+  "s": "Image Caption",
+  "t": "Figure 16.2 · Same prompt, two fresh chats, one difference. Read the result against the three possible outcomes."
+ },
+ {
+  "id": "w1622",
+  "s": "Body Text",
+  "t": "Create a project with one instruction: “End practice answers with one question for the reader.” Open a new chat inside the project (Chat A) and another outside it (Chat B), and send both the identical prompt: “Explain boarding time.” Then record what actually happens:",
+  "html": "Create a project with one instruction: <em>“</em><em>End practice answers with one question for the reader.</em><em>”</em> Open a new chat inside the project (Chat A) and another outside it (Chat B), and send both the identical prompt: <em>“</em><em>Explain boarding time.</em><em>”</em> Then record what actually happens:"
+ },
+ {
+  "id": "w1623",
+  "s": "Compact",
+  "t": "Only Chat A ends with a question. The project instruction probably did it.",
+  "html": "<strong>Only Chat A ends with a question.</strong> The project instruction probably did it."
+ },
+ {
+  "id": "w1624",
+  "s": "Compact",
+  "t": "Both end with a question. Behaviour alone can’t tell you which context caused it; memory or a general custom instruction could be at work. Inspect the settings.",
+  "html": "<strong>Both end with a question.</strong> Behaviour alone can’t tell you which context caused it; memory or a general custom instruction could be at work. Inspect the settings."
+ },
+ {
+  "id": "w1625",
+  "s": "Compact",
+  "t": "Neither does. Check that the instruction was saved, and that Chat A really is inside the project.",
+  "html": "<strong>Neither does.</strong> Check that the instruction was saved, and that Chat A really is inside the project."
+ },
+ {
+  "id": "w1626",
+  "s": "First Paragraph",
+  "t": "For a clean baseline, use a chat that ignores personal context. As of mid-December 2026, in ChatGPT, start a Temporary chat and choose Unpersonalized before the first message; that option turns off memory, custom instructions and plugins (OpenAI’s packages that bundle reusable instructions with connections to other apps), and it can’t be changed once the chat begins. In Claude, use an incognito chat, or turn memory off for a single chat from the “+” menu.",
+  "html": "For a clean baseline, use a chat that ignores personal context. As of mid-December 2026, in ChatGPT, start a Temporary chat and choose <strong>Unpersonalized</strong> before the first message; that option turns off memory, custom instructions and plugins (OpenAI’s packages that bundle reusable instructions with connections to other apps), and it can’t be changed once the chat begins. In Claude, use an incognito chat, or turn memory off for a single chat from the “+” menu."
+ },
+ {
+  "id": "w1627",
+  "s": "Heading 3",
+  "t": "Turn a repeated task into a reusable assistant"
+ },
+ {
+  "id": "w1628",
+  "s": "First Paragraph",
+  "t": "Any task you repeat with a precise output can become a reusable assistant: meeting notes into action items, survey comments into themes, sentences into flashcards. Karpathy built a Korean-language tutor; we keep his choice of language, but you won’t need any Korean, because the answer key is provided. A reusable prompt has four parts (Figure 16.3): instructions, a strict output format, a couple of examples, and one case held back for testing."
+ },
+ {
+  "id": "w1629",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-16-3",
+  "w": 1300,
+  "h": 720,
+  "cap": "Figure 16.3 · The recipe for a reusable assistant. The held-back case is what tells you whether it works."
+ },
+ {
+  "id": "w1630",
+  "s": "Image Caption",
+  "t": "Figure 16.3 · The recipe for a reusable assistant. The held-back case is what tells you whether it works."
+ },
+ {
+  "id": "w1631",
+  "s": "Body Text",
+  "t": "The instructions and format:"
+ },
+ {
+  "id": "w1632",
+  "s": "Source Code",
+  "t": "I am learning Korean. Given a sentence, first transcribe it if\nit comes from an image. Flag any character you cannot read.\nGive a natural English translation, identify any subject you\ninferred, and explain one particle or verb ending. Under\n\"Cards\", return one noun and one verb from the sentence as two\ntab-separated rows. Use Korean dictionary forms in the first\nfield and English meanings in the second. Use no headers inside\nthe card data. If a noun or verb is absent, skip that row."
+ },
+ {
+  "id": "w1633",
+  "s": "First Paragraph",
+  "t": "Two teaching examples show the behaviour you want:"
+ },
+ {
+  "id": "wt10",
+  "s": "table",
+  "t": "[[\"Input\", \"Output\", \"Cards\"], [\"\\ubb3c\\uc744 \\ub9c8\\uc154\\uc694.\", \"\\u201cI drink water.\\u201d The speaker is inferred. \\uc744 marks the object.\", \"\\ubb3c \\u2192 water \\u00b7 \\ub9c8\\uc2dc\\ub2e4 \\u2192 to drink\"], [\"\\ud68c\\uc0ac\\uc5d0 \\uac00\\uc694.\", \"\\u201cI go to the office.\\u201d The speaker is inferred. \\uc5d0 marks the destination here.\", \"\\ud68c\\uc0ac \\u2192 company \\u00b7 \\uac00\\ub2e4 \\u2192 to go\"]]",
+  "data": [
+   [
+    "Input",
+    "Output",
+    "Cards"
+   ],
+   [
+    "물을 마셔요.",
+    "“I drink water.” The speaker is inferred. 을 marks the object.",
+    "물 → water · 마시다 → to drink"
+   ],
+   [
+    "회사에 가요.",
+    "“I go to the office.” The speaker is inferred. 에 marks the destination here.",
+    "회사 → company · 가다 → to go"
+   ]
+  ]
+ },
+ {
+  "id": "w1634",
+  "s": "Body Text",
+  "t": "(The arrows stand for a tab between the two fields; that format lets the cards go straight into a flashcard app.)"
+ },
+ {
+  "id": "w1635",
+  "s": "Heading 3",
+  "t": "Test it on a sentence it hasn’t seen"
+ },
+ {
+  "id": "w1636",
+  "s": "First Paragraph",
+  "t": "Hold one sentence back from the examples: 책을 읽었어요. Run it twice, each in a fresh chat: once with the instructions alone, once with the instructions plus the two examples. Score each run out of four (Figure 16.4).",
+  "html": "Hold one sentence back from the examples: <strong>책을 읽었어요.</strong> Run it twice, each in a fresh chat: once with the instructions alone, once with the instructions plus the two examples. Score each run out of four (Figure 16.4)."
+ },
+ {
+  "id": "w1637",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-16-4",
+  "w": 1300,
+  "h": 660,
+  "cap": "Figure 16.4 · Score both runs on the held-back sentence. Only an unseen case shows whether the examples helped."
+ },
+ {
+  "id": "w1638",
+  "s": "Image Caption",
+  "t": "Figure 16.4 · Score both runs on the held-back sentence. Only an unseen case shows whether the examples helped."
+ },
+ {
+  "id": "w1639",
+  "s": "Body Text",
+  "t": "Teaching by example like this is called few-shot prompting. The examples might help, or might make no difference on this sentence; only the unseen case tells you. If you test on one of the examples instead, you learn only that the assistant can copy.",
+  "html": "Teaching by example like this is called <strong>few-shot prompting</strong>. The examples might help, or might make no difference on this sentence; only the unseen case tells you. If you test on one of the examples instead, you learn only that the assistant can copy."
+ },
+ {
+  "id": "w1640",
+  "s": "Heading 3",
+  "t": "Where to keep the recipe"
+ },
+ {
+  "id": "w1641",
+  "s": "First Paragraph",
+  "t": "Keep the recipe as plain text first: the prompt, the examples and the held-back sentence in one file you control. Then place it wherever your tool supports (Figure 16.5)."
+ },
+ {
+  "id": "w1642",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-16-5",
+  "w": 1300,
+  "h": 650,
+  "cap": "Figure 16.5 · Portable text first, then a platform home. A moved or migrated assistant is a new one: run the held-back test again."
+ },
+ {
+  "id": "w1643",
+  "s": "Image Caption",
+  "t": "Figure 16.5 · Portable text first, then a platform home. A moved or migrated assistant is a new one: run the held-back test again."
+ },
+ {
+  "id": "w1644",
+  "s": "Body Text",
+  "t": "Platform homes change, sometimes abruptly. OpenAI retired custom GPTs, its reusable assistants, on 11 December 2026 for most accounts; creators could migrate them to plugins, but its own FAQ warns that some parts, such as custom actions, don’t transfer. Claude keeps instructions and files in projects; Gemini saves repeatable instructions as Gems. Wherever it lives, a moved or copied assistant is a new assistant: run the held-back sentence again before you rely on it.",
+  "html": "Platform homes change, sometimes abruptly. OpenAI retired custom GPTs, its reusable assistants, on 11 December 2026 for most accounts; creators could migrate them to plugins, but its own FAQ warns that some parts, such as custom actions, don’t transfer. Claude keeps instructions and files in projects; Gemini saves repeatable instructions as Gems. Wherever it lives, <strong>a moved or copied assistant is a new assistant</strong>: run the held-back sentence again before you rely on it."
+ },
+ {
+  "id": "w1645",
+  "s": "Heading 3",
+  "t": "Test it on a case it hasn’t seen"
+ },
+ {
+  "id": "w1646",
+  "s": "First Paragraph",
+  "t": "This chapter ends the run of chapters on things an assistant does beyond typed chat. Each had one check that a confident result couldn’t cover:"
+ },
+ {
+  "id": "w1647",
+  "s": "Compact",
+  "t": "Code (Chapter 13): the ninth-move win must celebrate, not show Draw.",
+  "html": "<strong>Code (Chapter 13):</strong> the ninth-move win must celebrate, not show Draw."
+ },
+ {
+  "id": "w1648",
+  "s": "Compact",
+  "t": "Voice (Chapter 14): after the interruption, B8 with both times unchanged.",
+  "html": "<strong>Voice (Chapter 14):</strong> after the interruption, B8 with both times unchanged."
+ },
+ {
+  "id": "w1649",
+  "s": "Compact",
+  "t": "Pictures and video (Chapter 15): the frame that shows the change, or “unreadable”.",
+  "html": "<strong>Pictures and video (Chapter 15):</strong> the frame that shows the change, or “unreadable”."
+ },
+ {
+  "id": "w1650",
+  "s": "Compact",
+  "t": "A reusable assistant (this chapter): a sentence it hasn’t seen.",
+  "html": "<strong>A reusable assistant (this chapter):</strong> a sentence it hasn’t seen."
+ },
+ {
+  "id": "w1651",
+  "s": "First Paragraph",
+  "t": "Each uses a case the assistant wasn’t shown working on. That is what makes it evidence rather than reassurance."
+ },
+ {
+  "id": "w1652",
+  "s": "Heading 2",
+  "t": "Worked example: scoring the two runs"
+ },
+ {
+  "id": "w1653",
+  "s": "Panel Example",
+  "t": "Here is the answer key for 책을 읽었어요:",
+  "html": "Here is the answer key for <strong>책을 읽었어요</strong>:"
+ },
+ {
+  "id": "w1654",
+  "s": "Compact",
+  "t": "Meaning: a natural reading is “I read a book”, in the past tense.",
+  "html": "<strong>Meaning:</strong> a natural reading is “I read a book”, in the <strong>past tense</strong>."
+ },
+ {
+  "id": "w1655",
+  "s": "Compact",
+  "t": "Subject: not stated in the Korean. “I” is a natural reading, but context could supply another subject.",
+  "html": "<strong>Subject:</strong> <strong>not stated</strong> in the Korean. “I” is a natural reading, but context could supply another subject."
+ },
+ {
+  "id": "w1656",
+  "s": "Compact",
+  "t": "Grammar: 을 marks the direct object; 읽었어요 is the polite past form of 읽다, “to read”.",
+  "html": "<strong>Grammar:</strong> 을 marks the direct object; 읽었어요 is the polite past form of 읽다, “to read”."
+ },
+ {
+  "id": "w1657",
+  "s": "Compact",
+  "t": "Cards: two rows, each with two fields separated by a tab: 책 (book); 읽다 (to read).",
+  "html": "<strong>Cards:</strong> two rows, each with two fields separated by a tab: 책 (book); 읽다 (to read)."
+ },
+ {
+  "id": "w1658",
+  "s": "Panel Example",
+  "t": "Suppose the two runs come back like this (illustrative):"
+ },
+ {
+  "id": "wt11",
+  "s": "table",
+  "t": "[[\"Point\", \"Run 1: instructions only\", \"Run 2: with two examples\"], [\"Past-tense meaning\", \"\\u2713 \\u201cI read a book.\\u201d\", \"\\u2713 \\u201cI read a book.\\u201d\"], [\"Says the subject was inferred\", \"\\u2717 not mentioned\", \"\\u2713 \\u201cThe speaker is inferred.\\u201d\"], [\"A correct grammar point\", \"\\u2713 \\uc744 marks the object\", \"\\u2713 \\uc77d\\uc5c8\\uc5b4\\uc694 is the polite past of \\uc77d\\ub2e4\"], [\"Two tab-separated card rows\", \"\\u2717 a table with headers\", \"\\u2713 two rows, two fields\"], [\"Score\", \"2 of 4\", \"4 of 4\"]]",
+  "data": [
+   [
+    "Point",
+    "Run 1: instructions only",
+    "Run 2: with two examples"
+   ],
+   [
+    "Past-tense meaning",
+    "✓ “I read a book.”",
+    "✓ “I read a book.”"
+   ],
+   [
+    "Says the subject was inferred",
+    "✗ not mentioned",
+    "✓ “The speaker is inferred.”"
+   ],
+   [
+    "A correct grammar point",
+    "✓ 을 marks the object",
+    "✓ 읽었어요 is the polite past of 읽다"
+   ],
+   [
+    "Two tab-separated card rows",
+    "✗ a table with headers",
+    "✓ two rows, two fields"
+   ],
+   [
+    "Score",
+    "2 of 4",
+    "4 of 4"
+   ]
+  ]
+ },
+ {
+  "id": "w1659",
+  "s": "Panel Example",
+  "t": "On this sentence, the examples helped with exactly the things they demonstrated: stating the inferred subject and the card format. That is a finding about this sentence. Try a second held-back sentence before you trust the tutor more widely. And if you move the tutor to another tool, run both again.",
+  "html": "On this sentence, the examples helped with exactly the things they demonstrated: stating the inferred subject and the card format. That is a finding about <em>this</em> sentence. Try a second held-back sentence before you trust the tutor more widely. And if you move the tutor to another tool, run both again."
+ },
+ {
+  "id": "w1660",
+  "s": "Heading 2",
+  "t": "Try it"
+ },
+ {
+  "id": "w1661",
+  "s": "Compact",
+  "t": "Match the requests. Without looking back, place each of the five requests. Which one would do the most harm if saved in the wrong place?",
+  "html": "<strong>Match the requests.</strong> Without looking back, place each of the five requests. Which one would do the most harm if saved in the wrong place?"
+ },
+ {
+  "id": "w1662",
+  "s": "Compact",
+  "t": "Fresh-chat comparison. Set up the project instruction and run Chat A and Chat B. Record which of the three outcomes you got, and what you’d check next.",
+  "html": "<strong>Fresh-chat comparison.</strong> Set up the project instruction and run Chat A and Chat B. Record which of the three outcomes you got, and what you’d check next."
+ },
+ {
+  "id": "w1663",
+  "s": "Compact",
+  "t": "Build and test the tutor. Run 책을 읽었어요 with the instructions alone, then with the examples, each in a fresh chat. Score both runs out of four.",
+  "html": "<strong>Build and test the tutor.</strong> Run 책을 읽었어요 with the instructions alone, then with the examples, each in a fresh chat. Score both runs out of four."
+ },
+ {
+  "id": "w1664",
+  "s": "Compact",
+  "t": "Your own reusable task. Pick a task you repeat at work. Write the instructions, a strict output format, two examples, and one held-back case. Save all four in one text file.",
+  "html": "<strong>Your own reusable task.</strong> Pick a task you repeat at work. Write the instructions, a strict output format, two examples, and one held-back case. Save all four in one text file."
+ },
+ {
+  "id": "w1665",
+  "s": "Panel Try",
+  "t": "Answers are in Appendix E.",
+  "html": "<em>Answers are in Appendix E.</em>"
+ },
+ {
+  "id": "w1666",
+  "s": "Heading 2",
+  "t": "Common mistakes"
+ },
+ {
+  "id": "w1667",
+  "s": "Compact",
+  "t": "Saving a one-off fact as a preference. It will be wrong next time, confidently.",
+  "html": "<strong>Saving a one-off fact as a preference.</strong> It will be wrong next time, confidently."
+ },
+ {
+  "id": "w1668",
+  "s": "Compact",
+  "t": "Never looking at what’s remembered. Review memory and delete what’s stale.",
+  "html": "<strong>Never looking at what’s remembered.</strong> Review memory and delete what’s stale."
+ },
+ {
+  "id": "w1669",
+  "s": "Compact",
+  "t": "Comparing chats that differ in more than one way. Change one thing at a time.",
+  "html": "<strong>Comparing chats that differ in more than one way.</strong> Change one thing at a time."
+ },
+ {
+  "id": "w1670",
+  "s": "Compact",
+  "t": "Testing a reusable prompt on its own examples. That tests copying, not learning.",
+  "html": "<strong>Testing a reusable prompt on its own examples.</strong> That tests copying, not learning."
+ },
+ {
+  "id": "w1671",
+  "s": "Compact",
+  "t": "A loose output format. If you want two tab-separated rows, say so, and show it.",
+  "html": "<strong>A loose output format.</strong> If you want two tab-separated rows, say so, and show it."
+ },
+ {
+  "id": "w1672",
+  "s": "Compact",
+  "t": "Keeping the only copy inside one product. Products retire features; keep the recipe as text.",
+  "html": "<strong>Keeping the only copy inside one product.</strong> Products retire features; keep the recipe as text."
+ },
+ {
+  "id": "w1673",
+  "s": "Compact",
+  "t": "Assuming a migrated assistant behaves the same. Retest it.",
+  "html": "<strong>Assuming a migrated assistant behaves the same.</strong> Retest it."
+ },
+ {
+  "id": "w1675",
+  "s": "Heading 2",
+  "t": "What to check"
+ },
+ {
+  "id": "w1676",
+  "s": "Panel Check",
+  "t": "Before you save an instruction, decide how long it should last. After you build a customisation, test it on a case it hasn’t seen.",
+  "html": "<strong>Before you save an instruction, decide how long it should last. After you build a customisation, test it on a case it hasn’t seen.</strong>"
+ },
+ {
+  "id": "w1677",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w1678",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w1679",
+  "s": "Panel Reflection",
+  "t": "1. What does your assistant currently remember about you? When did you last look?",
+  "html": "<strong>1.</strong><strong> </strong><strong>What does your assistant currently remember about you? When did you last look?</strong>"
+ },
+ {
+  "id": "w1684",
+  "s": "Panel Reflection",
+  "t": "2. Which instruction do you retype most often? Where should it live?",
+  "html": "<strong>2.</strong><strong> </strong><strong>Which instruction do you retype most often? Where should it live?</strong>"
+ },
+ {
+  "id": "w1689",
+  "s": "Panel Reflection",
+  "t": "3. Which task at work would make a good reusable assistant, and what would your held-back test case be?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Which task at work would make a good reusable assistant, and what would your held-back test case be?</strong>"
+ },
+ {
+  "id": "w1694",
+  "s": "Panel Reflection",
+  "t": "4. Across Chapters 13 to 16, which “case it hasn’t seen” would most change how you check AI output at work?",
+  "html": "<strong>4.</strong><strong> </strong><strong>Across Chapters 13 to 16, which</strong><strong> </strong><strong>“</strong><strong>case it hasn’t seen</strong><strong>”</strong><strong> </strong><strong>would most change how you check AI output at work?</strong>"
+ },
+ {
+  "id": "w1699",
+  "s": "Heading 2",
+  "t": "What may change"
+ },
+ {
+  "id": "w1700",
+  "s": "Panel Change",
+  "t": "Memory, projects, temporary or incognito chats and reusable assistants are all being redesigned frequently; ChatGPT’s custom GPTs retired on 11 December 2026 for most accounts. Plan names and settings paths change too. Appendix A records the position in mid-December 2026. Deciding how long an instruction should last, comparing fresh chats fairly, and testing on an unseen case don’t change."
+ },
+ {
+  "id": "w1701",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w1702",
+  "s": "Compact",
+  "t": "Andrej Karpathy, “How I use LLMs” (YouTube, 27 February 2025), for memory, custom instructions and the language-tutor example."
+ },
+ {
+  "id": "w1703",
+  "s": "Compact",
+  "t": "OpenAI Help Center, “Temporary chat in ChatGPT”; “Projects in ChatGPT”; “Memory in ChatGPT”; “Custom GPT retirement and migration FAQ”; “Plugins in ChatGPT”; all checked 13 December 2026."
+ },
+ {
+  "id": "w1704",
+  "s": "Compact",
+  "t": "Claude Help Center, on chat search and memory (project memory, turning memory off for a chat, incognito chats), checked 13 December 2026."
+ },
+ {
+  "id": "w1705",
+  "s": "Compact",
+  "t": "Gemini Apps Help, “Use Gems in Gemini Apps”, checked 13 December 2026."
+ }
+]

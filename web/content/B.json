@@ -1,0 +1,674 @@
+[
+ {
+  "id": "w1965",
+  "s": "Heading 1",
+  "t": "Appendix B · Under the hood: how machine learning trains"
+ },
+ {
+  "id": "w1966",
+  "s": "First Paragraph",
+  "t": "This appendix is for readers who want to see the machinery behind Chapters 2 and 3. Nothing in the main chapters depends on it. It needs no programming; there is one small equation and some arithmetic."
+ },
+ {
+  "id": "w1967",
+  "s": "Body Text",
+  "t": "The whole appendix follows one goal, which is the goal of all machine learning: find the settings that make the model’s errors as small as possible.",
+  "html": "The whole appendix follows one goal, which is the goal of all machine learning: <strong>find the settings that make the model’s errors as small as possible.</strong>"
+ },
+ {
+  "id": "w1968",
+  "s": "Heading 2",
+  "t": "B.1 Data: turning the world into numbers"
+ },
+ {
+  "id": "w1969",
+  "s": "Heading 3",
+  "t": "A data set is a table"
+ },
+ {
+  "id": "w1970",
+  "s": "First Paragraph",
+  "t": "Before a model can learn anything, information has to be organised. Take predicting house prices (Figure B.1)."
+ },
+ {
+  "id": "w1971",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-1",
+  "w": 1300,
+  "h": 576,
+  "cap": "Figure B.1 · A small data set: rows are samples, columns are features, and the label is what you want to predict. Two cells show the messiness of real data."
+ },
+ {
+  "id": "w1972",
+  "s": "Image Caption",
+  "t": "Figure B.1 · A small data set: rows are samples, columns are features, and the label is what you want to predict. Two cells show the messiness of real data."
+ },
+ {
+  "id": "w1973",
+  "s": "Compact",
+  "t": "The whole table is the data set.",
+  "html": "The whole table is the <strong>data set</strong>."
+ },
+ {
+  "id": "w1974",
+  "s": "Compact",
+  "t": "Each row is a sample: one example, here one house.",
+  "html": "Each row is a <strong>sample</strong>: one example, here one house."
+ },
+ {
+  "id": "w1975",
+  "s": "Compact",
+  "t": "Each column you predict from is a feature: a measurable property such as size or rooms.",
+  "html": "Each column you predict <em>from</em> is a <strong>feature</strong>: a measurable property such as size or rooms."
+ },
+ {
+  "id": "w1976",
+  "s": "Compact",
+  "t": "The column you want to predict is the label (or target): here, the price.",
+  "html": "The column you want to predict is the <strong>label</strong> (or <strong>target</strong>): here, the price."
+ },
+ {
+  "id": "w1977",
+  "s": "First Paragraph",
+  "t": "Real data is messy. Row two has a missing value (the “?”). Row four is an outlier: a large house listed at one dollar, almost certainly a typing error. A model trained on that row learns the wrong lesson. Hence the oldest rule in the field: garbage in, garbage out. Cleaning data (filling or dropping missing values, fixing typos, investigating outliers) is often most of the work in a real project.",
+  "html": "Real data is messy. Row two has a <strong>missing value</strong> (the “?”). Row four is an <strong>outlier</strong>: a large house listed at one dollar, almost certainly a typing error. A model trained on that row learns the wrong lesson. Hence the oldest rule in the field: <strong>garbage in, garbage out</strong>. Cleaning data (filling or dropping missing values, fixing typos, investigating outliers) is often most of the work in a real project."
+ },
+ {
+  "id": "w1978",
+  "s": "Heading 3",
+  "t": "Everything becomes numbers"
+ },
+ {
+  "id": "w1979",
+  "s": "First Paragraph",
+  "t": "Computers process numbers, so everything else has to be encoded as numbers (Figure B.2). Images are grids of pixels, each pixel three numbers from 0 to 255 for its red, green and blue. Sound is a long list of air-pressure measurements; CD-quality audio takes 44,100 a second. Categories such as city names are converted with one-hot encoding: one column per category, a 1 in the matching column and 0 elsewhere.",
+  "html": "Computers process numbers, so everything else has to be encoded as numbers (Figure B.2). <strong>Images</strong> are grids of pixels, each pixel three numbers from 0 to 255 for its red, green and blue. <strong>Sound</strong> is a long list of air-pressure measurements; CD-quality audio takes 44,100 a second. <strong>Categories</strong> such as city names are converted with <strong>one-hot encoding</strong>: one column per category, a 1 in the matching column and 0 elsewhere."
+ },
+ {
+  "id": "w1980",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-2",
+  "w": 1300,
+  "h": 520,
+  "cap": "Figure B.2 · Three ways the world becomes numbers."
+ },
+ {
+  "id": "w1981",
+  "s": "Image Caption",
+  "t": "Figure B.2 · Three ways the world becomes numbers."
+ },
+ {
+  "id": "w1982",
+  "s": "Body Text",
+  "t": "Why not simply number the cities 1, 2 and 3? Because the model would treat the numbers as amounts, as if London were “three times” Singapore. One-hot encoding avoids implying an order that doesn’t exist."
+ },
+ {
+  "id": "w1983",
+  "s": "Body Text",
+  "t": "Text is encoded too: first as tokens (Chapter 2), then each token as a long list of numbers that the model learns during training."
+ },
+ {
+  "id": "w1984",
+  "s": "Heading 3",
+  "t": "Scalars, vectors, matrices and tensors"
+ },
+ {
+  "id": "w1985",
+  "s": "First Paragraph",
+  "t": "Machine learning organises numbers into four basic shapes: a scalar (one house’s price), a vector (all the features of one house: 1,100, 3, 0.4), a matrix (the whole table) and a tensor (a grid with three or more dimensions, such as a colour image) (Figure B.3).",
+  "html": "Machine learning organises numbers into four basic shapes: a <strong>scalar</strong> (one house’s price), a <strong>vector</strong> (all the features of one house: 1,100, 3, 0.4), a <strong>matrix</strong> (the whole table) and a <strong>tensor</strong> (a grid with three or more dimensions, such as a colour image) (Figure B.3)."
+ },
+ {
+  "id": "w1986",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-3",
+  "w": 1300,
+  "h": 530,
+  "cap": "Figure B.3 · Four shapes of numbers, and the idea that each sample is a point in space."
+ },
+ {
+  "id": "w1987",
+  "s": "Image Caption",
+  "t": "Figure B.3 · Four shapes of numbers, and the idea that each sample is a point in space."
+ },
+ {
+  "id": "w1988",
+  "s": "Body Text",
+  "t": "The list of all the features of one sample is its feature vector, and it lets you picture each sample as a point in space. With two features (size and rooms) each house is a point on a flat chart, and similar houses cluster together. With a thousand features each sample is a point in a thousand-dimensional space. Nobody can picture that, but the mathematics works the same way, and machine learning works by finding patterns among such points: clusters, gaps and directions.",
+  "html": "The list of all the features of one sample is its <strong>feature vector</strong>, and it lets you picture each sample as a point in space. With two features (size and rooms) each house is a point on a flat chart, and similar houses cluster together. With a thousand features each sample is a point in a thousand-dimensional space. Nobody can picture that, but the mathematics works the same way, and machine learning works by finding patterns among such points: clusters, gaps and directions."
+ },
+ {
+  "id": "w1989",
+  "s": "Heading 2",
+  "t": "B.2 Models, and measuring how wrong they are"
+ },
+ {
+  "id": "w1990",
+  "s": "Heading 3",
+  "t": "A model is a function with knobs"
+ },
+ {
+  "id": "w1991",
+  "s": "First Paragraph",
+  "t": "At its core a model is a mathematical function: data goes in, a prediction comes out. Inside are adjustable numbers, the parameters, like knobs that decide how inputs become outputs.",
+  "html": "At its core a <strong>model</strong> is a mathematical function: data goes in, a prediction comes out. Inside are adjustable numbers, the <strong>parameters</strong>, like knobs that decide how inputs become outputs."
+ },
+ {
+  "id": "w1992",
+  "s": "Compact",
+  "t": "Training is the process of adjusting the knobs until the predictions are good.",
+  "html": "<strong>Training</strong> is the process of adjusting the knobs until the predictions are good."
+ },
+ {
+  "id": "w1993",
+  "s": "Compact",
+  "t": "Inference is using the trained model on new data. When you type a question into a chat assistant you are doing inference; the training happened months earlier.",
+  "html": "<strong>Inference</strong> is using the trained model on new data. When you type a question into a chat assistant you are doing inference; the training happened months earlier."
+ },
+ {
+  "id": "w1994",
+  "s": "Heading 3",
+  "t": "The simplest model: a straight line"
+ },
+ {
+  "id": "w1995",
+  "s": "First Paragraph",
+  "t": "Linear regression fits a straight line through the data:",
+  "html": "<strong>Linear regression</strong> fits a straight line through the data:"
+ },
+ {
+  "id": "w1996",
+  "s": "Block Text",
+  "t": "Y = W × X + B",
+  "html": "<strong>Y = W × X + B</strong>"
+ },
+ {
+  "id": "w1997",
+  "s": "Compact",
+  "t": "X is the input, for example house size.",
+  "html": "<strong>X</strong> is the input, for example house size."
+ },
+ {
+  "id": "w1998",
+  "s": "Compact",
+  "t": "Y is the prediction, for example price.",
+  "html": "<strong>Y</strong> is the prediction, for example price."
+ },
+ {
+  "id": "w1999",
+  "s": "Compact",
+  "t": "W, the weight, sets how steep the line is.",
+  "html": "<strong>W</strong>, the <strong>weight</strong>, sets how steep the line is."
+ },
+ {
+  "id": "w2000",
+  "s": "Compact",
+  "t": "B, the bias, shifts the line up or down.",
+  "html": "<strong>B</strong>, the <strong>bias</strong>, shifts the line up or down."
+ },
+ {
+  "id": "w2001",
+  "s": "First Paragraph",
+  "t": "With illustrative values W = $500 per square foot and B = $100,000, a 1,000 sq ft house is predicted at 500 × 1,000 + 100,000 = $600,000. This model has just two knobs. Training means finding the W and B that make the line fit the data best. A large language model is the same idea with hundreds of billions of knobs and a far more complicated function.",
+  "html": "With illustrative values W = $500 per square foot and B = $100,000, a 1,000 sq ft house is predicted at 500 × 1,000 + 100,000 = <strong>$600,000</strong>. This model has just two knobs. Training means finding the W and B that make the line fit the data best. A large language model is the same idea with hundreds of billions of knobs and a far more complicated function."
+ },
+ {
+  "id": "w2002",
+  "s": "Heading 3",
+  "t": "The loss function: one number for “how wrong”"
+ },
+ {
+  "id": "w2003",
+  "s": "First Paragraph",
+  "t": "To find the best knobs, you need to measure how wrong the model is. That measure is the loss function. For numeric predictions the standard one is mean squared error (MSE):",
+  "html": "To find the best knobs, you need to measure how wrong the model is. That measure is the <strong>loss function</strong>. For numeric predictions the standard one is <strong>mean squared error (MSE)</strong>:"
+ },
+ {
+  "id": "w2004",
+  "s": "Compact",
+  "t": "For each sample, subtract the actual value from the prediction."
+ },
+ {
+  "id": "w2005",
+  "s": "Compact",
+  "t": "Square each difference."
+ },
+ {
+  "id": "w2006",
+  "s": "Compact",
+  "t": "Average the squares."
+ },
+ {
+  "id": "w2007",
+  "s": "First Paragraph",
+  "t": "Worked example, with prices in thousands of dollars: three houses actually sold for 720, 910 and 560; the model predicted 700, 950 and 580 (Figure B.4)."
+ },
+ {
+  "id": "w2008",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-4",
+  "w": 1300,
+  "h": 580,
+  "cap": "Figure B.4 · Left: a straight-line model, with each house’s error in red. Right: turning those errors into one number."
+ },
+ {
+  "id": "w2009",
+  "s": "Image Caption",
+  "t": "Figure B.4 · Left: a straight-line model, with each house’s error in red. Right: turning those errors into one number."
+ },
+ {
+  "id": "w2010",
+  "s": "Body Text",
+  "t": "Why square? Two reasons. Squaring stops positive and negative errors cancelling out: errors of +20 and −20 would add to zero and hide both mistakes. And it punishes big errors heavily: house 2’s error is only twice house 3’s, but its squared error is four times as large."
+ },
+ {
+  "id": "w2011",
+  "s": "Body Text",
+  "t": "The whole of training now has a simple, operational goal: make that number go down.",
+  "html": "The whole of training now has a simple, operational goal: <strong>make that number go down.</strong>"
+ },
+ {
+  "id": "w2012",
+  "s": "Heading 2",
+  "t": "B.3 How models learn"
+ },
+ {
+  "id": "w2013",
+  "s": "Heading 3",
+  "t": "Gradient descent: walking downhill blindfolded"
+ },
+ {
+  "id": "w2014",
+  "s": "First Paragraph",
+  "t": "A two-knob model could be tuned by trial and error. A model with billions of knobs cannot: there are too many combinations to try in the lifetime of the universe. Instead, training uses calculus."
+ },
+ {
+  "id": "w2015",
+  "s": "Body Text",
+  "t": "Picture every possible combination of knob settings as a landscape, where the height of each spot is the loss. Somewhere is the lowest valley: the settings with the smallest error. Training is like standing on this landscape blindfolded. You can’t see the valley, but you can feel the slope under your feet. That slope is the gradient, and it points the way the loss rises fastest. So you step the opposite way, downhill, then feel the slope again, step again, and repeat (Figure B.5).",
+  "html": "Picture every possible combination of knob settings as a landscape, where the height of each spot is the loss. Somewhere is the lowest valley: the settings with the smallest error. Training is like standing on this landscape blindfolded. You can’t see the valley, but you can feel the slope under your feet. That slope is the <strong>gradient</strong>, and it points the way the loss rises fastest. So you step the opposite way, downhill, then feel the slope again, step again, and repeat (Figure B.5)."
+ },
+ {
+  "id": "w2016",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-5",
+  "w": 1300,
+  "h": 550,
+  "cap": "Figure B.5 · Gradient descent: feel the slope, step downhill, repeat."
+ },
+ {
+  "id": "w2017",
+  "s": "Image Caption",
+  "t": "Figure B.5 · Gradient descent: feel the slope, step downhill, repeat."
+ },
+ {
+  "id": "w2018",
+  "s": "Body Text",
+  "t": "This is gradient descent. Each step adjusts every knob a little in the direction that lowers the loss.",
+  "html": "This is <strong>gradient descent</strong>. Each step adjusts every knob a little in the direction that lowers the loss."
+ },
+ {
+  "id": "w2019",
+  "s": "Heading 3",
+  "t": "The learning rate: how big a step"
+ },
+ {
+  "id": "w2020",
+  "s": "First Paragraph",
+  "t": "The size of each step is set by the learning rate (Figure B.6). Too small, and training takes far too long. Too large, and each step overshoots the valley; the loss bounces around or climbs, and training can fail completely, sometimes with the loss turning into “NaN” (not a number).",
+  "html": "The size of each step is set by the <strong>learning rate</strong> (Figure B.6). Too small, and training takes far too long. Too large, and each step overshoots the valley; the loss bounces around or climbs, and training can fail completely, sometimes with the loss turning into “NaN” (not a number)."
+ },
+ {
+  "id": "w2021",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-6",
+  "w": 1300,
+  "h": 480,
+  "cap": "Figure B.6 · The same valley, three learning rates. The orange dot is the starting point."
+ },
+ {
+  "id": "w2022",
+  "s": "Image Caption",
+  "t": "Figure B.6 · The same valley, three learning rates. The orange dot is the starting point."
+ },
+ {
+  "id": "w2023",
+  "s": "Heading 3",
+  "t": "Four more terms you’ll meet"
+ },
+ {
+  "id": "w2024",
+  "s": "Compact",
+  "t": "Stochastic gradient descent (SGD). Calculating the exact slope over the entire data set for every step is slow. SGD estimates it from a small random mini-batch of samples. The path is noisier but much faster, and the noise can help the model escape shallow dips (local minima) that look like the bottom but aren’t.",
+  "html": "<strong>Stochastic gradient descent (SGD).</strong> Calculating the exact slope over the entire data set for every step is slow. SGD estimates it from a small random <strong>mini-batch</strong> of samples. The path is noisier but much faster, and the noise can help the model escape shallow dips (<strong>local minima</strong>) that look like the bottom but aren’t."
+ },
+ {
+  "id": "w2025",
+  "s": "Compact",
+  "t": "Epoch. One complete pass through the training data. Models are usually trained for several epochs; the largest language models may see most of their data only about once.",
+  "html": "<strong>Epoch.</strong> One complete pass through the training data. Models are usually trained for several epochs; the largest language models may see most of their data only about once."
+ },
+ {
+  "id": "w2026",
+  "s": "Compact",
+  "t": "Adam optimiser. A widely used refinement of gradient descent that adds momentum (like a ball rolling over small bumps) and adapts the step size for each parameter separately.",
+  "html": "<strong>Adam optimiser.</strong> A widely used refinement of gradient descent that adds momentum (like a ball rolling over small bumps) and adapts the step size for each parameter separately."
+ },
+ {
+  "id": "w2027",
+  "s": "Compact",
+  "t": "Hyperparameters. Settings people choose before training starts (learning rate, batch size, number of epochs). Unlike parameters, they are not learned; choosing them is part science, part experiment.",
+  "html": "<strong>Hyperparameters.</strong> Settings people choose before training starts (learning rate, batch size, number of epochs). Unlike parameters, they are not learned; choosing them is part science, part experiment."
+ },
+ {
+  "id": "w2028",
+  "s": "Heading 2",
+  "t": "B.4 Neural networks and deep learning"
+ },
+ {
+  "id": "w2029",
+  "s": "Heading 3",
+  "t": "The artificial neuron"
+ },
+ {
+  "id": "w2030",
+  "s": "First Paragraph",
+  "t": "A straight line handles simple trends. For complex patterns you need something more flexible, built from a simple unit: the artificial neuron, or perceptron, loosely inspired by brain cells. One neuron receives several inputs, multiplies each by its own weight, adds them up plus a bias (the same W × X + B as before, with more inputs), and passes the total through an activation function to produce its output (Figure B.7).",
+  "html": "A straight line handles simple trends. For complex patterns you need something more flexible, built from a simple unit: the <strong>artificial neuron</strong>, or <strong>perceptron</strong>, loosely inspired by brain cells. One neuron receives several inputs, multiplies each by its own weight, adds them up plus a bias (the same W × X + B as before, with more inputs), and passes the total through an <strong>activation function</strong> to produce its output (Figure B.7)."
+ },
+ {
+  "id": "w2031",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-7",
+  "w": 1300,
+  "h": 500,
+  "cap": "Figure B.7 · One artificial neuron: weigh, add, bend."
+ },
+ {
+  "id": "w2032",
+  "s": "Image Caption",
+  "t": "Figure B.7 · One artificial neuron: weigh, add, bend."
+ },
+ {
+  "id": "w2033",
+  "s": "Body Text",
+  "t": "One neuron on its own can only separate data with a straight line. Linking many together is what gives the power."
+ },
+ {
+  "id": "w2034",
+  "s": "Heading 3",
+  "t": "Layers, and when a network becomes deep"
+ },
+ {
+  "id": "w2035",
+  "s": "First Paragraph",
+  "t": "Neurons are arranged in layers:"
+ },
+ {
+  "id": "w2036",
+  "s": "Compact",
+  "t": "the input layer receives the numeric features;",
+  "html": "the <strong>input layer</strong> receives the numeric features;"
+ },
+ {
+  "id": "w2037",
+  "s": "Compact",
+  "t": "hidden layers transform them step by step;",
+  "html": "<strong>hidden layers</strong> transform them step by step;"
+ },
+ {
+  "id": "w2038",
+  "s": "Compact",
+  "t": "the output layer produces the prediction.",
+  "html": "the <strong>output layer</strong> produces the prediction."
+ },
+ {
+  "id": "w2039",
+  "s": "First Paragraph",
+  "t": "A network with several hidden layers is a deep neural network; the “deep” in deep learning refers to the number of layers. Large modern models have dozens of layers or more, with billions of parameters spread across them.",
+  "html": "A network with several hidden layers is a <strong>deep</strong> neural network; the “deep” in deep learning refers to the number of layers. Large modern models have dozens of layers or more, with billions of parameters spread across them."
+ },
+ {
+  "id": "w2040",
+  "s": "Heading 3",
+  "t": "Why networks need bends: activation functions"
+ },
+ {
+  "id": "w2041",
+  "s": "First Paragraph",
+  "t": "If every neuron only multiplied and added, stacking a hundred layers would achieve nothing: the whole stack would reduce mathematically to a single straight-line function. (The source material’s memorable phrase: one big linear function wearing a trench coat.)"
+ },
+ {
+  "id": "w2042",
+  "s": "Body Text",
+  "t": "Activation functions add the bends. The most widely used is ReLU (rectified linear unit): negative numbers become zero; positive numbers pass through unchanged. That is a very simple bend, but combine enough of them across enough neurons and a network can approximate almost any shape. The universal approximation theorem says that a large enough network with such bends can approximate virtually any continuous function. It promises that a suitable network exists; it does not promise that training will find it, or that there is enough data to do so.",
+  "html": "Activation functions add the bends. The most widely used is <strong>ReLU</strong> (rectified linear unit): negative numbers become zero; positive numbers pass through unchanged. That is a very simple bend, but combine enough of them across enough neurons and a network can approximate almost any shape. The <strong>universal approximation theorem</strong> says that a large enough network with such bends can approximate virtually any continuous function. It promises that a suitable network exists; it does not promise that training will find it, or that there is enough data to do so."
+ },
+ {
+  "id": "w2043",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-8",
+  "w": 1300,
+  "h": 580,
+  "cap": "Figure B.8 · Neurons in layers make a network; activation functions such as ReLU give it the bends it needs."
+ },
+ {
+  "id": "w2044",
+  "s": "Image Caption",
+  "t": "Figure B.8 · Neurons in layers make a network; activation functions such as ReLU give it the bends it needs."
+ },
+ {
+  "id": "w2045",
+  "s": "Heading 3",
+  "t": "The training cycle"
+ },
+ {
+  "id": "w2046",
+  "s": "First Paragraph",
+  "t": "Training a neural network repeats three steps, batch after batch, epoch after epoch (Figure B.9). In the forward pass, input data flows through the layers to produce a prediction. In the loss calculation, the prediction is compared with the label and the error is computed. In backpropagation, working backwards from the error with the chain rule of calculus, the network works out how much each weight contributed to the error, and gradient descent adjusts every weight slightly to reduce it.",
+  "html": "Training a neural network repeats three steps, batch after batch, epoch after epoch (Figure B.9). In the <strong>forward pass</strong>, input data flows through the layers to produce a prediction. In the <strong>loss calculation</strong>, the prediction is compared with the label and the error is computed. In <strong>backpropagation</strong>, working backwards from the error with the chain rule of calculus, the network works out how much each weight contributed to the error, and gradient descent adjusts every weight slightly to reduce it."
+ },
+ {
+  "id": "w2047",
+  "s": "Captioned Figure",
+  "t": "",
+  "img": "fig-B-9",
+  "w": 1300,
+  "h": 540,
+  "cap": "Figure B.9 · The training cycle: forward pass, loss, backpropagation, repeated."
+ },
+ {
+  "id": "w2048",
+  "s": "Image Caption",
+  "t": "Figure B.9 · The training cycle: forward pass, loss, backpropagation, repeated."
+ },
+ {
+  "id": "w2049",
+  "s": "Body Text",
+  "t": "Backpropagation finds which way is downhill for every weight at once; gradient descent takes the step."
+ },
+ {
+  "id": "w2050",
+  "s": "Heading 3",
+  "t": "What makes deep networks hard to train, and the standard fixes"
+ },
+ {
+  "id": "wt17",
+  "s": "table",
+  "t": "[[\"Problem\", \"What goes wrong\", \"Standard fixes\"], [\"Vanishing and exploding gradients\", \"Passing signals back through many layers, the adjustments can shrink to nothing (early layers stop learning) or grow out of control\", \"Normalisation layers keep values in a healthy range; residual connections let signals skip layers untouched\"], [\"Overfitting\", \"The model memorises the training examples, noise included, instead of learning the general pattern. It is like a new employee who memorises the worked examples in a procedures manual and is lost when a real case differs slightly\", \"Regularisation penalises overly complex settings; dropout switches off random neurons during training so no single one is relied on; early stopping halts training when the error on data held back for testing starts to rise\"], [\"Compute\", \"Training needs enormous numbers of multiplications\", \"GPUs (graphics processors) and similar chips run thousands of simple calculations in parallel. Graphics and neural networks both need exactly that kind of work\"]]",
+  "data": [
+   [
+    "Problem",
+    "What goes wrong",
+    "Standard fixes"
+   ],
+   [
+    "Vanishing and exploding gradients",
+    "Passing signals back through many layers, the adjustments can shrink to nothing (early layers stop learning) or grow out of control",
+    "Normalisation layers keep values in a healthy range; residual connections let signals skip layers untouched"
+   ],
+   [
+    "Overfitting",
+    "The model memorises the training examples, noise included, instead of learning the general pattern. It is like a new employee who memorises the worked examples in a procedures manual and is lost when a real case differs slightly",
+    "Regularisation penalises overly complex settings; dropout switches off random neurons during training so no single one is relied on; early stopping halts training when the error on data held back for testing starts to rise"
+   ],
+   [
+    "Compute",
+    "Training needs enormous numbers of multiplications",
+    "GPUs (graphics processors) and similar chips run thousands of simple calculations in parallel. Graphics and neural networks both need exactly that kind of work"
+   ]
+  ]
+ },
+ {
+  "id": "w2051",
+  "s": "Heading 2",
+  "t": "B.5 Ways machines learn"
+ },
+ {
+  "id": "w2052",
+  "s": "First Paragraph",
+  "t": "Machine learning is usually grouped by what the training signal is. Most of these approaches are older than deep learning; deep learning made several of them work at a much larger scale."
+ },
+ {
+  "id": "wt18",
+  "s": "table",
+  "t": "[[\"Approach\", \"The training signal\", \"Everyday analogy\"], [\"Supervised\", \"Examples labelled by people (this email is spam; this house sold for $720,000)\", \"A reviewer marking each piece of work right or wrong\"], [\"Unsupervised\", \"No labels: the model finds groups and patterns by itself\", \"Sorting a box of photos with no categories given\"], [\"Semi-supervised\", \"A few labelled examples plus many unlabelled ones\", \"A few worked examples, then lots of practice\"], [\"Self-supervised\", \"The model makes its own tests from raw data, for example hiding a word and predicting it\", \"A fill-in-the-blanks exercise you can generate from any text\"], [\"Reinforcement\", \"Rewards for good outcomes, found by trial and error\", \"Learning a game by playing it and seeing the score\"], [\"Transfer\", \"Reusing what was learned on one task for a related one\", \"A pianist picking up the organ\"]]",
+  "data": [
+   [
+    "Approach",
+    "The training signal",
+    "Everyday analogy"
+   ],
+   [
+    "Supervised",
+    "Examples labelled by people (this email is spam; this house sold for $720,000)",
+    "A reviewer marking each piece of work right or wrong"
+   ],
+   [
+    "Unsupervised",
+    "No labels: the model finds groups and patterns by itself",
+    "Sorting a box of photos with no categories given"
+   ],
+   [
+    "Semi-supervised",
+    "A few labelled examples plus many unlabelled ones",
+    "A few worked examples, then lots of practice"
+   ],
+   [
+    "Self-supervised",
+    "The model makes its own tests from raw data, for example hiding a word and predicting it",
+    "A fill-in-the-blanks exercise you can generate from any text"
+   ],
+   [
+    "Reinforcement",
+    "Rewards for good outcomes, found by trial and error",
+    "Learning a game by playing it and seeing the score"
+   ],
+   [
+    "Transfer",
+    "Reusing what was learned on one task for a related one",
+    "A pianist picking up the organ"
+   ]
+  ]
+ },
+ {
+  "id": "w2053",
+  "s": "Heading 2",
+  "t": "B.6 How this connects to language models"
+ },
+ {
+  "id": "w2054",
+  "s": "First Paragraph",
+  "t": "Everything above applies directly to the assistants in this book (Chapter 3):"
+ },
+ {
+  "id": "w2055",
+  "s": "Compact",
+  "t": "Pre-training is self-supervised learning at enormous scale. The “label” for each position in the text is simply the next token, so no human labelling is needed. The loss measures how badly the model predicted each next token, and gradient descent with backpropagation adjusts hundreds of billions of parameters, on large clusters of GPUs or similar chips, to reduce it.",
+  "html": "<strong>Pre-training is self-supervised learning at enormous scale.</strong> The “label” for each position in the text is simply the next token, so no human labelling is needed. The loss measures how badly the model predicted each next token, and gradient descent with backpropagation adjusts hundreds of billions of parameters, on large clusters of GPUs or similar chips, to reduce it."
+ },
+ {
+  "id": "w2056",
+  "s": "Compact",
+  "t": "Post-training combines supervised and reinforcement learning. Supervised fine-tuning uses example conversations; reinforcement learning uses people’s preferences between answers, and automatic checks for tasks such as maths and code.",
+  "html": "<strong>Post-training combines supervised and reinforcement learning.</strong> Supervised fine-tuning uses example conversations; reinforcement learning uses people’s preferences between answers, and automatic checks for tasks such as maths and code."
+ },
+ {
+  "id": "w2057",
+  "s": "Compact",
+  "t": "The problems in B.4 are why training is so expensive and delicate. A run that diverges after weeks of training wastes millions of dollars; much of the engineering in a modern training run goes into keeping the loss going steadily down.",
+  "html": "<strong>The problems in B.4 are why training is so expensive and delicate.</strong> A run that diverges after weeks of training wastes millions of dollars; much of the engineering in a modern training run goes into keeping the loss going steadily down."
+ },
+ {
+  "id": "w2058",
+  "s": "First Paragraph",
+  "t": "And the goal is the one this appendix started with: make the error number go down. A chat assistant’s fluency is what that goal produces when the error being reduced is “how badly did you predict the next token of human writing?” It is also why fluency and accuracy are different things."
+ },
+ {
+  "id": "w2060",
+  "s": "Heading 2",
+  "t": "Reflection"
+ },
+ {
+  "id": "w2061",
+  "s": "Panel Reflection",
+  "t": "Take a few minutes before moving on. Write your answers in the space below; they are for you, not for anyone else."
+ },
+ {
+  "id": "w2062",
+  "s": "Panel Reflection",
+  "t": "1. Where in your work is “garbage in, garbage out” a real risk? What would cleaning the data involve?",
+  "html": "<strong>1.</strong><strong> </strong><strong>Where in your work is</strong><strong> </strong><strong>“</strong><strong>garbage in, garbage out</strong><strong>”</strong><strong> </strong><strong>a real risk? What would cleaning the data involve?</strong>"
+ },
+ {
+  "id": "w2067",
+  "s": "Panel Reflection",
+  "t": "2. Explain gradient descent to a colleague using an analogy of your own, not the blindfolded walker.",
+  "html": "<strong>2.</strong><strong> </strong><strong>Explain gradient descent to a colleague using an analogy of your own, not the blindfolded walker.</strong>"
+ },
+ {
+  "id": "w2072",
+  "s": "Panel Reflection",
+  "t": "3. Which idea in this appendix changed how you think about the assistants in Part I?",
+  "html": "<strong>3.</strong><strong> </strong><strong>Which idea in this appendix changed how you think about the assistants in Part I?</strong>"
+ },
+ {
+  "id": "w2077",
+  "s": "Heading 2",
+  "t": "Sources"
+ },
+ {
+  "id": "w2078",
+  "s": "Compact",
+  "t": "“Deep Dive Conceptual Breakdown: Demystifying AI, Machine Learning and Neural Networks” (source PDF for the foundations deck), for the overall structure and several images (the blindfolded climber, the trench coat)."
+ },
+ {
+  "id": "w2079",
+  "s": "Compact",
+  "t": "IBM, “What is artificial intelligence (AI)?”, for the grouping of learning approaches."
+ },
+ {
+  "id": "w2080",
+  "s": "Compact",
+  "t": "D. Rumelhart, G. Hinton and R. Williams, “Learning representations by back-propagating errors”, Nature (1986).",
+  "html": "D. Rumelhart, G. Hinton and R. Williams, “Learning representations by back-propagating errors”, <em>Nature</em> (1986)."
+ },
+ {
+  "id": "w2081",
+  "s": "Compact",
+  "t": "D. Kingma and J. Ba, “Adam: a method for stochastic optimization” (2014)."
+ },
+ {
+  "id": "w2082",
+  "s": "Compact",
+  "t": "K. He, X. Zhang, S. Ren and J. Sun, “Deep residual learning for image recognition” (2015)."
+ }
+]
