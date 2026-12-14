@@ -232,3 +232,8 @@ if not P('first-edition').exists():
  shutil.copytree('practice','first-edition/practice',dirs_exist_ok=True)
 shutil.copytree('first-edition',archive,dirs_exist_ok=True)
 if not (archive/'cover.webp').exists():shutil.copy('cover.webp',archive/'cover.webp')
+# The ordinary reader build must never retain the private author workspace.
+if (dest/'review').is_dir():shutil.rmtree(dest/'review')
+if os.environ.get('AUTHOR_PREVIEW')=='1':
+ from review.build_review import generate
+ generate(dest)
