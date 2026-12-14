@@ -38,8 +38,10 @@ function search(){
  show('<h2>Search the book</h2><input type="search" id="q" placeholder="Search chapters, figures, prompts…" aria-label="Search book"><select aria-label="Filter results">'+['All content','Chapter','Figure','Prompt','Glossary','Platform','Source','Reference'].map(s=>'<option>'+s+'</option>').join('')+'</select> <button id="wipe">Clear</button><p role="status" id="count"></p><div id="results"></div>')
  const input=$('#q'),filter=$('dialog select'),list=$('#results'),count=$('#count')
  input.focus()
+ let unavailable=false
  function update(){
   let q=input.value.trim().toLowerCase();list.innerHTML=''
+  if(unavailable){count.innerHTML='Search unavailable. <a href="'+base+'contents/">Browse contents</a>';return}
   if(!q||!index){count.textContent=q?'Loading index…':'Try CRAFT, 21:50 or context window.';return}
   const rows=index.filter(r=>(!filter.selectedIndex||r[4]===filter.value)&&r.slice(1,4).join(' ').toLowerCase().includes(q))
   const rank=r=>r[3].toLowerCase()===q?0:r[3].toLowerCase().startsWith(q)?1:r[3].toLowerCase().includes(q)?2:3
@@ -51,7 +53,7 @@ function search(){
  input.onkeydown=e=>{if(e.key==='Enter')list.firstChild?.click();if(e.key==='ArrowDown'){e.preventDefault();list.firstChild?.focus()}}
  list.onkeydown=e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();(e.key==='ArrowDown'?e.target.nextElementSibling:e.target.previousElementSibling||input)?.focus()}}
  update()
- if(!index)fetch(base+'search.json').then(r=>r.json()).then(d=>{index=d;update()}).catch(()=>{count.innerHTML='Search unavailable. <a href="'+base+'contents/">Browse contents</a>'})
+ if(!index)fetch(base+'search.json').then(r=>r.json()).then(d=>{index=d;update()}).catch(()=>{unavailable=true;update()})
 }
 on('.search',search);document.addEventListener('keydown',e=>{if(e.key==='/'&&!dlg.open&&!e.target.matches('input,textarea,select')){e.preventDefault();search()}})
 const rel=location.pathname.slice(root.pathname.length),heads=all('article h2[id],article h3[id]'),label=document.title.split(' · Using AI Well')[0]
@@ -74,7 +76,7 @@ function position(){
 }
 if(state.last&&$('.resume')){$('.resume').href=base+state.last;$('.resume').innerHTML=$('.resume svg').outerHTML+'Continue reading'}
 if($('article')){
- position();window.addEventListener("load",position);window.addEventListener("hashchange",position);let scheduled;window.addEventListener('scroll',()=>{clearTimeout(scheduled);scheduled=setTimeout(position,110)})
+ position();window.addEventListener("load",position);window.addEventListener("hashchange",position);let scheduled;window.addEventListener('scroll',()=>{clearTimeout(scheduled);scheduled=setTimeout(position,110)});window.addEventListener('pagehide',()=>clearTimeout(scheduled))
  on('#bookmark',()=>{position();if(state.saved[loc()]){delete state.saved[loc()];notify('Bookmark removed')}else{state.saved[loc()]=active;notify('Section saved')}save();progress()})
  on('#share',()=>{position();copy(new URL(location.hash&&document.getElementById(location.hash.slice(1))?.getBoundingClientRect().top>0?location.href:loc(),root).href)})
  on('#complete',()=>{state.done=state.done.includes(id)?state.done.filter(x=>x!==id):[...state.done,id];save();progress()})
